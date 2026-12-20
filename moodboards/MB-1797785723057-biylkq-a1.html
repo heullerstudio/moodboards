@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>minimal toy - 산업디자인 무드보드</title>
+  <meta property="og:title" content="minimal toy">
+  <meta property="og:description" content="미니멀 토이 카는 복잡한 기계적 요소를 덜어내고 바퀴와 본체의 본질적인 기하학적 실루엣만을 남겨 단단하고 강한 형태감을 형성합니다. 주조 알루미늄과 원목 등 물성이 강조되는 모놀리식 베이스에 비비드한 컬러 포인트를 결합하여 단순하면서도 시각적으로 강렬한 인상을 부여합니다.">
+  <meta property="og:image" content="https://www.designboom.com/twitterimages/uploads/2026/04/nivola-home-driving-simulator-adriano-design-designboom-1200.jpg">
+  <style>
+    :root {
+      --bg: #F7F8F9;
+      --card-bg: #FFFFFF;
+      --text-main: #1E2022;
+      --text-sub: #5F6368;
+      --border: #E2E4E6;
+      --accent-yellow: #FFD000;
+      --accent-blue: #0055FF;
+      --silver: #C5C7C9;
+      --wood: #D2A26D;
+      --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font-stack);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 40px 24px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+
+    header {
+      border-bottom: 2px solid var(--text-main);
+      padding-bottom: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .header-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: var(--text-sub);
+    }
+
+    .tone-tag {
+      background: var(--text-main);
+      color: #FFF;
+      padding: 2px 8px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 64px);
+      letter-spacing: -0.03em;
+      text-transform: lowercase;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .summary {
+      font-size: 18px;
+      max-width: 880px;
+      color: var(--text-sub);
+      font-weight: 400;
+      word-break: keep-all;
+    }
+
+    section {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--text-main);
+      border-left: 4px solid var(--accent-blue);
+      padding-left: 10px;
+      line-height: 1;
+    }
+
+    /* Keywords */
+    .keyword-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+
+    .keyword-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      transition: border-color 0.2s ease;
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .palette-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .swatch {
+      height: 140px;
+      width: 100%;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .palette-info {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .palette-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .palette-name {
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .palette-hex {
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .palette-meta {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin: 4px 0;
+    }
+
+    .role-badge {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--bg);
+      padding: 2px 6px;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .basis-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 6px;
+    }
+
+    .basis-source {
+      background: #E8F0FE;
+      color: var(--accent-blue);
+    }
+
+    .basis-inferred {
+      background: #FFF8E1;
+      color: #996B00;
+    }
+
+    .palette-reason {
+      font-size: 12px;
+      color: var(--text-sub);
+      line-height: 1.4;
+      margin-top: auto;
+    }
+
+    /* CMF */
+    .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .cmf-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cmf-material {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .cmf-finish {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-blue);
+    }
+
+    .cmf-note {
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+
+    /* Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .form-item {
+      background: var(--card-bg);
+      border-left: 2px solid var(--text-main);
+      padding: 20px 24px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Typography */
+    .typo-container {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .typo-direction {
+      font-size: 16px;
+      font-weight: 500;
+      max-width: 700px;
+    }
+
+    .typo-examples {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .typo-specimen {
+      background: var(--bg);
+      padding: 16px 20px;
+      border: 1px solid var(--border);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    /* References Grid */
+    .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .ref-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .ref-image-wrap {
+      width: 100%;
+      height: 220px;
+      background-color: var(--border);
+      overflow: hidden;
+    }
+
+    .ref-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ref-content {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .ref-title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ref-why {
+      font-size: 13px;
+      color: var(--text-sub);
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+
+    .ref-meta {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ref-meta a {
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .ref-meta a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sources List */
+    .sources-list {
+      list-style: none;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sources-list li {
+      font-size: 13px;
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+    }
+
+    .sources-list li::before {
+      content: "—";
+      color: var(--text-sub);
+    }
+
+    .sources-list a {
+      color: var(--text-main);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .sources-list a:hover {
+      color: var(--accent-blue);
+      text-decoration: underline;
+    }
+
+    @media print {
+      body {
+        background: #FFF;
+        color: #000;
+        padding: 0;
+      }
+      .container {
+        gap: 32px;
+      }
+      .keyword-item, .palette-card, .cmf-card, .form-item, .typo-container, .ref-card, .sources-list {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        border-color: #CCC;
+      }
+      .swatch {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-meta">
+        <span>산업디자인 무드보드</span>
+        <span class="tone-tag">Minimal</span>
+        <span class="tone-tag">Distinct</span>
+        <span class="tone-tag">Vivid</span>
+      </div>
+      <h1>minimal toy</h1>
+      <p class="summary">미니멀 토이 카는 복잡한 기계적 요소를 덜어내고 바퀴와 본체의 본질적인 기하학적 실루엣만을 남겨 단단하고 강한 형태감을 형성합니다. 주조 알루미늄과 원목 등 물성이 강조되는 모놀리식 베이스에 비비드한 컬러 포인트를 결합하여 단순하면서도 시각적으로 강렬한 인상을 부여합니다.</p>
+    </header>
+
+    <!-- KEYWORDS -->
+    <section id="keywords">
+      <h2 class="section-title">Design Keywords</h2>
+      <div class="keyword-grid">
+        <div class="keyword-item">Minimalist Archetype(미니멀 원형)</div>
+        <div class="keyword-item">Geometric Character(기하학적 조형성)</div>
+        <div class="keyword-item">Vivid Accent(선명한 강조)</div>
+        <div class="keyword-item">Tactile Simplicity(촉각적 단순성)</div>
+        <div class="keyword-item">Abstract Form(추상적 형태)</div>
+        <div class="keyword-item">Robust Monolith(단단한 일체형)</div>
+      </div>
+    </section>
+
+    <!-- PALETTE -->
+    <section id="palette">
+      <h2 class="section-title">Color Palette</h2>
+      <div class="palette-grid">
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #C5C7C9;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Silver Cast</span>
+              <span class="palette-hex">#C5C7C9</span>
+            </div>
+            <div class="palette-meta">
+              <span class="role-badge">주조색</span>
+              <span class="basis-badge basis-source">자료 근거</span>
+            </div>
+            <p class="palette-reason">'sleek, silver toy car' 언급</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #1E2022;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Graphic Black</span>
+              <span class="palette-hex">#1E2022</span>
+            </div>
+            <div class="palette-meta">
+              <span class="role-badge">보조색</span>
+              <span class="basis-badge basis-source">자료 근거</span>
+            </div>
+            <p class="palette-reason">'black spoiler' 및 'black smokestacks' 언급</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #FFD000;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Vivid Yellow</span>
+              <span class="palette-hex">#FFD000</span>
+            </div>
+            <div class="palette-meta">
+              <span class="role-badge">포인트</span>
+              <span class="basis-badge basis-source">자료 근거</span>
+            </div>
+            <p class="palette-reason">'yellow bodies' 언급</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #0055FF;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Electric Blue</span>
+              <span class="palette-hex">#0055FF</span>
+            </div>
+            <div class="palette-meta">
+              <span class="role-badge">포인트</span>
+              <span class="basis-badge basis-source">자료 근거</span>
+            </div>
+            <p class="palette-reason">'blue accents' 언급</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #D2A26D;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Natural Wood</span>
+              <span class="palette-hex">#D2A26D</span>
+            </div>
+            <div class="palette-meta">
+              <span class="role-badge">보조색</span>
+              <span class="basis-badge basis-inferred">추정</span>
+            </div>
+            <p class="palette-reason">추정: 수집 자료에 언급된 plywood 및 목재 완구 소재에서 유추한 자연스러운 원목 색조</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CMF -->
+    <section id="cmf">
+      <h2 class="section-title">Color, Material, Finish</h2>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-finish">Bead-blasted Matte</div>
+          <h3 class="cmf-material">Cast Aluminum</h3>
+          <p class="cmf-note">업사이클링 알루미늄을 주조하여 제작하는 지속 가능하고 묵직한 본체 매스</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-finish">Smooth Satin Clear</div>
+          <h3 class="cmf-material">Curved Plywood</h3>
+          <p class="cmf-note">부드러운 곡률을 부여해 따뜻한 촉감과 조형적 유기성을 제공하는 프레임</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-finish">High-density Molded Finish</div>
+          <h3 class="cmf-material">Solid Polymer / Rubber</h3>
+          <p class="cmf-note">선명한 비비드 컬러와 조작감을 강조하는 휠 및 인터랙션 요소</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM -->
+    <section id="form">
+      <h2 class="section-title">Form &amp; Language</h2>
+      <div class="form-grid">
+        <div class="form-item">복잡한 디테일을 걷어내고 자동차의 본질만 남긴 극단적 기하학 실루엣</div>
+        <div class="form-item">롱 휠베이스와 단순화된 바디 매스가 이루는 단단하고 명료한 프로포션</div>
+        <div class="form-item">파팅 라인을 극소화하여 덩어리감이 강조되는 모놀리식(Monolithic) 볼륨</div>
+        <div class="form-item">손으로 쥐고 굴리기 용이하도록 인체공학적 조작점을 부여한 대담한 곡면과 직선의 대비</div>
+      </div>
+    </section>
+
+    <!-- REFERENCES -->
+    <section id="refs">
+      <h2 class="section-title">Visual References</h2>
+      <div class="refs-grid">
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.designboom.com/twitterimages/uploads/2026/04/nivola-home-driving-simulator-adriano-design-designboom-1200.jpg" alt="toy car aesthetics inform domestic driving simulator made of curved aluminum and plywood" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">toy car aesthetics inform domestic driving simulator made of curved aluminum and plywood</h3>
+            <p class="ref-why">완구 자동차의 추상적 기하학과 최소한의 조형 언어를 곡면 알루미늄 및 합판 구조로 구현한 사례</p>
+            <div class="ref-meta">
+              <span>designboom.com</span>
+              <a href="https://www.designboom.com/technology/toy-car-aesthetics-domestic-driving-simulator-curved-aluminum-plywood-adriano-design" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/1276055_title__114991_iSPbhzhOK_sharing.jpg" alt="Formula 1-year-old - by Zhe Ji / Core77 Design Awards" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">Formula 1-year-old - by Zhe Ji / Core77 Design Awards</h3>
+            <p class="ref-why">업사이클링 알루미늄 주조 공정을 활용하여 미니멀하고 성별 구분이 없는 원형적 형태의 장난감 차를 제안함</p>
+            <div class="ref-meta">
+              <span>designawards.core77.com</span>
+              <a href="https://designawards.core77.com/personal-accessory/114991/Formula-1-year-old" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://s3files.core77.com/blog/images/1277520_201041_114991_5CuNA9Tax.jpg" alt="Formula 1-year-old Minimal Toy Car Detail" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">Formula 1-year-old Minimal Toy Car Detail</h3>
+            <p class="ref-why">은색 금속 바디의 매끄러운 추상적 형태와 미니멀한 실루엣 캐릭터를 직관적으로 전달</p>
+            <div class="ref-meta">
+              <span>s3files.core77.com</span>
+              <a href="https://designawards.core77.com/personal-accessory/114991/Formula-1-year-old" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2023/11/teenage-engineering-grip-car-tests-how-far-your-minimalism-loyalty-can-go/teenage-engineering-grip-car-4.jpg" alt="Teenage Engineering Grip Car tests how far your minimalism loyalty can go" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">Teenage Engineering Grip Car tests how far your minimalism loyalty can go</h3>
+            <p class="ref-why">세장형 바디와 4개의 휠이라는 최소한의 구성 요소만으로 자동차의 캐릭터를 표현한 미니멀 디자인</p>
+            <div class="ref-meta">
+              <span>yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2023/11/22/teenage-engineering-grip-car-tests-how-far-your-minimalism-loyalty-can-go" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.designboom.com/twitterimages/uploads/2022/10/kilow-electric-off-roader-designboom-1200.jpg" alt="tiny, lightweight, and practical, kilow's electric off-roader looks like a real toy for grown-ups" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">tiny, lightweight, and practical, kilow's electric off-roader looks like a real toy for grown-ups</h3>
+            <p class="ref-why">Less is More 모토를 바탕으로 불필요한 요소를 걷어내고 완구 특유의 비례와 순수한 캐릭터를 실차로 구현</p>
+            <div class="ref-meta">
+              <span>designboom.com</span>
+              <a href="https://www.designboom.com/technology/tiny-lightweight-practical-kilow-electric-off-roader-la-bagnole-10-24-2022" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.designboom.com/twitterimages/uploads/2025/07/3D-printed-racing-toy-miniature-cars-steering-wheel-arcade-games-wontonnn-designboom-fb.jpg" alt="3D printed racing toy with mini cars revives days of arcade games" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">3D printed racing toy with mini cars revives days of arcade games</h3>
+            <p class="ref-why">간결한 형태의 미니어처 카와 조작 장치를 통해 놀이 본연의 단순한 상호작용성을 시각화함</p>
+            <div class="ref-meta">
+              <span>designboom.com</span>
+              <a href="https://www.designboom.com/technology/3d-printed-racing-toy-miniature-cars-steering-wheel-arcade-games-wontonnn-07-18-2025" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.designboom.com/wp-content/uploads/2025/10/lamborghini-centro-stile-manifesto-concept-designboom-03.jpg" alt="Lamborghini Centro Stile Manifesto Concept" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">Lamborghini Centro Stile Manifesto Concept</h3>
+            <p class="ref-why">단순화된 바디와 기하학적 라이팅 요소를 결합하여 강한 형태적 캐릭터를 구축하는 참조 자료</p>
+            <div class="ref-meta">
+              <span>designboom.com</span>
+              <a href="https://www.designboom.com" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrap">
+            <img src="https://www.designboom.com/wp-content/uploads/2014/08/toyota-asks-kids-to-design-dream-car-future-designboom-10.jpg" alt="Toyota Asks Kids to Design Dream Car" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <h3 class="ref-title">Toyota Asks Kids to Design Dream Car</h3>
+            <p class="ref-why">선명한 비비드 컬러와 단순한 기하 매스를 결합한 원형적 놀이 오브제의 시각적 특성을 반영</p>
+            <div class="ref-meta">
+              <span>designboom.com</span>
+              <a href="https://www.designboom.com" target="_blank" rel="noopener">출처 보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section id="typography">
+      <h2 class="section-title">Typography</h2>
+      <div class="typo-container">
+        <p class="typo-direction">장식을 배제하고 조형적 명료성을 극대화한 현대적이고 단단한 산세리프</p>
+        <div class="typo-examples">
+          <div class="typo-specimen">Geometric Sans-serif</div>
+          <div class="typo-specimen">Neo-Grotesque</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOURCES -->
+    <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Cast Aluminum · Bead-blasted Matte</div><div class="st-h">Curved Plywood · Smooth Satin Clear</div><div class="st-h">Solid Polymer / Rubber · High-density Molded Finish</div><div class="st-r"><span class="st-sw" style="background:#C5C7C9"></span><b>Silver Cast</b><br><small>#C5C7C9 · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6c6d6f"/><stop offset="0.25" stop-color="#dfe0e1"/><stop offset="0.5" stop-color="#C5C7C9"/><stop offset="0.75" stop-color="#dfe0e1"/><stop offset="1" stop-color="#6c6d6f"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#cecfd1"/><stop offset="1" stop-color="#949597"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#cecfd1"/><stop offset="1" stop-color="#949597"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#C5C7C9"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)" fill-opacity="0.25"/></svg></div><div class="st-r"><span class="st-sw" style="background:#1E2022"></span><b>Graphic Black</b><br><small>#1E2022 · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#111213"/><stop offset="0.25" stop-color="#838485"/><stop offset="0.5" stop-color="#1E2022"/><stop offset="0.75" stop-color="#838485"/><stop offset="1" stop-color="#111213"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#404143"/><stop offset="1" stop-color="#17181a"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#404143"/><stop offset="1" stop-color="#17181a"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#1E2022"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)" fill-opacity="0.25"/></svg></div><div class="st-r"><span class="st-sw" style="background:#FFD000"></span><b>Vivid Yellow</b><br><small>#FFD000 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8c7200"/><stop offset="0.25" stop-color="#ffe573"/><stop offset="0.5" stop-color="#FFD000"/><stop offset="0.75" stop-color="#ffe573"/><stop offset="1" stop-color="#8c7200"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffd726"/><stop offset="1" stop-color="#bf9c00"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffd726"/><stop offset="1" stop-color="#bf9c00"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#FFD000"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)" fill-opacity="0.25"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFD000"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1E2022" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#FFD000" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1E2022" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1E2022" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MINIMAL TOY</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#1E2022"/><circle cx="120" cy="52" r="26" fill="none" stroke="#FFD000" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#FFD000" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#FFD000" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#FFD000" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MINIMAL TOY</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFD000"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MINIMAL TOY</text></svg></div></div>
+</section>
+<section id="sources">
+      <h2 class="section-title">Sources</h2>
+      <ul class="sources-list">
+        <li>
+          <a href="https://www.designboom.com/technology/toy-car-aesthetics-domestic-driving-simulator-curved-aluminum-plywood-adriano-design" target="_blank" rel="noopener">toy car aesthetics inform domestic driving simulator made of curved aluminum and plywood</a>
+        </li>
+        <li>
+          <a href="https://designawards.core77.com/personal-accessory/114991/Formula-1-year-old" target="_blank" rel="noopener">Formula 1-year-old - by Zhe Ji / Core77 Design Awards</a>
+        </li>
+        <li>
+          <a href="https://designawards.core77.com/personal-accessory/114991/Formula-1-year-old" target="_blank" rel="noopener">Formula 1-year-old Minimal Toy Car Detail</a>
+        </li>
+        <li>
+          <a href="https://www.yankodesign.com/2023/11/22/teenage-engineering-grip-car-tests-how-far-your-minimalism-loyalty-can-go" target="_blank" rel="noopener">Teenage Engineering Grip Car tests how far your minimalism loyalty can go</a>
+        </li>
+        <li>
+          <a href="https://www.designboom.com/technology/tiny-lightweight-practical-kilow-electric-off-roader-la-bagnole-10-24-2022" target="_blank" rel="noopener">tiny, lightweight, and practical, kilow's electric off-roader looks like a real toy for grown-ups</a>
+        </li>
+        <li>
+          <a href="https://www.designboom.com/technology/3d-printed-racing-toy-miniature-cars-steering-wheel-arcade-games-wontonnn-07-18-2025" target="_blank" rel="noopener">3D printed racing toy with mini cars revives days of arcade games</a>
+        </li>
+        <li>
+          <a href="https://www.designboom.com" target="_blank" rel="noopener">Lamborghini Centro Stile Manifesto Concept</a>
+        </li>
+        <li>
+          <a href="https://www.designboom.com" target="_blank" rel="noopener">Toyota Asks Kids to Design Dream Car</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
