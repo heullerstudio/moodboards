@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>approve 2 - Industrial Design Moodboard</title>
+  <meta property="og:title" content="approve 2">
+  <meta property="og:description" content="아이방 공간을 위해 밝고 경쾌한 파스텔·원색 컬러 팔레트와 부드러운 라운디드 폼팩터를 결합했습니다. 휴머노이드나 모듈형 조형 요소를 도입하고 헤드 조절 및 터치 인터랙션을 더해 미니멀하면서도 위트 있는 감성을 전합니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2021/03/Mr.Watt_playful_customizable_dimmable_desk_lamp.jpg">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #f7f7f5;
+      color: #2D2D2D;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+    }
+    
+    /* Header */
+    header {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+      border-left: 8px solid #FCE205;
+    }
+    .header-badge {
+      display: inline-block;
+      background-color: #A3D9C9;
+      color: #2D2D2D;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    header p.tone {
+      font-size: 1.1rem;
+      color: #666;
+      font-weight: 600;
+      margin-bottom: 20px;
+      text-transform: capitalize;
+    }
+    header p.summary {
+      font-size: 1.05rem;
+      color: #444;
+      max-width: 900px;
+      word-break: keep-all;
+    }
+
+    /* Section Common */
+    section {
+      background: #ffffff;
+      padding: 36px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    section h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #2D2D2D;
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 12px;
+    }
+
+    /* Keywords */
+    .keywords-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .keyword-card {
+      background: #fdfdfd;
+      border: 2px solid #f0f0e8;
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #2D2D2D;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.2s ease;
+    }
+    .keyword-card::before {
+      content: "";
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: #FCE205;
+    }
+    .keyword-card:nth-child(2n)::before { background-color: #A3D9C9; }
+    .keyword-card:nth-child(3n)::before { background-color: #E5B2B8; }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .palette-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #eee;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .swatch {
+      height: 120px;
+      width: 100%;
+      position: relative;
+    }
+    .palette-info {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-grow: 1;
+    }
+    .palette-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .palette-name {
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .palette-role {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #f0f0f0;
+      color: #555;
+    }
+    .palette-hex {
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: #777;
+    }
+    .palette-reason {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 4px;
+      word-break: keep-all;
+    }
+
+    /* CMF */
+    .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .cmf-card {
+      background: #fafaf8;
+      border-radius: 14px;
+      padding: 24px;
+      border: 1px solid #eaeae0;
+    }
+    .cmf-material {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #2D2D2D;
+      margin-bottom: 6px;
+    }
+    .cmf-finish {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #2D2D2D;
+      background: #E5B2B8;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .cmf-note {
+      font-size: 0.95rem;
+      color: #555;
+      word-break: keep-all;
+    }
+
+    /* Form */
+    .form-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      list-style: none;
+    }
+    .form-item {
+      background: #fcfcfc;
+      border-left: 4px solid #A3D9C9;
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #333;
+      word-break: keep-all;
+      border-top: 1px solid #f0f0f0;
+      border-right: 1px solid #f0f0f0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    /* Refs */
+    .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .ref-card {
+      border: 1px solid #eee;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+    }
+    .ref-img-wrap {
+      width: 100%;
+      height: 220px;
+      background: #f0f0f0;
+      overflow: hidden;
+      position: relative;
+    }
+    .ref-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .ref-content {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+    .ref-site {
+      font-size: 0.8rem;
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .ref-site:hover {
+      text-decoration: underline;
+    }
+    .ref-why {
+      font-size: 0.9rem;
+      color: #444;
+      font-weight: 500;
+      line-height: 1.4;
+      word-break: keep-all;
+    }
+
+    /* Typography */
+    .topo-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .topo-direction {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #2D2D2D;
+      background: #fffbe6;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid #FCE205;
+    }
+    .topo-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .topo-tag {
+      background: #f4f4f4;
+      padding: 10px 18px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #2D2D2D;
+      border: 1px solid #ddd;
+    }
+
+    /* Sources */
+    .sources-list {
+      list-style-type: decimal;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sources-list li {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    .sources-list a {
+      color: #2D2D2D;
+      text-decoration: underline;
+      word-break: break-all;
+    }
+    .sources-list a:hover {
+      color: #0066cc;
+    }
+
+    /* Print styling */
+    @media print {
+      body {
+        background-color: #ffffff;
+        color: #000000;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .container {
+        gap: 30px;
+      }
+      header, section {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+      }
+      .keyword-card, .palette-card, .cmf-card, .ref-card {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="header-badge">Industrial Design Moodboard</span>
+      <h1>approve 2</h1>
+      <p class="tone">Tone: playful bright minimal</p>
+      <p class="summary">아이방 공간을 위해 밝고 경쾌한 파스텔·원색 컬러 팔레트와 부드러운 라운디드 폼팩터를 결합했습니다. 휴머노이드나 모듈형 조형 요소를 도입하고 헤드 조절 및 터치 인터랙션을 더해 미니멀하면서도 위트 있는 감성을 전합니다.</p>
+    </header>
+
+    <!-- 1. Keywords -->
+    <section id="keywords">
+      <h2>Keywords</h2>
+      <div class="keywords-grid">
+        <div class="keyword-card">Humanoid Form (휴머노이드 형태)</div>
+        <div class="keyword-card">Playful Minimalism (위트 있는 미니멀리즘)</div>
+        <div class="keyword-card">Articulated Structure (관절형 구조)</div>
+        <div class="keyword-card">Bright Accent Colors (밝은 악센트 컬러)</div>
+        <div class="keyword-card">Soft Geometry (부드러운 조형)</div>
+        <div class="keyword-card">Child-friendly Design (친아동적 디자인)</div>
+      </div>
+    </section>
+
+    <!-- 2. Palette -->
+    <section id="palette">
+      <h2>Color Palette</h2>
+      <div class="palette-grid">
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #FCE205;"></div>
+          <div class="palette-info">
+            <div class="palette-head">
+              <span class="palette-name">Sunshine Yellow</span>
+              <span class="palette-role">포인트</span>
+            </div>
+            <span class="palette-hex">#FCE205</span>
+            <p class="palette-reason">Nod Lamp 및 아이방 램프 디자인의 핵심 밝은 노란색 톤</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #FFFFFF; border-bottom: 1px solid #eee;"></div>
+          <div class="palette-info">
+            <div class="palette-head">
+              <span class="palette-name">Cloud White</span>
+              <span class="palette-role">주조색</span>
+            </div>
+            <span class="palette-hex">#FFFFFF</span>
+            <p class="palette-reason">Nod Lamp의 Cloud White 및 미니멀한 메인 바디 톤</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #A3D9C9;"></div>
+          <div class="palette-info">
+            <div class="palette-head">
+              <span class="palette-name">Soft Mint Green</span>
+              <span class="palette-role">보조색</span>
+            </div>
+            <span class="palette-hex">#A3D9C9</span>
+            <p class="palette-reason">아이방 보조 조명 이미지에 적용된 파스텔 민트 톤</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #2D2D2D;"></div>
+          <div class="palette-info">
+            <div class="palette-head">
+              <span class="palette-name">Graphite Black</span>
+              <span class="palette-role">포인트</span>
+            </div>
+            <span class="palette-hex">#2D2D2D</span>
+            <p class="palette-reason">Nod Lamp 관절 및 라인 디테일에 사용된 차분한 흑색</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #E5B2B8;"></div>
+          <div class="palette-info">
+            <div class="palette-head">
+              <span class="palette-name">Ash Pink</span>
+              <span class="palette-role">보조색</span>
+            </div>
+            <span class="palette-hex">#E5B2B8</span>
+            <p class="palette-reason">Nod Lamp 시그니처 파스텔 톤</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CMF -->
+    <section id="cmf">
+      <h2>CMF (Color, Material, Finish)</h2>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-material">ABS / Polycarbonate</div>
+          <div class="cmf-finish">Matte soft-touch coating</div>
+          <p class="cmf-note">아이들의 촉감을 고려한 부드럽고 무광인 안전 소재 마감</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-material">Powder-coated Aluminum</div>
+          <div class="cmf-finish">Satin finish</div>
+          <p class="cmf-note">내구성이 높고 가벼운 관절부 및 구조체 마감</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Form -->
+    <section id="form">
+      <h2>Form & Structure</h2>
+      <ul class="form-list">
+        <li class="form-item">휴머노이드 또는 캐릭터를 연상시키는 직관적이고 친근한 비례</li>
+        <li class="form-item">각도 조절이 가능한 구형/원통형 헤드 구조</li>
+        <li class="form-item">곡면 처리된 모서리로 안전성과 미니멀함을 동시에 확보한 조형</li>
+        <li class="form-item">패팅, 틸팅 등 아이들의 재미있는 인터랙션을 유도하는 기능적 디테일</li>
+      </ul>
+    </section>
+
+    <!-- 5. Refs -->
+    <section id="refs">
+      <h2>Design References</h2>
+      <div class="refs-grid">
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2021/03/Mr.Watt_playful_customizable_dimmable_desk_lamp.jpg" alt="This playful, customizable lamp makes ‘Happiness’ a design feature - Yanko Design" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://www.yankodesign.com/2021/02/28/this-playful-customizable-lamp-makes-happiness-a-design-feature" class="ref-site" target="_blank" rel="noopener noreferrer">yankodesign.com</a>
+            <p class="ref-why">머리를 두드려 밝기를 조절하는 휴머노이드 형태의 위트 있고 미니멀한 조명 사례</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2023/08/nod-lamp/nod_lamp_yanko_design_01.jpg" alt="Minimalist Primary Colored Lamp With A Rotatable Head Adds a Playful Touch To Your Workdesk – Yanko Design" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://www.yankodesign.com/2023/08/17/minimalist-primary-colored-lamp-with-a-rotatable-head-adds-a-playful-touch-to-your-workdesk" class="ref-site" target="_blank" rel="noopener noreferrer">yankodesign.com</a>
+            <p class="ref-why">회전 가능한 헤드와 비비드/파스텔 컬러가 조화로운 미니멀 스탠드 조명</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202651/1122/flower-table-lamp-18-q.jpg" alt="A playful minimal children room lamp shaped like a glowing yellow flower" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202651/1122/flower-table-lamp-18-q.jpg" class="ref-site" target="_blank" rel="noopener noreferrer">assets.weimgs.com</a>
+            <p class="ref-why">꽃 모티프 조형과 원색 컬러가 돋보이는 아동용 밝은 조명 디자인</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            
+          </div>
+          <div class="ref-content">
+            <a href="https://cb.scene7.com/is/image/Crate/CB_F25_110_TFL_04_Hero_001_PDP/$web_plp_card_mobile$/261220004031/CB_F25_110_TFL_04_Hero_001_PDP.jpg" class="ref-site" target="_blank" rel="noopener noreferrer">cb.scene7.com</a>
+            <p class="ref-why">파스텔 민트 컬러 기반의 심플하고 유연한 아동용 사이드 테이블 램프</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2013/04/02/miffy_01.jpg" alt="Modern Miffy the Bright Bunny - Yanko Design" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://www.yankodesign.com/2013/04/03/modern-miffy-the-bright-bunny" class="ref-site" target="_blank" rel="noopener noreferrer">yankodesign.com</a>
+            <p class="ref-why">아이 친화적인 캐릭터 폼을 극도로 절제된 미니멀 라인으로 재해석한 조명</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202628/0521/polly-modern-metal-table-lamp-13-q.jpg" alt="A playful minimal children room lamp in soft yellow" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202628/0521/polly-modern-metal-table-lamp-13-q.jpg" class="ref-site" target="_blank" rel="noopener noreferrer">assets.weimgs.com</a>
+            <p class="ref-why">앙증맞은 노란색 모듈형 디자인으로 아이방 인테리어에 유쾌한 포인트 제공</p>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.designboom.com/twitterimages/uploads/2023/08/kazuhiro-yamanaka-roll-with-me-light-designboom-1200.jpg" alt="kazuhiro yamanaka rolls up A3 paper for playful lighting fixture" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <a href="https://www.designboom.com/design/kazuhiro-yamanaka-roll-with-me-a3-paper-power-cable-lighting-fixture-08-29-2023" class="ref-site" target="_blank" rel="noopener noreferrer">designboom.com</a>
+            <p class="ref-why">단순한 요소를 창의적으로 결합하여 완성한 미니멀하고 위트 있는 구조</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Typography -->
+    <section id="typography">
+      <h2>Typography</h2>
+      <div class="topo-container">
+        <div class="topo-direction">
+          동글동글하고 기하학적인 라운디드 산세리프 계열로 친근함 연출
+        </div>
+        <div class="topo-examples">
+          <span class="topo-tag">Rounded Sans-serif (Nunito, Varela Round)</span>
+          <span class="topo-tag">Geometric Sans-serif (Futura, Circular)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sources -->
+    <section id="sources">
+      <h2>Sources</h2>
+      <ol class="sources-list">
+        <li>
+          <a href="https://www.yankodesign.com/2021/02/28/this-playful-customizable-lamp-makes-happiness-a-design-feature" target="_blank" rel="noopener noreferrer">This playful, customizable lamp makes ‘Happiness’ a design feature - Yanko Design</a>
+        </li>
+        <li>
+          <a href="https://www.yankodesign.com/2023/08/17/minimalist-primary-colored-lamp-with-a-rotatable-head-adds-a-playful-touch-to-your-workdesk" target="_blank" rel="noopener noreferrer">Minimalist Primary Colored Lamp With A Rotatable Head Adds a Playful Touch To Your Workdesk – Yanko Design</a>
+        </li>
+        <li>
+          <a href="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202651/1122/flower-table-lamp-18-q.jpg" target="_blank" rel="noopener noreferrer">A playful minimal children room lamp shaped like a glowing yellow flower</a>
+        </li>
+        <li>
+          <a href="https://cb.scene7.com/is/image/Crate/CB_F25_110_TFL_04_Hero_001_PDP/$web_plp_card_mobile$/261220004031/CB_F25_110_TFL_04_Hero_001_PDP.jpg" target="_blank" rel="noopener noreferrer">A playful minimal children room lamp in soft mint green</a>
+        </li>
+        <li>
+          <a href="https://www.yankodesign.com/2013/04/03/modern-miffy-the-bright-bunny" target="_blank" rel="noopener noreferrer">Modern Miffy the Bright Bunny - Yanko Design</a>
+        </li>
+        <li>
+          <a href="https://assets.weimgs.com/weimgs/rk/images/wcm/products/202628/0521/polly-modern-metal-table-lamp-13-q.jpg" target="_blank" rel="noopener noreferrer">A playful minimal children room lamp in soft yellow</a>
+        </li>
+        <li>
+          <a href="https://www.designboom.com/design/kazuhiro-yamanaka-roll-with-me-a3-paper-power-cable-lighting-fixture-08-29-2023" target="_blank" rel="noopener noreferrer">kazuhiro yamanaka rolls up A3 paper for playful lighting fixture</a>
+        </li>
+      </ol>
+    </section>
+  </div>
+</body>
+</html>
