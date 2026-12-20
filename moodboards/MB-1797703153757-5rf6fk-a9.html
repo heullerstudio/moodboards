@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>claude test 01 - Moodboard</title>
+  <meta property="og:title" content="claude test 01">
+  <meta property="og:description" content="본 리서치는 데스크 공간 점유를 최소화하고 사용자에게 다감각적 경험을 제공하는 미니멀리즘 데스크 조명 디자인 요소들을 다룹니다. 압출 알루미늄과 내추럴 우드 CMF의 조화, 3축 관절 및 접이식 슬림 메커니즘, 바이오리듬 대응 광원 설계를 중심으로 산업디자인 방향성을 제시합니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2021/12/smart_diffuser_lamp_layout.jpg">
+  <style>
+    :root {
+      --bg-main: #F4F4F6;
+      --text-main: #3A3D40;
+      --text-muted: #62666A;
+      --accent-copper: #B87333;
+      --accent-wood: #8B5A2B;
+      --card-bg: #FFFFFF;
+      --border-color: #E2E2E6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--text-main);
+    }
+
+    .header-tag {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-copper);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 2.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+
+    .summary {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 900px;
+      word-break: keep-all;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-main);
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: var(--border-color);
+    }
+
+    /* Keywords */
+    .keyword-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .keyword-chip {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      padding: 10px 18px;
+      border-radius: 4px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .color-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .color-swatch {
+      height: 120px;
+      width: 100%;
+    }
+
+    .color-info {
+      padding: 16px;
+      flex: 1;
+    }
+
+    .color-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .color-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .color-role {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--bg-main);
+      color: var(--text-muted);
+    }
+
+    .color-hex {
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: var(--accent-copper);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+
+    .color-reason {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* CMF */
+    .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .cmf-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--text-main);
+      padding: 20px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .cmf-material {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .cmf-finish {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-copper);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .cmf-note {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Form */
+    .form-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .form-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      padding: 24px;
+      border-radius: 6px;
+      display: flex;
+      gap: 16px;
+    }
+
+    .form-num {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent-copper);
+      line-height: 1;
+    }
+
+    .form-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    /* References */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .ref-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-img-wrap {
+      width: 100%;
+      height: 220px;
+      background-color: var(--bg-main);
+      overflow: hidden;
+    }
+
+    .ref-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ref-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .ref-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .ref-why {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .ref-caption {
+      font-size: 0.8rem;
+      border-top: 1px solid var(--border-color);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ref-site {
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .ref-link {
+      color: var(--accent-copper);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .ref-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Typography */
+    .typo-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      padding: 28px;
+      border-radius: 6px;
+    }
+
+    .typo-direction {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: var(--text-main);
+    }
+
+    .typo-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .typo-tag {
+      background: var(--bg-main);
+      border: 1px solid var(--border-color);
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    /* Sources */
+    .sources-list {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 20px;
+      list-style: none;
+    }
+
+    .source-item {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .source-item:last-child {
+      border-bottom: none;
+    }
+
+    .source-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .source-url {
+      font-size: 0.85rem;
+      color: var(--accent-copper);
+      word-break: break-all;
+      text-decoration: none;
+    }
+
+    .source-url:hover {
+      text-decoration: underline;
+    }
+
+    @media print {
+      body {
+        background-color: #FFFFFF;
+        color: #000000;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      section, .color-card, .cmf-card, .form-card, .ref-card, .typo-box, .sources-list {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-tag">Industrial Design Moodboard</div>
+      <h1>claude test 01</h1>
+      <p class="summary">본 리서치는 데스크 공간 점유를 최소화하고 사용자에게 다감각적 경험을 제공하는 미니멀리즘 데스크 조명 디자인 요소들을 다룹니다. 압출 알루미늄과 내추럴 우드 CMF의 조화, 3축 관절 및 접이식 슬림 메커니즘, 바이오리듬 대응 광원 설계를 중심으로 산업디자인 방향성을 제시합니다.</p>
+    </header>
+
+    <section id="keywords">
+      <h2 class="section-title">Keywords</h2>
+      <div class="keyword-grid">
+        <div class="keyword-chip">Minimalism(미니멀리즘)</div>
+        <div class="keyword-chip">Space-Saving(공간 절약)</div>
+        <div class="keyword-chip">Multisensorial(다감각적 경험)</div>
+        <div class="keyword-chip">Extruded Aluminium(압출 알루미늄)</div>
+        <div class="keyword-chip">Biorhythm Lighting(바이오리듬 조명)</div>
+        <div class="keyword-chip">Ergonomic Joint(인체공학적 관절)</div>
+      </div>
+    </section>
+
+    <section id="palette">
+      <h2 class="section-title">Color Palette</h2>
+      <div class="palette-grid">
+        <div class="color-card">
+          <div class="color-swatch" style="background-color: #F4F4F6; border-bottom: 1px solid var(--border-color);"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Frosted White</span>
+              <span class="color-role">주조색</span>
+            </div>
+            <div class="color-hex">#F4F4F6</div>
+            <div class="color-reason">프로스티드 아크릴 글래스 및 미니멀한 조명 하우징의 주된 컬러</div>
+          </div>
+        </div>
+        <div class="color-card">
+          <div class="color-swatch" style="background-color: #3A3D40;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Anodized Slate</span>
+              <span class="color-role">보조색</span>
+            </div>
+            <div class="color-hex">#3A3D40</div>
+            <div class="color-reason">압출 알루미늄 프로파일 및 메탈릭 프레임의 주요 톤</div>
+          </div>
+        </div>
+        <div class="color-card">
+          <div class="color-swatch" style="background-color: #8B5A2B;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Warm Natural Wood</span>
+              <span class="color-role">보조색</span>
+            </div>
+            <div class="color-hex">#8B5A2B</div>
+            <div class="color-reason">Gingko 디자인 등 자연 친화적 온기를 더하는 우드 바디 소재</div>
+          </div>
+        </div>
+        <div class="color-card">
+          <div class="color-swatch" style="background-color: #B87333;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Metallic Copper</span>
+              <span class="color-role">포인트</span>
+            </div>
+            <div class="color-hex">#B87333</div>
+            <div class="color-reason">Gingko 디자인의 디테일 및 디퓨저 부분 코퍼 포인트</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cmf">
+      <h2 class="section-title">CMF (Color, Material, Finish)</h2>
+      <div class="cmf-grid">
+        <div class="cmf-card" style="border-left-color: #8B5A2B;">
+          <div class="cmf-material">Natural Wood</div>
+          <div class="cmf-finish">Matt / Oiled Finish</div>
+          <div class="cmf-note">따뜻하고 따스한 감성을 전달하는 하우징 소재</div>
+        </div>
+        <div class="cmf-card" style="border-left-color: #3A3D40;">
+          <div class="cmf-material">Extruded Aluminium</div>
+          <div class="cmf-finish">Anodized Matt Finish</div>
+          <div class="cmf-note">정교하고 슬림한 기둥 구조 및 폴딩 메커니즘용 고강도 알루미늄</div>
+        </div>
+        <div class="cmf-card" style="border-left-color: #B87333;">
+          <div class="cmf-material">Frosted Acrylic Glass</div>
+          <div class="cmf-finish">Satin Diffuse Finish</div>
+          <div class="cmf-note">눈부심을 방지하고 부드러운 산광 효과를 연출하는 디퓨저 덮개</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="form">
+      <h2 class="section-title">Form & Structure</h2>
+      <div class="form-list">
+        <div class="form-card">
+          <div class="form-num">01</div>
+          <div class="form-text">직선 및 단순 기하학적 형태의 최소주의 실루엣</div>
+        </div>
+        <div class="form-card">
+          <div class="form-num">02</div>
+          <div class="form-text">3중 관절(Joint) 및 슬림 컬럼 형태의 접이식 폴딩 비례</div>
+        </div>
+        <div class="form-card">
+          <div class="form-num">03</div>
+          <div class="form-text">테이블 가장자리에 고정 가능한 클립형 및 모놀리식 일체형 구조 디테일</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="refs">
+      <h2 class="section-title">Design References</h2>
+      <div class="ref-grid">
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2021/12/smart_diffuser_lamp_layout.jpg" alt="Gingko’s Smart Aroma Diffuser doubles up as the perfect minimalist Desk Light" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Gingko’s Smart Aroma Diffuser doubles up as the perfect minimalist Desk Light</div>
+            <div class="ref-why">디퓨저 기능과 미니멀 스칸디나비아 감성 조명을 결합한 다감각적 제품 사례</div>
+            <div class="ref-caption">
+              <span class="ref-site">yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2021/12/01/gingkos-smart-aroma-diffuser-doubles-up-as-the-perfect-minimalist-desk-light" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2024/02/minimalist-desk-lamp-is-a-flexible-and-functional-space-saver/1.jpg" alt="Minimalist desk lamp is a flexible and functional space saver" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Minimalist desk lamp is a flexible and functional space saver</div>
+            <div class="ref-why">데스크 공간 점유를 최소화하는 클립형 미니멀 조명 구조 리서치</div>
+            <div class="ref-caption">
+              <span class="ref-site">yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2024/02/20/minimalist-desk-lamp-is-a-flexible-and-functional-space-saver" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.red-dot.org/fileadmin/_processed_/6/d/csm_03-01439-2019PD-1_a3a5ef9b1e.jpg" alt="Red Dot Design Award: Mi" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Red Dot Design Award: Mi</div>
+            <div class="ref-why">3개 관절 구조와 시력 보호, 스마트 제어 기능을 갖춘 미니멀 데스크 램프 레퍼런스</div>
+            <div class="ref-caption">
+              <span class="ref-site">red-dot.org</span>
+              <a href="https://www.red-dot.org/project/mi-37154" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.red-dot.org/fileadmin/_processed_/a/a/csm_03-01794-2026PD.1327074_CO_a84daaa541.jpg" alt="Red Dot Design Award: Lumino Desk table lamp" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Red Dot Design Award: Lumino Desk table lamp</div>
+            <div class="ref-why">압출 알루미늄 기반의 슬림 폴딩 구조 및 바이오리듬 맞춤형 색온도 제어 사례</div>
+            <div class="ref-caption">
+              <span class="ref-site">red-dot.org</span>
+              <a href="https://www.red-dot.org/project/lumino-desk-table-lamp-85443" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2023/11/minimalist-lamp-uses-simple-linear-shapes-to-create-a-functional-and-ambient-light-source/1.jpg" alt="Minimalist lamp uses simple, linear shapes to create a functional and ambient light source" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Minimalist lamp uses simple, linear shapes to create a functional and ambient light source</div>
+            <div class="ref-why">단순한 선형 요소를 조형화하여 은은한 무드등과 작업 조명을 동시 만족하는 디자인 분석</div>
+            <div class="ref-caption">
+              <span class="ref-site">yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2023/11/13/minimalist-lamp-uses-simple-linear-shapes-to-create-a-functional-and-ambient-light-source" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2021/11/this-playfully-polygonal-lamp-makes-the-perfect-addition-to-any-minimal-workspace/this_octagonal_design_lets_you_easily_adjust_the_lamps_angle.jpg" alt="This playfully polygonal lamp makes the perfect addition to any minimal workspace" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">This playfully polygonal lamp makes the perfect addition to any minimal workspace</div>
+            <div class="ref-why">다각형 폼팩터의 회전을 통해 직관적으로 각도를 조절하는 조작 형태 리서치</div>
+            <div class="ref-caption">
+              <span class="ref-site">yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2021/11/27/this-playfully-polygonal-lamp-makes-the-perfect-addition-to-any-minimal-workspace" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2012/09/26/task_01.jpg" alt="Screwless Glueless Wonder" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Screwless Glueless Wonder</div>
+            <div class="ref-why">나사나 접착제 없이 조립되는 지속가능한 결합 메커니즘 디자인 사례</div>
+            <div class="ref-caption">
+              <span class="ref-site">yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2012/09/27/screwless-glueless-wonder" target="_blank" rel="noopener noreferrer" class="ref-link">View Original →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="typography">
+      <h2 class="section-title">Typography Direction</h2>
+      <div class="typo-box">
+        <div class="typo-direction">미니멀하고 현대적인 산세리프 중심의 구조적 타이포그래피</div>
+        <div class="typo-examples">
+          <span class="typo-tag">Helvetica Neue / Neo-Grotesk 계열</span>
+          <span class="typo-tag">Futura / Geometric Sans 계열</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <h2 class="section-title">Sources</h2>
+      <ul class="sources-list">
+        <li class="source-item">
+          <span class="source-title">Gingko’s Smart Aroma Diffuser doubles up as the perfect minimalist Desk Light</span>
+          <a href="https://www.yankodesign.com/2021/12/01/gingkos-smart-aroma-diffuser-doubles-up-as-the-perfect-minimalist-desk-light" target="_blank" rel="noopener noreferrer" class="source-url">https://www.yankodesign.com/2021/12/01/gingkos-smart-aroma-diffuser-doubles-up-as-the-perfect-minimalist-desk-light</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">Minimalist desk lamp is a flexible and functional space saver</span>
+          <a href="https://www.yankodesign.com/2024/02/20/minimalist-desk-lamp-is-a-flexible-and-functional-space-saver" target="_blank" rel="noopener noreferrer" class="source-url">https://www.yankodesign.com/2024/02/20/minimalist-desk-lamp-is-a-flexible-and-functional-space-saver</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">Red Dot Design Award: Mi</span>
+          <a href="https://www.red-dot.org/project/mi-37154" target="_blank" rel="noopener noreferrer" class="source-url">https://www.red-dot.org/project/mi-37154</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">Red Dot Design Award: Lumino Desk table lamp</span>
+          <a href="https://www.red-dot.org/project/lumino-desk-table-lamp-85443" target="_blank" rel="noopener noreferrer" class="source-url">https://www.red-dot.org/project/lumino-desk-table-lamp-85443</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">Minimalist lamp uses simple, linear shapes to create a functional and ambient light source</span>
+          <a href="https://www.yankodesign.com/2023/11/13/minimalist-lamp-uses-simple-linear-shapes-to-create-a-functional-and-ambient-light-source" target="_blank" rel="noopener noreferrer" class="source-url">https://www.yankodesign.com/2023/11/13/minimalist-lamp-uses-simple-linear-shapes-to-create-a-functional-and-ambient-light-source</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">This playfully polygonal lamp makes the perfect addition to any minimal workspace</span>
+          <a href="https://www.yankodesign.com/2021/11/27/this-playfully-polygonal-lamp-makes-the-perfect-addition-to-any-minimal-workspace" target="_blank" rel="noopener noreferrer" class="source-url">https://www.yankodesign.com/2021/11/27/this-playfully-polygonal-lamp-makes-the-perfect-addition-to-any-minimal-workspace</a>
+        </li>
+        <li class="source-item">
+          <span class="source-title">Screwless Glueless Wonder</span>
+          <a href="https://www.yankodesign.com/2012/09/27/screwless-glueless-wonder" target="_blank" rel="noopener noreferrer" class="source-url">https://www.yankodesign.com/2012/09/27/screwless-glueless-wonder</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
