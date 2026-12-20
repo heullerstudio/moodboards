@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industrial Design Moodboard - Reject Test</title>
+  <meta property="og:title" content="Reject Test">
+  <meta property="og:description" content="직전 반려 피드백에 맞춰 시각적 자극을 최소화한 톤다운된 메탈릭 팔레트와 알루미늄 소재감을 대폭 강화했습니다. 기하학적 도형 결합과 사선 분할 조형을 구체화하여 병동 분위기에 따뜻하게 녹아드는 프리미엄 메탈릭 블루투스 스피커 컨셉을 제안합니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2022/02/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes/06_rwprimitive_lidiagomez_bluetoothspeaker.jpg">
+  <style>
+    :root {
+      --color-base-white: #F4F4F2;
+      --color-gray-metallic: #C5CBE3;
+      --color-slate-metal: #8E9AAF;
+      --color-text-main: #2A2D34;
+      --color-text-sub: #5C6270;
+      --color-bg: #FAF9F6;
+      --color-card-bg: #FFFFFF;
+      --color-border: #E5E7EB;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    header {
+      margin-bottom: 48px;
+      border-bottom: 2px solid var(--color-slate-metal);
+      padding-bottom: 32px;
+    }
+
+    .header-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-slate-metal);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 2.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .tone-badge-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tone-badge {
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      background-color: var(--color-base-white);
+      border: 1px solid var(--color-gray-metallic);
+      border-radius: 4px;
+      color: var(--color-text-sub);
+    }
+
+    .summary-box {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--color-slate-metal);
+      padding: 20px 24px;
+      border-radius: 4px;
+      font-size: 1.05rem;
+      color: var(--color-text-main);
+    }
+
+    .section {
+      margin-bottom: 56px;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: var(--color-border);
+    }
+
+    /* Keywords */
+    .keywords-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .keyword-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      padding: 16px 20px;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: 500;
+      color: var(--color-text-main);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .palette-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .swatch {
+      height: 140px;
+      width: 100%;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .palette-info {
+      padding: 20px;
+    }
+
+    .palette-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .palette-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .palette-role {
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      background-color: var(--color-base-white);
+      border: 1px solid var(--color-gray-metallic);
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .palette-hex {
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: var(--color-slate-metal);
+      margin-bottom: 12px;
+    }
+
+    .palette-reason {
+      font-size: 0.9rem;
+      color: var(--color-text-sub);
+    }
+
+    /* CMF */
+    .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .cmf-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      padding: 24px;
+      border-radius: 8px;
+      border-top: 4px solid var(--color-gray-metallic);
+    }
+
+    .cmf-material {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .cmf-finish {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--color-slate-metal);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .cmf-note {
+      font-size: 0.95rem;
+      color: var(--color-text-sub);
+    }
+
+    /* Form */
+    .form-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .form-item {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      padding: 20px 24px;
+      border-radius: 8px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .form-num {
+      background-color: var(--color-base-white);
+      color: var(--color-slate-metal);
+      font-weight: 700;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--color-gray-metallic);
+    }
+
+    .form-text {
+      font-size: 0.95rem;
+      color: var(--color-text-main);
+      padding-top: 3px;
+    }
+
+    /* Typography */
+    .typo-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      padding: 32px;
+      border-radius: 8px;
+    }
+
+    .typo-direction {
+      font-size: 1.1rem;
+      color: var(--color-text-main);
+      margin-bottom: 24px;
+    }
+
+    .typo-examples {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .typo-chip {
+      background-color: var(--color-base-white);
+      border: 1px solid var(--color-border);
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    /* Refs Grid */
+    .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .ref-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-img-wrap {
+      width: 100%;
+      height: 240px;
+      background-color: var(--color-base-white);
+      overflow: hidden;
+    }
+
+    .ref-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ref-content {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .ref-title {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .ref-why {
+      font-size: 0.9rem;
+      color: var(--color-text-sub);
+      margin-bottom: 16px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .ref-caption {
+      font-size: 0.8rem;
+      color: var(--color-slate-metal);
+      border-top: 1px solid var(--color-border);
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ref-caption a {
+      color: var(--color-slate-metal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .ref-caption a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sources */
+    .sources-card {
+      background-color: var(--color-card-bg);
+      border: 1px solid var(--color-border);
+      padding: 24px;
+      border-radius: 8px;
+    }
+
+    .sources-list {
+      list-style: none;
+    }
+
+    .sources-list li {
+      margin-bottom: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--color-border);
+    }
+
+    .sources-list li:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .source-link {
+      color: var(--color-text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .source-link:hover {
+      color: var(--color-slate-metal);
+    }
+
+    .source-url {
+      font-size: 0.8rem;
+      color: var(--color-slate-metal);
+      word-break: break-all;
+    }
+
+    /* Print styling */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #000000 !important;
+      }
+
+      .container {
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .section, .palette-card, .cmf-card, .form-item, .ref-card, .typo-card, .sources-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <span class="header-tag">Industrial Design Moodboard</span>
+      <h1>Reject Test</h1>
+      <div class="tone-badge-group">
+        <span class="tone-badge">Clean</span>
+        <span class="tone-badge">Geometric</span>
+        <span class="tone-badge">Minimal</span>
+        <span class="tone-badge">Warm</span>
+      </div>
+      <div class="summary-box">
+        직전 반려 피드백에 맞춰 시각적 자극을 최소화한 톤다운된 메탈릭 팔레트와 알루미늄 소재감을 대폭 강화했습니다. 기하학적 도형 결합과 사선 분할 조형을 구체화하여 병동 분위기에 따뜻하게 녹아드는 프리미엄 메탈릭 블루투스 스피커 컨셉을 제안합니다.
+      </div>
+    </header>
+
+    <!-- 1. Keywords -->
+    <section id="keywords" class="section">
+      <h2 class="section-title">Keywords</h2>
+      <div class="keywords-grid">
+        <div class="keyword-card">Clean Geometry (정갈한 기하학)</div>
+        <div class="keyword-card">Warm Minimal (따뜻한 미니멀리즘)</div>
+        <div class="keyword-card">Metallic CMF (메탈릭 CMF)</div>
+        <div class="keyword-card">Hospital Ward Fit (병동 맞춤형)</div>
+        <div class="keyword-card">Architectural Audio (건축적 오디오)</div>
+        <div class="keyword-card">Subdued Point (저자극 포인트 컬러)</div>
+      </div>
+    </section>
+
+    <!-- 2. Palette -->
+    <section id="palette" class="section">
+      <h2 class="section-title">Color Palette</h2>
+      <div class="palette-grid">
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #F4F4F2;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Medical Clean White</span>
+              <span class="palette-role">주조색</span>
+            </div>
+            <div class="palette-hex">#F4F4F2</div>
+            <div class="palette-reason">병동 환경의 위생적이고 정갈한 느낌을 주는 베이스 컬러 (추정)</div>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #C5CBE3;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Soft Warm Gray Metallic</span>
+              <span class="palette-role">보조색</span>
+            </div>
+            <div class="palette-hex">#C5CBE3</div>
+            <div class="palette-reason">금속 재질감과 병동의 따뜻한 분위기를 연출하는 메탈릭 보조 톤 (추정)</div>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #8E9AAF;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Muted Slate Metal</span>
+              <span class="palette-role">포인트</span>
+            </div>
+            <div class="palette-hex">#8E9AAF</div>
+            <div class="palette-reason">직전 피드백을 반영해 자극적인 원색 대신 시각적 편안함을 주는 은은한 톤다운 메탈 포인트 (추정)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CMF -->
+    <section id="cmf" class="section">
+      <h2 class="section-title">CMF Specification</h2>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-material">Anodized Aluminum</div>
+          <div class="cmf-finish">Fine Satin Brushed</div>
+          <div class="cmf-note">반려 피드백을 반영하여 주 메탈릭 소재로 적용하며, 지문 방지 및 위생적 세척이 용이한 세틴 브러싱 처리</div>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-material">Acoustic Fabric</div>
+          <div class="cmf-finish">Warm Neutral Weave</div>
+          <div class="cmf-note">메탈의 차가움을 완화하고 병동 내 늑두한 따뜻함을 전달하는 친환경 텍스타일</div>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-material">Matte Bio-Polymer</div>
+          <div class="cmf-finish">Soft-Touch Powder</div>
+          <div class="cmf-note">하부 바닥 긁힘 방지 및 손에 닿는 부위의 부드러운 촉감 제공</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Form -->
+    <section id="form" class="section">
+      <h2 class="section-title">Form & Structure</h2>
+      <div class="form-list">
+        <div class="form-item">
+          <div class="form-num">1</div>
+          <div class="form-text">두 가지 단순 기하학(원뿔, 원통 등)의 구조적 결합을 통한 정갈한 실루엣</div>
+        </div>
+        <div class="form-item">
+          <div class="form-num">2</div>
+          <div class="form-text">상자형 질량을 삼각형/사선으로 분할하여 음향 방출의 방향성을 드러내는 메탈릭 조형</div>
+        </div>
+        <div class="form-item">
+          <div class="form-num">3</div>
+          <div class="form-text">병동 침상 협탁에 안정적으로 안착되는 저중심 비례 및 모서리 라운딩 디테일</div>
+        </div>
+        <div class="form-item">
+          <div class="form-num">4</div>
+          <div class="form-text">360도 균일 음향 분산을 돕는 원뿔형(Cone-shaped) 상부 메탈 챔버 디테일</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Refs -->
+    <section id="refs" class="section">
+      <h2 class="section-title">Design References</h2>
+      <div class="refs-grid">
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2022/02/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes/06_rwprimitive_lidiagomez_bluetoothspeaker.jpg" alt="This Bluetooth speaker finds a simple design and portability by combining two geometric shapes" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">This Bluetooth speaker finds a simple design and portability by combining two geometric shapes</div>
+            <div class="ref-why">기하학적 도형 결합 형태와 미니멀한 실루엣 참고</div>
+            <div class="ref-caption">
+              <span>Source: yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2022/02/16/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes" target="_blank" rel="noopener">Link</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2026/06/these-5-speakers-are-so-beautiful-they-could-hang-in-a-museum-and-they-actually-sound-amazing/Sound_Sculpture_Speakers_Artistic_6.jpg" alt="These 5 Speakers Are So Beautiful They Could Hang in a Museum – and They Actually Sound Amazing" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">These 5 Speakers Are So Beautiful They Could Hang in a Museum – and They Actually Sound Amazing</div>
+            <div class="ref-why">원뿔형 알루미늄 메탈 조형과 건축적 오디오 형태 참고</div>
+            <div class="ref-caption">
+              <span>Source: yankodesign.com</span>
+              <a href="https://www.yankodesign.com/2026/06/14/these-5-speakers-are-so-beautiful-they-could-hang-in-a-museum-and-they-actually-sound-amazing" target="_blank" rel="noopener">Link</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            
+          </div>
+          <div class="ref-content">
+            <div class="ref-title">Modular Ward Hospital Prototype</div>
+            <div class="ref-why">현대적 병동 공간 구조와 자연스럽게 녹아드는 모듈러 건축 톤 참고</div>
+            <div class="ref-caption">
+              <span>Source: dezeen.com</span>
+              <a href="https://www.dezeen.com/2020/06/04/miniwiz-taiwan-modular-hospital-ward" target="_blank" rel="noopener">Link</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Typography -->
+    <section id="typography" class="section">
+      <h2 class="section-title">Typography</h2>
+      <div class="typo-card">
+        <div class="typo-direction">
+          병동의 조용하고 안락한 분위기에 맞춰 명확하면서도 절제된 샌세리프 타이포그래피
+        </div>
+        <div class="typo-examples">
+          <div class="typo-chip">Helvetica Neue Medium</div>
+          <div class="typo-chip">Inter Regular</div>
+          <div class="typo-chip">SF Pro Display</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sources -->
+    <section id="sources" class="section">
+      <h2 class="section-title">Sources</h2>
+      <div class="sources-card">
+        <ul class="sources-list">
+          <li>
+            <a class="source-link" href="https://www.yankodesign.com/2022/02/16/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes" target="_blank" rel="noopener">
+              <span>This Bluetooth speaker finds a simple design and portability by combining two geometric shapes - Yanko Design</span>
+              <span class="source-url">https://www.yankodesign.com/2022/02/16/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes</span>
+            </a>
+          </li>
+          <li>
+            <a class="source-link" href="https://www.yankodesign.com/2026/06/14/these-5-speakers-are-so-beautiful-they-could-hang-in-a-museum-and-they-actually-sound-amazing" target="_blank" rel="noopener">
+              <span>These 5 Speakers Are So Beautiful They Could Hang in a Museum – and They Actually Sound Amazing - Yanko Design</span>
+              <span class="source-url">https://www.yankodesign.com/2026/06/14/these-5-speakers-are-so-beautiful-they-could-hang-in-a-museum-and-they-actually-sound-amazing</span>
+            </a>
+          </li>
+          <li>
+            <a class="source-link" href="https://www.dezeen.com/2020/06/04/miniwiz-taiwan-modular-hospital-ward" target="_blank" rel="noopener">
+              <span>Modular Ward Hospital Prototype</span>
+              <span class="source-url">https://www.dezeen.com/2020/06/04/miniwiz-taiwan-modular-hospital-ward</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
