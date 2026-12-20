@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reject Test - Industrial Design Moodboard</title>
+  <meta property="og:title" content="Reject Test">
+  <meta property="og:description" content="병실 환경의 요구에 맞춰 노출 나사나 자극적인 요소를 배제하고 따뜻함이 느껴지는 미니멀 기하학 폼팩터의 블루투스 스피커 디자인을 제안합니다. 자석 마운팅과 직관적인 인터랙션을 결합하여 공간 활용성을 높이고 환자와 의료진 모두에게 정서적 안정을 선사합니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2022/02/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes/06_rwprimitive_lidiagomez_bluetoothspeaker.jpg">
+  <style>
+    :root {
+      --bg-color: #F4F3EF;
+      --card-bg: #FFFFFF;
+      --text-main: #2C2C2C;
+      --text-muted: #666666;
+      --color-gray: #9E9E9E;
+      --color-accent: #D34E36;
+      --border-color: #E2E0D8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      background: var(--card-bg);
+      padding: 40px;
+      border-radius: 12px;
+      margin-bottom: 40px;
+      border: 1px solid var(--border-color);
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .header-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .tone-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      background: var(--bg-color);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-radius: 20px;
+      border: 1px solid var(--border-color);
+    }
+
+    .summary {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 900px;
+      word-break: keep-all;
+    }
+
+    /* Section Base */
+    section {
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 12px;
+      margin-bottom: 32px;
+      border: 1px solid var(--border-color);
+      break-inside: avoid;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--bg-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title::before {
+      content: '';
+      display: inline-block;
+      width: 8px;
+      height: 18px;
+      background-color: var(--color-accent);
+      border-radius: 2px;
+    }
+
+    /* Keywords */
+    .keywords-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .keyword-card {
+      background: var(--bg-color);
+      padding: 16px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-align: center;
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+    }
+
+    /* Palette */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .palette-card {
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .swatch {
+      height: 120px;
+      width: 100%;
+    }
+
+    .palette-info {
+      padding: 20px;
+    }
+
+    .palette-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .palette-name {
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    .palette-hex {
+      font-family: monospace;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      background: var(--bg-color);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .palette-role {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 10px;
+    }
+
+    .palette-reason {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    /* CMF */
+    .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .cmf-card {
+      background: var(--bg-color);
+      padding: 24px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .cmf-material {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .cmf-finish {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .cmf-note {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    /* Form */
+    .form-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .form-item {
+      background: var(--bg-color);
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid var(--color-gray);
+      font-size: 0.95rem;
+      color: var(--text-main);
+      word-break: keep-all;
+    }
+
+    /* References */
+    .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .ref-card {
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-img-wrap {
+      width: 100%;
+      height: 240px;
+      background-color: var(--bg-color);
+      overflow: hidden;
+    }
+
+    .ref-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ref-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .ref-caption {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .ref-caption a {
+      color: var(--text-muted);
+      text-decoration: underline;
+    }
+
+    .ref-why {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Typography */
+    .typo-content {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .typo-direction {
+      font-size: 1rem;
+      color: var(--text-muted);
+      background: var(--bg-color);
+      padding: 16px 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .typo-examples {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .typo-card {
+      border: 1px solid var(--border-color);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .typo-name {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .typo-sample {
+      font-size: 0.9rem;
+      color: var(--color-gray);
+      letter-spacing: 0.05em;
+    }
+
+    /* Sources */
+    .sources-list {
+      list-style-type: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sources-list li {
+      padding-left: 20px;
+      position: relative;
+      word-break: break-all;
+    }
+
+    .sources-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--color-accent);
+    }
+
+    .sources-list a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.95rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .sources-list a:hover {
+      color: var(--color-accent);
+      border-bottom-color: var(--color-accent);
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        padding: 0 !important;
+      }
+      .container {
+        max-width: 100% !important;
+      }
+      section, header, .card, .palette-card, .ref-card, .cmf-card {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+        box-shadow: none !important;
+      }
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1 class="header-title">Reject Test</h1>
+        <span class="tone-badge">clean geometric minimal warm</span>
+      </div>
+      <p class="summary">병실 환경의 요구에 맞춰 노출 나사나 자극적인 요소를 배제하고 따뜻함이 느껴지는 미니멀 기하학 폼팩터의 블루투스 스피커 디자인을 제안합니다. 자석 마운팅과 직관적인 인터랙션을 결합하여 공간 활용성을 높이고 환자와 의료진 모두에게 정서적 안정을 선사합니다.</p>
+    </header>
+
+    <section id="keywords">
+      <h2 class="section-title">Keywords</h2>
+      <div class="keywords-grid">
+        <div class="keyword-card">Minimal Geometry (미니멀 기하학)</div>
+        <div class="keyword-card">Warm Tactility (따뜻한 촉감)</div>
+        <div class="keyword-card">Seamless Cleanliness (이음새 없는 깨끗함)</div>
+        <div class="keyword-card">Medical Warmth (병실의 온기)</div>
+        <div class="keyword-card">Magnetic Versatility (자석 거치 유연성)</div>
+        <div class="keyword-card">Intuitive Interface (직관적 인터페이스)</div>
+      </div>
+    </section>
+
+    <section id="palette">
+      <h2 class="section-title">Color Palette</h2>
+      <div class="palette-grid">
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #F4F3EF; border-bottom: 1px solid var(--border-color);"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Warm Pure White</span>
+              <span class="palette-hex">#F4F3EF</span>
+            </div>
+            <span class="palette-role">주조색</span>
+            <p class="palette-reason">병실 환경에 적합한 위생적이면서도 따뜻한 미니멀 베이스 컬러 (추정)</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #9E9E9E;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Soft Matte Gray</span>
+              <span class="palette-hex">#9E9E9E</span>
+            </div>
+            <span class="palette-role">보조색</span>
+            <p class="palette-reason">Sound2 및 Suono 디자인에 적용된 정갈한 그레이 및 캐스트 알루미늄 톤 (추정)</p>
+          </div>
+        </div>
+        <div class="palette-card">
+          <div class="swatch" style="background-color: #D34E36;"></div>
+          <div class="palette-info">
+            <div class="palette-header">
+              <span class="palette-name">Muted Coral Red</span>
+              <span class="palette-hex">#D34E36</span>
+            </div>
+            <span class="palette-role">포인트</span>
+            <p class="palette-reason">Sound2 스피커의 붉은 색상 요소에서 가져온 따뜻하고 명확한 포인트 컬러 (추정)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cmf">
+      <h2 class="section-title">CMF (Color, Material, Finish)</h2>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-material">Cast Aluminum</div>
+          <div class="cmf-finish">Anodized Matte</div>
+          <p class="cmf-note">Suono 컨셉과 같이 나사선이 보이지 않는 정밀하고 매끈한 메탈 프레임</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-material">Soft-Touch Medical Polymer</div>
+          <div class="cmf-finish">Satin Matte</div>
+          <p class="cmf-note">소독과 관리가 용이하면서도 정서적 따뜻함을 주는 세척 가능 외장재</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-material">Neodymium Magnet</div>
+          <div class="cmf-finish">Integrated Hidden</div>
+          <p class="cmf-note">병실 철제 침대 및 벽면에 간편 부착할 수 있는 내부 자석 구조</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="form">
+      <h2 class="section-title">Form & Structure</h2>
+      <div class="form-list">
+        <div class="form-item">노출된 나사나 디스플레이 없이 닫힌 느낌을 주는 매끈한 실루엣</div>
+        <div class="form-item">원형과 사각형 등 순수한 기하학 형태의 조화를 통한 조형적 절제미</div>
+        <div class="form-item">자석 모듈을 활용하여 병실 내 다양한 위치에 탈부착 가능한 미니멀 비례</div>
+        <div class="form-item">아날로그적 동작감을 전달하는 최소한의 직관적 버튼 및 인클로저 디테일</div>
+      </div>
+    </section>
+
+    <section id="refs">
+      <h2 class="section-title">Design References</h2>
+      <div class="refs-grid">
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2022/02/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes/06_rwprimitive_lidiagomez_bluetoothspeaker.jpg" alt="This Bluetooth speaker finds a simple design and portability by combining two geometric shapes" loading="lazy">
+          </div>
+          <div class="ref-body">
+            <div class="ref-caption">
+              출처: <a href="https://www.yankodesign.com/2022/02/16/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes" target="_blank" rel="noopener">yankodesign.com</a>
+            </div>
+            <div class="ref-why">기하학적 요소의 조합으로 병실에 잘 어울리는 휴대성과 정갈한 이미지 제공</div>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2026/04/this-transparent-speaker-celebrates-the-beauty-of-sound-engineering/Bluetooth-Transparent-Speaker-4.jpg" alt="This transparent speaker celebrates the beauty of sound engineering" loading="lazy">
+          </div>
+          <div class="ref-body">
+            <div class="ref-caption">
+              출처: <a href="https://www.yankodesign.com/2026/04/04/this-transparent-speaker-celebrates-the-beauty-of-sound-engineering" target="_blank" rel="noopener">yankodesign.com</a>
+            </div>
+            <div class="ref-why">투명감 있는 기하학 디자인으로 좁은 공간에서도 답답하지 않은 조형미 표현</div>
+          </div>
+        </div>
+        <div class="ref-card">
+          <div class="ref-img-wrap">
+            <img src="https://www.yankodesign.com/images/design_news/2021/04/this-bluetooth-speaker-has-sound-reactive-ferrofluid-visualization-for-music-bliss/Ferrofluid-display-cell-Bluetooth-Speaker-by-Dakd-Jung.jpg" alt="A ferrofluid sound-reactive visualization elevates this minimal Bluetooth speaker to a whole new level!" loading="lazy">
+          </div>
+          <div class="ref-body">
+            <div class="ref-caption">
+              출처: <a href="https://www.yankodesign.com/2021/04/22/a-ferrofliud-sound-reactive-visualization-elevates-this-minimal-bluetooth-speaker-to-a-whole-new-level" target="_blank" rel="noopener">yankodesign.com</a>
+            </div>
+            <div class="ref-why">환자의 심리적 안정을 위한 시각적 반응성 요소와 미니멀 폼팩터의 조화</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="typography">
+      <h2 class="section-title">Typography</h2>
+      <div class="typo-content">
+        <p class="typo-direction">병실 내 환자에게 신뢰감과 편안함을 주는 미니멀하고 정갈한 샌세리프 서체</p>
+        <div class="typo-examples">
+          <div class="typo-card">
+            <div class="typo-name" style="font-family: 'Inter', sans-serif;">Inter</div>
+            <div class="typo-sample">Aa Bb Cc 123</div>
+          </div>
+          <div class="typo-card">
+            <div class="typo-name" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;">Helvetica Neue</div>
+            <div class="typo-sample">Aa Bb Cc 123</div>
+          </div>
+          <div class="typo-card">
+            <div class="typo-name" style="font-family: 'Futura', sans-serif;">Futura</div>
+            <div class="typo-sample">Aa Bb Cc 123</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <h2 class="section-title">Sources</h2>
+      <ul class="sources-list">
+        <li>
+          <a href="https://www.yankodesign.com/2022/02/16/this-bluetooth-speaker-finds-a-simple-design-and-portability-by-combining-two-geometric-shapes" target="_blank" rel="noopener">This Bluetooth speaker finds a simple design and portability by combining two geometric shapes</a>
+        </li>
+        <li>
+          <a href="https://www.yankodesign.com/2026/04/04/this-transparent-speaker-celebrates-the-beauty-of-sound-engineering" target="_blank" rel="noopener">This transparent speaker celebrates the beauty of sound engineering</a>
+        </li>
+        <li>
+          <a href="https://www.yankodesign.com/2021/04/22/a-ferrofliud-sound-reactive-visualization-elevates-this-minimal-bluetooth-speaker-to-a-whole-new-level" target="_blank" rel="noopener">A ferrofluid sound-reactive visualization elevates this minimal Bluetooth speaker to a whole new level!</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
