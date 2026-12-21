@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public Signage Products - Industrial Design Moodboard</title>
+<meta name="description" content="본 리서치는 미니멀하고 정교한 공공 사인 제품을 위한 CMF 및 조형 전략을 다룬다. 무광 아노다이즈드 알루미늄과 모듈러 그리드 시스템을 중심으로 정보 전달력과 시각적 완성도를 높이는 데 초점을 맞춘다.">
+<meta property="og:title" content="Public Signage Products">
+<meta property="og:description" content="본 리서치는 미니멀하고 정교한 공공 사인 제품을 위한 CMF 및 조형 전략을 다룬다. 무광 아노다이즈드 알루미늄과 모듈러 그리드 시스템을 중심으로 정보 전달력과 시각적 완성도를 높이는 데 초점을 맞춘다.">
+<meta property="og:image" content="https://www.red-dot.org/fileadmin/_processed_/6/c/csm_07-02765-2021BC-9_01fb1bc2d2.jpg">
+<style>
+  :root {
+    --bg: #F4F4F4;
+    --card-bg: #FFFFFF;
+    --text: #1A1A1A;
+    --text-muted: #666666;
+    --border: #E5E5E5;
+    --accent: #D4AF37;
+    --silver: #E5E5E5;
+    --matte-black: #1A1A1A;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    padding: 40px 20px;
+  }
+
+  .wrapper {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    gap: 40px;
+  }
+
+  header {
+    background: var(--card-bg);
+    padding: 40px;
+    border: 1px solid var(--border);
+    display: grid;
+    gap: 16px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 800px;
+  }
+
+  section {
+    background: var(--card-bg);
+    padding: 32px;
+    border: 1px solid var(--border);
+    display: grid;
+    gap: 24px;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+  }
+
+  /* Keywords */
+  #keywords .keyword-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .keyword-tag {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  /* Palette */
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  .palette-card {
+    border: 1px solid var(--border);
+    display: grid;
+  }
+
+  .swatch {
+    height: 120px;
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+
+  .palette-info {
+    padding: 16px;
+    display: grid;
+    gap: 8px;
+  }
+
+  .palette-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .palette-name {
+    font-weight: 600;
+  }
+
+  .palette-hex {
+    font-family: monospace;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  .palette-role {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+
+  .palette-reason {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-top: 1px dashed var(--border);
+    padding-top: 8px;
+    margin-top: 4px;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    width: fit-content;
+  }
+
+  .badge-source {
+    background: #E8F5E9;
+    color: #2E7D32;
+    border-color: #C8E6C9;
+  }
+
+  .badge-inferred {
+    background: #FFF3E0;
+    color: #EF6C00;
+    border-color: #FFE0B2;
+  }
+
+  /* CMF */
+  .cmf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .cmf-card {
+    border: 1px solid var(--border);
+    padding: 20px;
+    display: grid;
+    gap: 8px;
+    background: var(--bg);
+  }
+
+  .cmf-material {
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+
+  .cmf-finish {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+  }
+
+  .cmf-note {
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+    margin-top: 4px;
+  }
+
+  /* Form */
+  .form-list {
+    display: grid;
+    gap: 12px;
+    list-style: none;
+  }
+
+  .form-item {
+    padding: 16px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-size: 1rem;
+  }
+
+  /* Typography */
+  .typography-content {
+    display: grid;
+    gap: 16px;
+  }
+
+  .typography-direction {
+    font-size: 1.05rem;
+  }
+
+  .typography-examples {
+    display: flex;
+    gap: 12px;
+  }
+
+  .type-badge {
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    font-family: monospace;
+    font-size: 0.9rem;
+    background: var(--bg);
+  }
+
+  /* Refs */
+  .refs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+
+  .ref-card {
+    border: 1px solid var(--border);
+    display: grid;
+    gap: 12px;
+    background: var(--bg);
+  }
+
+  .ref-image-wrap {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: var(--border);
+  }
+
+  .ref-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ref-body {
+    padding: 16px;
+    display: grid;
+    gap: 8px;
+  }
+
+  .ref-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .ref-why {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+  }
+
+  .ref-meta {
+    font-size: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+  }
+
+  .ref-meta a {
+    color: var(--text);
+    text-decoration: underline;
+  }
+
+  /* Sources */
+  .sources-list {
+    display: grid;
+    gap: 8px;
+    list-style: none;
+  }
+
+  .source-item {
+    padding: 12px 16px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .source-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  .source-url {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-decoration: none;
+    word-break: break-all;
+  }
+
+  .source-url:hover {
+    text-decoration: underline;
+  }
+
+  @media print {
+    body {
+      background: white;
+      padding: 0;
+    }
+    .wrapper {
+      gap: 20px;
+    }
+    section, header {
+      border: 1px solid #ccc;
+      break-inside: avoid;
+    }
+    .ref-card, .palette-card, .cmf-card {
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  
+  <header>
+    <h1>Public Signage Products</h1>
+    <p>본 리서치는 미니멀하고 정교한 공공 사인 제품을 위한 CMF 및 조형 전략을 다룬다. 무광 아노다이즈드 알루미늄과 모듈러 그리드 시스템을 중심으로 정보 전달력과 시각적 완성도를 높이는 데 초점을 맞춘다.</p>
+  </header>
+
+  <section id="keywords">
+    <h2>Keywords</h2>
+    <div class="keyword-grid">
+      <span class="keyword-tag">minimal(미니멀)</span>
+      <span class="keyword-tag">sophisticated(세련된)</span>
+      <span class="keyword-tag">modular(모듈러)</span>
+      <span class="keyword-tag">anodized aluminum(아노다이즈드 알루미늄)</span>
+      <span class="keyword-tag">wayfinding(웨이파인딩)</span>
+      <span class="keyword-tag">industrial metal(인더스트리얼 메탈)</span>
+    </div>
+  </section>
+
+  <section id="palette">
+    <h2>Color Palette</h2>
+    <div class="palette-grid">
+      
+      <div class="palette-card">
+        <div class="swatch" style="background-color: #E5E5E5;"></div>
+        <div class="palette-info">
+          <div class="palette-header">
+            <span class="palette-name">Silver</span>
+            <span class="palette-hex">#E5E5E5</span>
+          </div>
+          <div class="palette-role">주조색</div>
+          <span class="badge badge-source">자료 근거</span>
+          <div class="palette-reason">자료에서 "black, silver and golden lines" 및 "silver finish"라고 언급함.</div>
+        </div>
+      </div>
+      
+      <div class="palette-card">
+        <div class="swatch" style="background-color: #1A1A1A;"></div>
+        <div class="palette-info">
+          <div class="palette-header">
+            <span class="palette-name">Matte Black</span>
+            <span class="palette-hex">#1A1A1A</span>
+          </div>
+          <div class="palette-role">보조색</div>
+          <span class="badge badge-source">자료 근거</span>
+          <div class="palette-reason">자료에서 "black, silver and golden lines" 및 "matte anodized treatments"라고 언급함.</div>
+        </div>
+      </div>
+      
+      <div class="palette-card">
+        <div class="swatch" style="background-color: #F4F4F4;"></div>
+        <div class="palette-info">
+          <div class="palette-header">
+            <span class="palette-name">White Background</span>
+            <span class="palette-hex">#F4F4F4</span>
+          </div>
+          <div class="palette-role">주조색</div>
+          <span class="badge badge-source">자료 근거</span>
+          <div class="palette-reason">자료에서 "all-white background"라고 언급함.</div>
+        </div>
+      </div>
+      
+      <div class="palette-card">
+        <div class="swatch" style="background-color: #D4AF37;"></div>
+        <div class="palette-info">
+          <div class="palette-header">
+            <span class="palette-name">Golden</span>
+            <span class="palette-hex">#D4AF37</span>
+          </div>
+          <div class="palette-role">포인트</div>
+          <span class="badge badge-inferred">추정</span>
+          <div class="palette-reason">추정(자동 보정): 자료에서 "golden signs & luminous strips"라고 언급함.</div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="cmf">
+    <h2>CMF (Color, Material, Finish)</h2>
+    <div class="cmf-grid">
+      
+      <div class="cmf-card">
+        <div class="cmf-material">Aluminum</div>
+        <div class="cmf-finish">Matte Anodized</div>
+        <div class="cmf-note">차분하고 현대적인 질감을 주는 무광 아노다이즈드 표면 처리</div>
+      </div>
+      
+      <div class="cmf-card">
+        <div class="cmf-material">Metal Plate</div>
+        <div class="cmf-finish">Brushed</div>
+        <div class="cmf-note">금속 소재의 본질을 살리며 고급스러운 깊이감을 부여하는 브러시드 마감</div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="form">
+    <h2>Form & Silhouette</h2>
+    <ul class="form-list">
+      <li class="form-item">군더더기 없는 미니멀하고 기하학적인 모놀리식 실루엣</li>
+      <li class="form-item">대량 생산과 효율성을 고려한 모듈러 그리드 구조</li>
+      <li class="form-item">정밀한 선형 요소와 명확한 공간 분할 디테일</li>
+    </ul>
+  </section>
+
+  <section id="refs">
+    <h2>References & Visual Research</h2>
+    <div class="refs-grid">
+      
+      <div class="ref-card">
+        <div class="ref-image-wrap">
+          <img class="ref-image" src="https://www.red-dot.org/fileadmin/_processed_/6/c/csm_07-02765-2021BC-9_01fb1bc2d2.jpg" alt="Red Dot Design Award: Wilo Icon System" loading="lazy">
+        </div>
+        <div class="ref-body">
+          <div class="ref-title">Red Dot Design Award: Wilo Icon System</div>
+          <div class="ref-why">시각적으로 일관된 웨이파인딩 시스템의 모듈러 구조와 브랜드 정체성을 참고하기 위함.</div>
+          <div class="ref-meta">
+            <span>red-dot.org</span>
+            <a href="https://www.red-dot.org/project/wilo-icon-system-55084" target="_blank" rel="noopener">원문 링크</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="ref-card">
+        <div class="ref-image-wrap">
+          <img class="ref-image" src="https://s3files.core77.com/blog/images/lead_n_spotlight/984809_lead_400_93346__sharing.jpg" alt="August Wi-Fi Smart Lock - by fuseproject / Core77 Design Awards" loading="lazy">
+        </div>
+        <div class="ref-body">
+          <div class="ref-title">August Wi-Fi Smart Lock - by fuseproject / Core77 Design Awards</div>
+          <div class="ref-why">금속 판재와 그리드 홀을 활용한 실용적이고 경제적인 모듈러 사인 구조를 분석하기 위함.</div>
+          <div class="ref-meta">
+            <span>designawards.core77.com</span>
+            <a href="https://designawards.core77.com/home-living/93346/August-Wi-Fi-Smart-Lock.html" target="_blank" rel="noopener">원문 링크</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="ref-card">
+        <div class="ref-image-wrap">
+          <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2013/01/buro_uebele_innsbruck01.jpg" alt="buro uebele: innsbruck exhibition centre signage" loading="lazy">
+        </div>
+        <div class="ref-body">
+          <div class="ref-title">buro uebele: innsbruck exhibition centre signage</div>
+          <div class="ref-why">공공 공간에서 블랙, 실버, 골드 라인을 활용한 세련된 내비게이션 디자인 요소를 참고하기 위함.</div>
+          <div class="ref-meta">
+            <span>designboom.com</span>
+            <a href="https://www.designboom.com/design/buro-uebele-innsbruck-exhibition-centre-signage" target="_blank" rel="noopener">원문 링크</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="ref-card">
+        <div class="ref-image-wrap">
+          <img class="ref-image" src="https://www.yankodesign.com/images/design_news/2026/12/5-aluminum-designs-that-make-industrial-metal-look-like-a-luxury-material/Aluminum-Designs_Product_Everyday-Objetcs_12.jpg" alt="5 Aluminum Designs That Make Industrial Metal Look Like a Luxury Material - Yanko Design" loading="lazy">
+        </div>
+        <div class="ref-body">
+          <div class="ref-title">5 Aluminum Designs That Make Industrial Metal Look Like a Luxury Material - Yanko Design</div>
+          <div class="ref-why">인더스트리얼 알루미늄 소재가 고급스러운 럭셔리 소재로 전환되는 표면 마감 기법을 연구하기 위함.</div>
+          <div class="ref-meta">
+            <span>yankodesign.com</span>
+            <a href="https://www.yankodesign.com/2026/12/15/5-aluminum-designs-that-make-industrial-metal-look-like-a-luxury-material" target="_blank" rel="noopener">원문 링크</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="ref-card">
+        <div class="ref-image-wrap">
+          <img class="ref-image" src="https://us1.discourse-cdn.com/flex023/uploads/core77/original/1X/2fc081de5f5b678375f7287a01a25d6d81fe8945.png" alt="Applying Logo and Text to Anodized Aluminum - materials and processes - Core77 Discussion Boards" loading="lazy">
+        </div>
+        <div class="ref-body">
+          <div class="ref-title">Applying Logo and Text to Anodized Aluminum - materials and processes - Core77 Discussion Boards</div>
+          <div class="ref-why">아노다이즈드 알루미늄 표면의 텍스트 및 로고 각인 방식을 검토하기 위함.</div>
+          <div class="ref-meta">
+            <span>boards.core77.com</span>
+            <a href="https://boards.core77.com/t/applying-logo-and-text-to-anodized-aluminum/28900" target="_blank" rel="noopener">원문 링크</a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section id="typography">
+    <h2>Typography System</h2>
+    <div class="typography-content">
+      <div class="typography-direction">간결하고 정보 전달력이 뛰어난 타이포그래픽 시스템과 유연한 그리드 정렬</div>
+      <div class="typography-examples">
+        <span class="type-badge">Sans-Serif</span>
+        <span class="type-badge">Geometric Grotesque</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Aluminum · Matte Anodized</div><div class="st-h">Metal Plate · Brushed</div><div class="st-h">gloss</div><div class="st-r"><span class="st-sw" style="background:#E5E5E5"></span><b>Silver</b><br><small>#E5E5E5 · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7e7e7e"/><stop offset="0.25" stop-color="#f1f1f1"/><stop offset="0.5" stop-color="#E5E5E5"/><stop offset="0.75" stop-color="#f1f1f1"/><stop offset="1" stop-color="#7e7e7e"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e9e9e9"/><stop offset="1" stop-color="#acacac"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#E5E5E5"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#eeeeee"/><stop offset="1" stop-color="#acacac"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#1A1A1A"></span><b>Matte Black</b><br><small>#1A1A1A · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e0e0e"/><stop offset="0.25" stop-color="#818181"/><stop offset="0.5" stop-color="#1A1A1A"/><stop offset="0.75" stop-color="#818181"/><stop offset="1" stop-color="#0e0e0e"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#3c3c3c"/><stop offset="1" stop-color="#141414"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#1A1A1A"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#141414"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#D4AF37"></span><b>Golden</b><br><small>#D4AF37 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#75601e"/><stop offset="0.25" stop-color="#e7d391"/><stop offset="0.5" stop-color="#D4AF37"/><stop offset="0.75" stop-color="#e7d391"/><stop offset="1" stop-color="#75601e"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#dabb55"/><stop offset="1" stop-color="#9f8329"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#D4AF37"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e3cb7d"/><stop offset="1" stop-color="#9f8329"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4F4F4"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1A1A1A" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1A1A1A" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PUBLIC SIGN…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#1A1A1A"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4F4F4" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4F4F4" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F4F4F4" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PUBLIC SIGN…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#D4AF37"/><circle cx="120" cy="52" r="26" fill="none" stroke="#f5f5f5" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#f5f5f5" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#f5f5f5" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PUBLIC SIGN…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a clean, minimal, and sophisticated public signage product with a strong and distinct message. The subject is constructed from matte anodized aluminum in a sleek silver finish paired with deep matte black accents, showcasing a monolithic and geometric silhouette. The surface features a fine brushed texture that catches soft, diffused studio lighting, casting subtle shadows to emphasize its architectural proportions. The overall atmosphere is ultra-clean, informative, and professional, highlighting modern industrial design precision against a neutral minimalist background.</pre>
+</section>
+<section id="sources">
+    <h2>Source Links</h2>
+    <ul class="sources-list">
+      
+      <li class="source-item">
+        <span class="source-title">Red Dot Design Award: Wilo Icon System</span>
+        <a class="source-url" href="https://www.red-dot.org/project/wilo-icon-system-55084" target="_blank" rel="noopener">https://www.red-dot.org/project/wilo-icon-system-55084</a>
+      </li>
+      
+      <li class="source-item">
+        <span class="source-title">August Wi-Fi Smart Lock - by fuseproject / Core77 Design Awards</span>
+        <a class="source-url" href="https://designawards.core77.com/home-living/93346/August-Wi-Fi-Smart-Lock.html" target="_blank" rel="noopener">https://designawards.core77.com/home-living/93346/August-Wi-Fi-Smart-Lock.html</a>
+      </li>
+      
+      <li class="source-item">
+        <span class="source-title">buro uebele: innsbruck exhibition centre signage</span>
+        <a class="source-url" href="https://www.designboom.com/design/buro-uebele-innsbruck-exhibition-centre-signage" target="_blank" rel="noopener">https://www.designboom.com/design/buro-uebele-innsbruck-exhibition-centre-signage</a>
+      </li>
+      
+      <li class="source-item">
+        <span class="source-title">5 Aluminum Designs That Make Industrial Metal Look Like a Luxury Material - Yanko Design</span>
+        <a class="source-url" href="https://www.yankodesign.com/2026/12/15/5-aluminum-designs-that-make-industrial-metal-look-like-a-luxury-material" target="_blank" rel="noopener">https://www.yankodesign.com/2026/12/15/5-aluminum-designs-that-make-industrial-metal-look-like-a-luxury-material</a>
+      </li>
+      
+      <li class="source-item">
+        <span class="source-title">Applying Logo and Text to Anodized Aluminum - materials and processes - Core77 Discussion Boards</span>
+        <a class="source-url" href="https://boards.core77.com/t/applying-logo-and-text-to-anodized-aluminum/28900" target="_blank" rel="noopener">https://boards.core77.com/t/applying-logo-and-text-to-anodized-aluminum/28900</a>
+      </li>
+      
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
