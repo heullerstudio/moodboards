@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cute Adult Toys — Industrial Design Moodboard</title>
+  <meta name="description" content="본 무드보드는 미니멀한 조형 언어와 친근한 키덜트 감성을 결합한 성인용품 디자인 리서치를 담고 있다. 부드러운 파스텔 컬러와 소프트 실리콘 소재를 통해 심리적 거부감을 줄이고 소장 가치를 높이는 방향성을 제안한다.">
+  <meta property="og:title" content="cute adult toys">
+  <meta property="og:description" content="본 무드보드는 미니멀한 조형 언어와 친근한 키덜트 감성을 결합한 성인용품 디자인 리서치를 담고 있다. 부드러운 파스텔 컬러와 소프트 실리콘 소재를 통해 심리적 거부감을 줄이고 소장 가치를 높이는 방향성을 제안한다.">
+  <meta property="og:image" content="https://static.dezeen.com/uploads/2019/03/minimal-sex-toys-design_dezeen_2364_hero-852x479.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --text-main: #111111;
+      --text-muted: #666666;
+      --text-light: #999999;
+      --border: #E8E8E8;
+      --border-subtle: #F0F0F0;
+      --mono-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      --system-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--system-font);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding: 48px 24px 80px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 40px;
+      margin-bottom: 48px;
+    }
+
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--mono-font);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .title-group {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    h1 {
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .summary-text {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      color: var(--text-muted);
+      max-width: 960px;
+      word-break: keep-all;
+    }
+
+    /* Section Styling */
+    section {
+      margin-bottom: 56px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    .section-index {
+      font-family: var(--mono-font);
+      font-size: 11px;
+      color: var(--text-light);
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-main);
+    }
+
+    /* Section 1: Keywords */
+    #keywords .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      border-radius: 40px;
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Section 2: Palette */
+    #palette .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .color-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .swatch {
+      width: 100%;
+      height: 120px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .color-info {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .color-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .color-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .color-hex {
+      font-family: var(--mono-font);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .color-tags {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin-top: 2px;
+    }
+
+    .badge {
+      font-family: var(--mono-font);
+      font-size: 10px;
+      font-weight: 500;
+      padding: 2px 6px;
+      border-radius: 3px;
+      letter-spacing: -0.01em;
+    }
+
+    .badge-role {
+      background: #F2F2F2;
+      color: #444444;
+    }
+
+    .badge-source {
+      background: #EAEAEA;
+      color: #333333;
+    }
+
+    .badge-inferred {
+      background: #E8F0FE;
+      color: #1A73E8;
+    }
+
+    .color-reason {
+      font-size: 11px;
+      line-height: 1.45;
+      color: var(--text-muted);
+      margin-top: auto;
+      word-break: keep-all;
+    }
+
+    /* Section 3: CMF */
+    #cmf .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .cmf-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cmf-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 10px;
+    }
+
+    .cmf-material {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .cmf-finish {
+      font-family: var(--mono-font);
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .cmf-note {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    /* Section 4: Form */
+    #form .form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .form-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      position: relative;
+    }
+
+    .form-index {
+      font-family: var(--mono-font);
+      font-size: 11px;
+      color: var(--text-light);
+      margin-bottom: 8px;
+    }
+
+    .form-text {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text-main);
+      font-weight: 500;
+      word-break: keep-all;
+    }
+
+    /* Section 5: References */
+    #refs .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .ref-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      background: #F5F5F5;
+      overflow: hidden;
+    }
+
+    .ref-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .ref-card:hover .ref-image-wrapper img {
+      transform: scale(1.02);
+    }
+
+    .ref-content {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      gap: 8px;
+    }
+
+    .ref-site {
+      font-family: var(--mono-font);
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-light);
+    }
+
+    .ref-title-link {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--text-main);
+      text-decoration: none;
+      display: block;
+    }
+
+    .ref-title-link:hover {
+      text-decoration: underline;
+    }
+
+    .ref-why {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--text-muted);
+      margin-top: auto;
+      word-break: keep-all;
+    }
+
+    /* Section 6: Typography */
+    #typography .typo-container {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 32px;
+    }
+
+    .typo-direction-box h4 {
+      font-size: 11px;
+      font-family: var(--mono-font);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-light);
+      margin-bottom: 8px;
+    }
+
+    .typo-direction-box p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-main);
+      word-break: keep-all;
+    }
+
+    .typo-examples-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .typo-example-card {
+      border-left: 2px solid var(--border);
+      padding-left: 14px;
+    }
+
+    .typo-example-title {
+      font-size: 12px;
+      font-family: var(--mono-font);
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .typo-example-specimen {
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+    }
+
+    /* Section 7: Sources */
+    #sources .sources-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .source-item {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .source-site-tag {
+      font-family: var(--mono-font);
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      min-width: 100px;
+    }
+
+    .source-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .source-link:hover {
+      color: var(--text-main);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      #palette .palette-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      #refs .refs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      #typography .typo-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 24px 16px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      #palette .palette-grid {
+        grid-template-columns: 1fr;
+      }
+      #cmf .cmf-grid,
+      #form .form-grid,
+      #refs .refs-grid {
+        grid-template-columns: 1fr;
+      }
+      .source-item {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .container {
+        max-width: 100%;
+      }
+
+      header {
+        margin-bottom: 24px;
+        padding-bottom: 16px;
+      }
+
+      section {
+        margin-bottom: 28px;
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+
+      .color-card,
+      .cmf-card,
+      .form-item,
+      .ref-card,
+      .typo-container,
+      .sources-list {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+      }
+
+      .ref-image-wrapper img {
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="meta-bar">
+        <span>Industrial Design Research</span>
+        <span>ID Concept Moodboard</span>
+      </div>
+      <div class="title-group">
+        <h1>cute adult toys</h1>
+        <p class="summary-text">본 무드보드는 미니멀한 조형 언어와 친근한 키덜트 감성을 결합한 성인용품 디자인 리서치를 담고 있다. 부드러운 파스텔 컬러와 소프트 실리콘 소재를 통해 심리적 거부감을 줄이고 소장 가치를 높이는 방향성을 제안한다.</p>
+      </div>
+    </header>
+
+    <!-- 1. Keywords -->
+    <section id="keywords">
+      <div class="section-head">
+        <span class="section-index">01</span>
+        <h2 class="section-title">Design Keywords</h2>
+      </div>
+      <div class="tag-cloud">
+        <div class="tag-item">Minimal (미니멀)</div>
+        <div class="tag-item">Kidult (키덜트)</div>
+        <div class="tag-item">Cute (귀여운)</div>
+        <div class="tag-item">Playful (장난스러운)</div>
+        <div class="tag-item">Sensory (감각적인)</div>
+        <div class="tag-item">Discrete (은밀한)</div>
+        <div class="tag-item">Pastel (파스텔)</div>
+      </div>
+    </section>
+
+    <!-- 2. Palette -->
+    <section id="palette">
+      <div class="section-head">
+        <span class="section-index">02</span>
+        <h2 class="section-title">Color Palette</h2>
+      </div>
+      <div class="palette-grid">
+        <div class="color-card">
+          <div class="swatch" style="background-color: #FFFFFF;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">White</span>
+              <span class="color-hex">#FFFFFF</span>
+            </div>
+            <div class="color-tags">
+              <span class="badge badge-role">주조색</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <p class="color-reason">자료에서 'white background'라는 문구로 제품이 놓인 배경색이 직접 언급되었다.</p>
+          </div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background-color: #F4C2C2;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Light Pink</span>
+              <span class="color-hex">#F4C2C2</span>
+            </div>
+            <div class="color-tags">
+              <span class="badge badge-role">보조색</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <p class="color-reason">자료에서 'pink body'와 'light pink'라는 색상 표현이 직접 언급되었다.</p>
+          </div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background-color: #D0E1F9;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Light Blue</span>
+              <span class="color-hex">#D0E1F9</span>
+            </div>
+            <div class="color-tags">
+              <span class="badge badge-role">포인트</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <p class="color-reason">자료에서 'light blue' 색상이 직접 언급되었다.</p>
+          </div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background-color: #D1F2EB;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Light Green</span>
+              <span class="color-hex">#D1F2EB</span>
+            </div>
+            <div class="color-tags">
+              <span class="badge badge-role">포인트</span>
+              <span class="badge badge-inferred">추정</span>
+            </div>
+            <p class="color-reason">추정: 키덜트 장난감과 파스텔 무드에 어울리는 부드러운 감성을 확장하기 위해 밝은 녹색 계열을 도출함.</p>
+          </div>
+        </div>
+
+        <div class="color-card">
+          <div class="swatch" style="background-color: #E8D7F1;"></div>
+          <div class="color-info">
+            <div class="color-header">
+              <span class="color-name">Light Purple</span>
+              <span class="color-hex">#E8D7F1</span>
+            </div>
+            <div class="color-tags">
+              <span class="badge badge-role">보조색</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <p class="color-reason">자료에서 'light purple' 색상이 직접 언급되었다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CMF -->
+    <section id="cmf">
+      <div class="section-head">
+        <span class="section-index">03</span>
+        <h2 class="section-title">Color, Material, Finish (CMF)</h2>
+      </div>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-meta">
+            <span class="cmf-material">Silicone</span>
+            <span class="cmf-finish">Soft Matte</span>
+          </div>
+          <p class="cmf-note">부드러운 촉감을 주어 심리적 진입 장벽을 낮추는 마감</p>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-meta">
+            <span class="cmf-material">ABS Plastic</span>
+            <span class="cmf-finish">Smooth Pastel</span>
+          </div>
+          <p class="cmf-note">키덜트 완구 느낌을 주는 은은한 파스텔 톤의 견고한 외장</p>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-meta">
+            <span class="cmf-material">Wood</span>
+            <span class="cmf-finish">Natural Grain</span>
+          </div>
+          <p class="cmf-note">전통적인 완구 감성을 더해주는 따뜻한 내추럴 소재</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Form -->
+    <section id="form">
+      <div class="section-head">
+        <span class="section-index">04</span>
+        <h2 class="section-title">Form Direction</h2>
+      </div>
+      <div class="form-grid">
+        <div class="form-item">
+          <div class="form-index">01</div>
+          <p class="form-text">동물이나 캐릭터를 모티브로 한 친근하고 부드러운 곡선 실루엣</p>
+        </div>
+        <div class="form-item">
+          <div class="form-index">02</div>
+          <p class="form-text">기존 성인용품의 위압감을 줄인 콤팩트하고 미니멀한 비례</p>
+        </div>
+        <div class="form-item">
+          <div class="form-index">03</div>
+          <p class="form-text">숨겨진 기능을 통해 시각적 거부감을 낮춘 장난감 형태의 디테일</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. References -->
+    <section id="refs">
+      <div class="section-head">
+        <span class="section-index">05</span>
+        <h2 class="section-title">Design References</h2>
+      </div>
+      <div class="refs-grid">
+        <div class="ref-card">
+          <div class="ref-image-wrapper">
+            
+          </div>
+          <div class="ref-content">
+            <span class="ref-site">dezeen.com</span>
+            <a href="https://www.dezeen.com/2019/03/12/minimal-sex-toys-genderless-sextech-startups" target="_blank" rel="noopener noreferrer" class="ref-title-link">Sextech startups abandon the "intimidating" penis-shaped vibrator</a>
+            <p class="ref-why">위압감을 주지 않는 미니멀하고 성별 중립적인 형태 접근 방식을 보여준다.</p>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrapper">
+            <img src="https://static-2026.dezeen.com/uploads/2015/06/Whoop-de-doo-sex-toys-by-Anna-Maresova_dezeen_468_0.jpg" alt="Czech designer aims to tackle sex toy stereotypes" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <span class="ref-site">dezeen.com</span>
+            <a href="https://www.dezeen.com/2015/06/08/anna-maresova-whoop-de-doo-sex-toy-stereotypes-range-eggs-vibrators-usb-indiegogo" target="_blank" rel="noopener noreferrer" class="ref-title-link">Czech designer aims to tackle sex toy stereotypes</a>
+            <p class="ref-why">기존 성인용품의 고정관념을 탈피한 디자인 형태와 컬러 배색을 참고할 수 있다.</p>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrapper">
+            <img src="https://www.yankodesign.com/images/design_news/2026/11/660095/ponygo_rocking_horse_1.jpg" alt="PonyGo is a minimalist rocking horse for the IKEA era - Yanko Design" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <span class="ref-site">yankodesign.com</span>
+            <a href="https://www.yankodesign.com/2026/11/17/ponygo-is-a-minimalist-rocking-horse-for-the-ikea-era" target="_blank" rel="noopener noreferrer" class="ref-title-link">PonyGo is a minimalist rocking horse for the IKEA era - Yanko Design</a>
+            <p class="ref-why">키덜트 장난감 요소를 현대적인 미니멀 스타일로 재해석한 형태적 특징을 제공한다.</p>
+          </div>
+        </div>
+
+        <div class="ref-card">
+          <div class="ref-image-wrapper">
+            <img src="https://static-2026.dezeen.com/uploads/2019/02/mickey-mouse-kelly-hoppen-leblon-delienne_dezeen_2364_sq_0.jpg" alt="Kelly Hoppen reimagines Disney's Mickey Mouse for a grown-up audience" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <span class="ref-site">dezeen.com</span>
+            <a href="https://www.dezeen.com/2019/02/07/kelly-hoppen-mickey-mouse-leblon-delienne" target="_blank" rel="noopener noreferrer" class="ref-title-link">Kelly Hoppen reimagines Disney's Mickey Mouse for a "grown-up" audience</a>
+            <p class="ref-why">캐릭터 오브제를 성인 수집가 층을 위한 고급스러운 디자인으로 변형한 사례이다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Typography -->
+    <section id="typography">
+      <div class="section-head">
+        <span class="section-index">06</span>
+        <h2 class="section-title">Typography System</h2>
+      </div>
+      <div class="typo-container">
+        <div class="typo-direction-box">
+          <h4>Direction</h4>
+          <p>친근하면서도 모던한 감성을 전달하는 깔끔한 산세리프 계열</p>
+        </div>
+        <div class="typo-examples-list">
+          <div class="typo-example-card">
+            <div class="typo-example-title">Example Type 01</div>
+            <div class="typo-example-specimen">Geometric Sans-serif</div>
+          </div>
+          <div class="typo-example-card">
+            <div class="typo-example-title">Example Type 02</div>
+            <div class="typo-example-specimen" style="letter-spacing: 0.02em;">Rounded Sans-serif</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sources -->
+    <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Silicone · Soft Matte</div><div class="st-h">ABS Plastic · Smooth Pastel</div><div class="st-h">Wood · Natural Grain</div><div class="st-r"><span class="st-sw" style="background:#FFFFFF"></span><b>White</b><br><small>#FFFFFF · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#FFFFFF"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#F4C2C2"></span><b>Light Pink</b><br><small>#F4C2C2 · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6cbcb"/><stop offset="1" stop-color="#b79292"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F4C2C2"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6cbcb"/><stop offset="1" stop-color="#b79292"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f8d7d7"/><stop offset="1" stop-color="#b79292"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#D0E1F9"></span><b>Light Blue</b><br><small>#D0E1F9 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#d7e6fa"/><stop offset="1" stop-color="#9ca9bb"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#D0E1F9"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#d7e6fa"/><stop offset="1" stop-color="#9ca9bb"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e0ecfb"/><stop offset="1" stop-color="#9ca9bb"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFFFFF"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4C2C2" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D0E1F9" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4C2C2" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F4C2C2" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CUTE ADULT …</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4C2C2"/><circle cx="120" cy="52" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D0E1F9" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#FFFFFF" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CUTE ADULT …</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#D0E1F9"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CUTE ADULT …</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a minimalist and playful silhouette with smooth curved edges and a charming character-inspired form. The surface is crafted from soft silicone and matte plastic materials, exhibiting gentle pastel tones including light pink, light blue, and soft white. The subject is neatly arranged against a clean white background with soft, diffused studio lighting that highlights its tactile quality and friendly aesthetic. The overall mood is discreet, modern, and delightfully approachable, capturing a high-end designer toy appeal for adult collectors.</pre>
+</section>
+<section id="sources">
+      <div class="section-head">
+        <span class="section-index">07</span>
+        <h2 class="section-title">Sources & References</h2>
+      </div>
+      <ul class="sources-list">
+        <li class="source-item">
+          <span class="source-site-tag">dezeen.com</span>
+          <a class="source-link" href="https://www.dezeen.com/2019/03/12/minimal-sex-toys-genderless-sextech-startups" target="_blank" rel="noopener noreferrer">
+            https://www.dezeen.com/2019/03/12/minimal-sex-toys-genderless-sextech-startups
+          </a>
+        </li>
+        <li class="source-item">
+          <span class="source-site-tag">dezeen.com</span>
+          <a class="source-link" href="https://www.dezeen.com/2015/06/08/anna-maresova-whoop-de-doo-sex-toy-stereotypes-range-eggs-vibrators-usb-indiegogo" target="_blank" rel="noopener noreferrer">
+            https://www.dezeen.com/2015/06/08/anna-maresova-whoop-de-doo-sex-toy-stereotypes-range-eggs-vibrators-usb-indiegogo
+          </a>
+        </li>
+        <li class="source-item">
+          <span class="source-site-tag">yankodesign.com</span>
+          <a class="source-link" href="https://www.yankodesign.com/2026/11/17/ponygo-is-a-minimalist-rocking-horse-for-the-ikea-era" target="_blank" rel="noopener noreferrer">
+            https://www.yankodesign.com/2026/11/17/ponygo-is-a-minimalist-rocking-horse-for-the-ikea-era
+          </a>
+        </li>
+        <li class="source-item">
+          <span class="source-site-tag">dezeen.com</span>
+          <a class="source-link" href="https://www.dezeen.com/2019/02/07/kelly-hoppen-mickey-mouse-leblon-delienne" target="_blank" rel="noopener noreferrer">
+            https://www.dezeen.com/2019/02/07/kelly-hoppen-mickey-mouse-leblon-delienne
+          </a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
