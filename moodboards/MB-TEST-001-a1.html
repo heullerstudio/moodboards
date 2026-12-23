@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industrial Design Moodboard — Portable Speaker</title>
+  <meta name="title" content="Portable Speaker Moodboard">
+  <meta name="description" content="본 컨셉 스터디는 차분하고 미니멀한 톤을 바탕으로 순수한 기하학적 형태와 촉각적 질감을 강조한 포터블 디바이스 디자인을 제안합니다.">
+  <meta property="og:title" content="Portable Speaker">
+  <meta property="og:description" content="본 컨셉 스터디는 차분하고 미니멀한 톤을 바탕으로 순수한 기하학적 형태와 촉각적 질감을 강조한 포터블 디바이스 디자인을 제안합니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2025/10/ai-lantern-speaker-designed-to-reduce-anxiety-with-light-and-sound/calmtern-lantern-speaker-concept-11.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FBFBFA;
+      --surface: #FFFFFF;
+      --text-main: #242321;
+      --text-muted: #726F6A;
+      --border: #ECEAE4;
+      --border-light: #F2F0EB;
+      --accent-badge: #ECEBE6;
+      --radius: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 64px 32px 96px;
+    }
+
+    header {
+      margin-bottom: 64px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: 38px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      color: var(--text-main);
+      margin-bottom: 16px;
+      text-transform: capitalize;
+    }
+
+    .summary-text {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 840px;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    section {
+      margin-bottom: 72px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-main);
+    }
+
+    .section-index {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Keywords */
+    #keywords .keyword-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 12px;
+    }
+
+    .keyword-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 18px 20px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--text-main);
+      transition: border-color 0.2s ease;
+    }
+
+    .keyword-chip:hover {
+      border-color: #D6D3CC;
+    }
+
+    /* Palette */
+    #palette .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .palette-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .color-swatch {
+      width: 100%;
+      height: 140px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .palette-info {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .palette-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .palette-name {
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-source {
+      background-color: #E7ECE7;
+      color: #355335;
+    }
+
+    .badge-inferred {
+      background-color: var(--accent-badge);
+      color: #595650;
+    }
+
+    .palette-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .palette-reason {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-top: 6px;
+    }
+
+    /* CMF */
+    #cmf .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .cmf-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cmf-material {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .cmf-finish {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--bg);
+      padding: 4px 8px;
+      border-radius: 4px;
+      align-self: flex-start;
+      border: 1px solid var(--border-light);
+    }
+
+    .cmf-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Form */
+    #form .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .form-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      position: relative;
+    }
+
+    .form-item-num {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .form-item-text {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    /* References */
+    #refs .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .ref-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-img-wrapper {
+      position: relative;
+      width: 100%;
+      height: 240px;
+      background: #EFEFEA;
+      overflow: hidden;
+    }
+
+    .ref-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .ref-card:hover .ref-img {
+      transform: scale(1.02);
+    }
+
+    .ref-caption {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .ref-title {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: var(--text-main);
+    }
+
+    .ref-why {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .ref-link {
+      margin-top: auto;
+      padding-top: 10px;
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .ref-link:hover {
+      color: var(--text-main);
+    }
+
+    /* Typography */
+    #typography .typography-container {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .typo-direction-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .typo-direction-text {
+      font-size: 15px;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .typo-examples {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border-left: 1px solid var(--border-light);
+      padding-left: 32px;
+    }
+
+    .typo-tag {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .typo-tag::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      background: var(--text-muted);
+      border-radius: 50%;
+    }
+
+    /* Sources */
+    #sources .sources-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .source-item {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 13px;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .source-site {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      min-width: 110px;
+    }
+
+    .source-link {
+      color: var(--text-main);
+      text-decoration: none;
+      word-break: break-all;
+      transition: color 0.15s ease;
+    }
+
+    .source-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      #palette .palette-grid,
+      #cmf .cmf-grid,
+      #refs .refs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      #typography .typography-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .typo-examples {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid var(--border-light);
+        padding-top: 16px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 40px 16px 64px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      #palette .palette-grid,
+      #cmf .cmf-grid,
+      #refs .refs-grid {
+        grid-template-columns: 1fr;
+      }
+      .source-item {
+        flex-direction: column;
+        gap: 4px;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #ffffff;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      section, .palette-card, .cmf-card, .ref-card, .form-item, .typography-container {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .ref-card:hover .ref-img {
+        transform: none;
+      }
+      .keyword-chip, .palette-card, .cmf-card, .ref-card, .form-item, .typography-container, .source-item {
+        border-color: #DDD !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="header-tag">Industrial Design Moodboard</span>
+      <h1>Portable Speaker</h1>
+      <p class="summary-text">본 컨셉 스터디는 차분하고 미니멀한 톤을 바탕으로 순수한 기하학적 형태와 촉각적 질감을 강조한 포터블 디바이스 디자인을 제안합니다. 매트 화이트와 웜 그레이의 절제된 색채 조합 속에서 빛과 소재의 물성이 조화롭게 어우러지도록 구성했습니다.</p>
+    </header>
+
+    <!-- 1. Keywords -->
+    <section id="keywords">
+      <div class="section-header">
+        <span class="section-title">Design Keywords</span>
+        <span class="section-index">01 / 07</span>
+      </div>
+      <div class="keyword-grid">
+        <div class="keyword-chip">calm minimal (차분한 미니멀)</div>
+        <div class="keyword-chip">tactile texture (촉각적 질감)</div>
+        <div class="keyword-chip">diffused light (확산광)</div>
+        <div class="keyword-chip">zen feeling (선적인 감성)</div>
+        <div class="keyword-chip">pure geometry (순수 기하학)</div>
+        <div class="keyword-chip">organic harmony (유기적 조화)</div>
+      </div>
+    </section>
+
+    <!-- 2. Palette -->
+    <section id="palette">
+      <div class="section-header">
+        <span class="section-title">Color Palette</span>
+        <span class="section-index">02 / 07</span>
+      </div>
+      <div class="palette-grid">
+        <div class="palette-card">
+          <div class="color-swatch" style="background-color: #F4F4F0;"></div>
+          <div class="palette-info">
+            <div class="palette-header-row">
+              <span class="palette-name">Matte White</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <div class="palette-meta">
+              <span>#F4F4F0</span>
+              <span>주조색</span>
+            </div>
+            <p class="palette-reason">자료에서 'matte white finish'를 직접 언급함</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="color-swatch" style="background-color: #E0DDD5;"></div>
+          <div class="palette-info">
+            <div class="palette-header-row">
+              <span class="palette-name">Warm Grey</span>
+              <span class="badge badge-inferred">추정</span>
+            </div>
+            <div class="palette-meta">
+              <span>#E0DDD5</span>
+              <span>보조색</span>
+            </div>
+            <p class="palette-reason">차분한 미니멀 톤과 앤틱 란타나 실루엣을 뒷받침하기 위해 부드러운 중채도의 웜 그레이를 설정함</p>
+          </div>
+        </div>
+
+        <div class="palette-card">
+          <div class="color-swatch" style="background-color: #A39E93;"></div>
+          <div class="palette-info">
+            <div class="palette-header-row">
+              <span class="palette-name">Anodized Aluminum</span>
+              <span class="badge badge-inferred">추정</span>
+            </div>
+            <div class="palette-meta">
+              <span>#A39E93</span>
+              <span>포인트</span>
+            </div>
+            <p class="palette-reason">자료에서 'anodized aluminum housing'을 직접 언급함</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CMF -->
+    <section id="cmf">
+      <div class="section-header">
+        <span class="section-title">CMF Direction</span>
+        <span class="section-index">03 / 07</span>
+      </div>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-material">Anodized Aluminum</div>
+          <div class="cmf-finish">Fine sandblasted matte</div>
+          <p class="cmf-note">본체 하우징에 적용되어 차갑지 않으면서도 정제된 금속성 질감을 제공함</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-material">Translucent Acrylic</div>
+          <div class="cmf-finish">Soft diffused frost</div>
+          <p class="cmf-note">상단부에 적용되어 빛을 부드럽게 확산시키며 시각적 안정감을 줌</p>
+        </div>
+        <div class="cmf-card">
+          <div class="cmf-material">Silicone</div>
+          <div class="cmf-finish">Smooth tactile coating</div>
+          <p class="cmf-note">외부 조작부와 바디에 적용되어 손끝에 닿는 촉감을 부드럽게 함</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Form -->
+    <section id="form">
+      <div class="section-header">
+        <span class="section-title">Form & Geometry</span>
+        <span class="section-index">04 / 07</span>
+      </div>
+      <div class="form-grid">
+        <div class="form-item">
+          <div class="form-item-num">FORM 01</div>
+          <div class="form-item-text">구형 및 란타나 형태의 순수 기하학적 실루엣</div>
+        </div>
+        <div class="form-item">
+          <div class="form-item-num">FORM 02</div>
+          <div class="form-item-text">공간감을 줄여주는 간결한 볼륨과 미니멀한 비례</div>
+        </div>
+        <div class="form-item">
+          <div class="form-item-num">FORM 03</div>
+          <div class="form-item-text">반복되는 리브(Ribbed) 패턴을 통한 시각적, 촉각적 디테일</div>
+        </div>
+        <div class="form-item">
+          <div class="form-item-num">FORM 04</div>
+          <div class="form-item-text">시선 분산을 막아주는 이음새 없는 유니바디 구조</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. References -->
+    <section id="refs">
+      <div class="section-header">
+        <span class="section-title">Design References</span>
+        <span class="section-index">05 / 07</span>
+      </div>
+      <div class="refs-grid">
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.yankodesign.com/images/design_news/2025/10/ai-lantern-speaker-designed-to-reduce-anxiety-with-light-and-sound/calmtern-lantern-speaker-concept-11.jpg" alt="AI Lantern Speaker Designed to Reduce Anxiety With Light and Sound" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">AI Lantern Speaker Designed to Reduce Anxiety With Light and Sound</h2>
+            <p class="ref-why">구형 스피커의 순수한 형태와 결합 구조를 참고함</p>
+            <a class="ref-link" href="https://www.yankodesign.com/2025/10/30/ai-lantern-speaker-designed-to-reduce-anxiety-with-light-and-sound" target="_blank" rel="noopener noreferrer">yankodesign.com ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.red-dot.org/fileadmin/_processed_/3/1/csm_DS8339855-1_87c8f5f47b.jpg" alt="Red Dot Design Award: Contour Portable Speaker" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">Red Dot Design Award: Contour Portable Speaker</h2>
+            <p class="ref-why">아노다이징 알루미늄 하우징의 깔끔한 라인과 세련된 마감을 참고함</p>
+            <a class="ref-link" href="https://www.red-dot.org/project/contour-portable-speaker-26462" target="_blank" rel="noopener noreferrer">red-dot.org ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.yankodesign.com/images/design_news/2023/06/a-braun-portable-speaker-that-never-runs-out-of-charge/Faithfull_portable_speaker_1.jpg" alt="A Braun-inspired portable speaker that charges using anything" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">A Braun-inspired portable speaker that charges using anything</h2>
+            <p class="ref-why">매트 화이트 마감과 확산광을 통한 차분한 무드를 참고함</p>
+            <a class="ref-link" href="https://www.yankodesign.com/2023/07/03/a-braun-inspired-portable-speaker-that-charges-using-anything-from-wifi-to-sunlight" target="_blank" rel="noopener noreferrer">yankodesign.com ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.designboom.com/twitterimages/uploads/2016/02/jarim-koo-banano-bluetooth-speaker-designboom-01-818x645.jpg" alt="jarim koo goes bananas for his portable speaker design" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">jarim koo goes bananas for his portable speaker design</h2>
+            <p class="ref-why">공간 속에서 선적인 안정감을 주는 미니멀한 외형을 참고함</p>
+            <a class="ref-link" href="https://www.designboom.com/technology/jarim-koo-banano-bluetooth-speaker-02-20-2016" target="_blank" rel="noopener noreferrer">designboom.com ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.yankodesign.com/images/design_news/2024/09/top-10-nothing-inspired-designs/top_10_nothing_inspired_concepts_yanko_design_04.jpg" alt="Top 10 Designs Inspired by Nothing’s Minimalist Aesthetic That We Want To See On The Market" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">Top 10 Designs Inspired by Nothing’s Minimalist Aesthetic</h2>
+            <p class="ref-why">최소한의 버튼과 매끄러운 실리콘 유니바디 디테일을 참고함</p>
+            <a class="ref-link" href="https://www.yankodesign.com/2024/09/27/top-10-designs-inspired-by-nothings-minimalist-aesthetic-that-we-want-to-see-on-the-market" target="_blank" rel="noopener noreferrer">yankodesign.com ↗</a>
+          </div>
+        </article>
+
+        <article class="ref-card">
+          <div class="ref-img-wrapper">
+            <img class="ref-img" src="https://www.designboom.com/twitterimages/dbsub/174177/2017-02-20/img_1_1487599832_32a391adef1f5baaaea28cfa828dad85.jpg" alt="paolo cappello luciano ceramic bluetooth speaker for newblack" loading="lazy">
+          </div>
+          <div class="ref-caption">
+            <h2 class="ref-title">paolo cappello luciano ceramic bluetooth speaker for newblack</h2>
+            <p class="ref-why">소재 자체의 물성이 드러나는 미니멀한 표면 처리를 참고함</p>
+            <a class="ref-link" href="https://www.designboom.com/design/paolo-cappello-luciano-ceramic-bluetooth-speaker-newblack-02-26-2017" target="_blank" rel="noopener noreferrer">designboom.com ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Typography -->
+    <section id="typography">
+      <div class="section-header">
+        <span class="section-title">Typography & Layout</span>
+        <span class="section-index">06 / 07</span>
+      </div>
+      <div class="typography-container">
+        <div>
+          <div class="typo-direction-label">Direction</div>
+          <p class="typo-direction-text">간결하고 정제된 현대적인 산세리프 서체를 사용하여 시각적 여백과 차분한 톤을 극대화함</p>
+        </div>
+        <div class="typo-examples">
+          <div class="typo-direction-label">Font Candidates</div>
+          <div class="typo-tag">Neo-Grotesque Sans</div>
+          <div class="typo-tag">Geometric Sans</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sources -->
+    <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Anodized Aluminum · Smooth brushed</div><div class="st-h">Polymer Plastic · Matte white</div><div class="st-h">Walnut Wood · Soft touch</div><div class="st-r"><span class="st-sw" style="background:#EAEAEA"></span><b>Matte White</b><br><small>#EAEAEA · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#818181"/><stop offset="0.25" stop-color="#f3f3f3"/><stop offset="0.5" stop-color="#EAEAEA"/><stop offset="0.75" stop-color="#f3f3f3"/><stop offset="1" stop-color="#818181"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ededed"/><stop offset="1" stop-color="#b0b0b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#EAEAEA"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ededed"/><stop offset="1" stop-color="#b0b0b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#2B2B2B"></span><b>Charcoal Black</b><br><small>#2B2B2B · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#181818"/><stop offset="0.25" stop-color="#8a8a8a"/><stop offset="0.5" stop-color="#2B2B2B"/><stop offset="0.75" stop-color="#8a8a8a"/><stop offset="1" stop-color="#181818"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#4b4b4b"/><stop offset="1" stop-color="#202020"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#2B2B2B"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#4b4b4b"/><stop offset="1" stop-color="#202020"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#D8C5B2"></span><b>Champagne Gold</b><br><small>#D8C5B2 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#776c62"/><stop offset="0.25" stop-color="#eadfd5"/><stop offset="0.5" stop-color="#D8C5B2"/><stop offset="0.75" stop-color="#eadfd5"/><stop offset="1" stop-color="#776c62"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#decebe"/><stop offset="1" stop-color="#a29486"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#D8C5B2"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#decebe"/><stop offset="1" stop-color="#a29486"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#EAEAEA"/><circle cx="120" cy="52" r="26" fill="none" stroke="#2B2B2B" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D8C5B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#2B2B2B" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#2B2B2B" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PORTABLE SP…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#2B2B2B"/><circle cx="120" cy="52" r="26" fill="none" stroke="#EAEAEA" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D8C5B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#EAEAEA" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#EAEAEA" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PORTABLE SP…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#D8C5B2"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">PORTABLE SP…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a calm minimal aesthetic with a smooth matte white finish and a clean cylindrical silhouette. The subject rests on a neutral surface under soft, diffused lighting that highlights its subtle textures and seamless geometry. The overall mood is quiet and understated, utilizing a restrained monochrome palette with gentle warm grey undertones and precise geometric proportions, avoiding any decorative clutter or visible branding.</pre>
+</section>
+<section id="sources">
+      <div class="section-header">
+        <span class="section-title">References & Sources</span>
+        <span class="section-index">07 / 07</span>
+      </div>
+      <div class="sources-list">
+        <div class="source-item">
+          <span class="source-site">yankodesign.com</span>
+          <a class="source-link" href="https://www.yankodesign.com/2025/10/30/ai-lantern-speaker-designed-to-reduce-anxiety-with-light-and-sound" target="_blank" rel="noopener noreferrer">https://www.yankodesign.com/2025/10/30/ai-lantern-speaker-designed-to-reduce-anxiety-with-light-and-sound</a>
+        </div>
+        <div class="source-item">
+          <span class="source-site">red-dot.org</span>
+          <a class="source-link" href="https://www.red-dot.org/project/contour-portable-speaker-26462" target="_blank" rel="noopener noreferrer">https://www.red-dot.org/project/contour-portable-speaker-26462</a>
+        </div>
+        <div class="source-item">
+          <span class="source-site">yankodesign.com</span>
+          <a class="source-link" href="https://www.yankodesign.com/2023/07/03/a-braun-inspired-portable-speaker-that-charges-using-anything-from-wifi-to-sunlight" target="_blank" rel="noopener noreferrer">https://www.yankodesign.com/2023/07/03/a-braun-inspired-portable-speaker-that-charges-using-anything-from-wifi-to-sunlight</a>
+        </div>
+        <div class="source-item">
+          <span class="source-site">designboom.com</span>
+          <a class="source-link" href="https://www.designboom.com/technology/jarim-koo-banano-bluetooth-speaker-02-20-2016" target="_blank" rel="noopener noreferrer">https://www.designboom.com/technology/jarim-koo-banano-bluetooth-speaker-02-20-2016</a>
+        </div>
+        <div class="source-item">
+          <span class="source-site">yankodesign.com</span>
+          <a class="source-link" href="https://www.yankodesign.com/2024/09/27/top-10-designs-inspired-by-nothings-minimalist-aesthetic-that-we-want-to-see-on-the-market" target="_blank" rel="noopener noreferrer">https://www.yankodesign.com/2024/09/27/top-10-designs-inspired-by-nothings-minimalist-aesthetic-that-we-want-to-see-on-the-market</a>
+        </div>
+        <div class="source-item">
+          <span class="source-site">designboom.com</span>
+          <a class="source-link" href="https://www.designboom.com/design/paolo-cappello-luciano-ceramic-bluetooth-speaker-newblack-02-26-2017" target="_blank" rel="noopener noreferrer">https://www.designboom.com/design/paolo-cappello-luciano-ceramic-bluetooth-speaker-newblack-02-26-2017</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
