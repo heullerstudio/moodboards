@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Products — Design Moodboard</title>
+  <meta property="og:title" content="baby products">
+  <meta property="og:description" content="어른들의 소유욕을 자극하는 세련되고 귀여운 베이비 제품 디자인을 위한 무드보드입니다. 미니멀한 실루엣과 차분한 뮤트 톤의 CMF를 통해 일상 공간에 조화롭게 녹아드는 프리미엄 감성을 제안합니다.">
+  <meta property="og:image" content="https://s3files.core77.com/blog/images/Babylist-Millou-Bath-Toy-Bin_1844474.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F9F8F6;
+      --card-bg: #FFFFFF;
+      --text-main: #2A2826;
+      --text-muted: #7A7672;
+      --border: #ECE8E2;
+      --accent-mint: #A2B4A3;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topic-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      text-transform: capitalize;
+    }
+
+    .summary {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 780px;
+      font-weight: 400;
+      line-height: 1.7;
+    }
+
+    section {
+      margin-bottom: 56px;
+      break-inside: avoid;
+    }
+
+    .section-title {
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* Keywords */
+    #keywords .keyword-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .keyword-pill {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 100px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    /* Palette */
+    #palette .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .swatch-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .swatch-preview {
+      width: 100%;
+      height: 100px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+
+    .swatch-info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .swatch-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .swatch-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .swatch-hex {
+      font-family: monospace;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .swatch-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .swatch-role {
+      font-size: 0.75rem;
+      font-weight: 500;
+      background: var(--bg);
+      padding: 3px 8px;
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+
+    .badge {
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 100px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+    }
+
+    .badge.source {
+      background: #E8EDE8;
+      color: #3B533E;
+    }
+
+    .badge.inferred {
+      background: #F1EFEA;
+      color: #6E675F;
+    }
+
+    .swatch-reason {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-top: 4px;
+    }
+
+    /* CMF */
+    #cmf .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .cmf-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cmf-material {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .cmf-finish {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--accent-mint);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .cmf-note {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Form */
+    #form .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .form-item {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .form-index {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg);
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .form-text {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    /* References */
+    #refs .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .ref-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-image-wrapper {
+      position: relative;
+      background: var(--bg);
+      aspect-ratio: 4/3;
+      overflow: hidden;
+    }
+
+    .ref-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ref-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .ref-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .ref-title:hover {
+      text-decoration: underline;
+    }
+
+    .ref-why {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .ref-caption {
+      margin-top: auto;
+      padding-top: 10px;
+      font-size: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .ref-caption a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .ref-caption a:hover {
+      text-decoration: underline;
+    }
+
+    /* Typography */
+    #typography .typography-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .type-direction {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .type-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .type-tag {
+      font-size: 0.8rem;
+      font-family: monospace;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      color: var(--text-muted);
+    }
+
+    /* Sources */
+    #sources .sources-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .source-item {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .source-item a {
+      color: var(--text-main);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: #FFFFFF;
+        color: #000000;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .container {
+        max-width: 100%;
+      }
+      section, .swatch-card, .cmf-card, .form-item, .ref-card, .typography-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .ref-image-wrapper img {
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 24px 16px;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="topic-label">Industrial Design Concept Moodboard</div>
+      <h1>baby products</h1>
+      <p class="summary">어른들의 소유욕을 자극하는 세련되고 귀여운 베이비 제품 디자인을 위한 무드보드입니다. 미니멀한 실루엣과 차분한 뮤트 톤의 CMF를 통해 일상 공간에 조화롭게 녹아드는 프리미엄 감성을 제안합니다.</p>
+    </header>
+
+    <main>
+      <section id="keywords">
+        <div class="section-title">01. Keywords</div>
+        <div class="keyword-grid">
+          <div class="keyword-pill">minimal(미니멀)</div>
+          <div class="keyword-pill">cute(귀여운)</div>
+          <div class="keyword-pill">sophisticated(세련된)</div>
+          <div class="keyword-pill">curved silhouette(곡선 실루엣)</div>
+          <div class="keyword-pill">muted tone(뮤트 톤)</div>
+          <div class="keyword-pill">premium baby gear(프리미엄 베이비 기어)</div>
+        </div>
+      </section>
+
+      <section id="palette">
+        <div class="section-title">02. Color Palette</div>
+        <div class="palette-grid">
+          <div class="swatch-card">
+            <div class="swatch-preview" style="background-color: #EAE5DF;"></div>
+            <div class="swatch-info">
+              <div class="swatch-header">
+                <span class="swatch-name">Muted Taupe</span>
+                <span class="swatch-hex">#EAE5DF</span>
+              </div>
+              <div class="swatch-meta">
+                <span class="swatch-role">주조색</span>
+                <span class="badge source">자료 근거</span>
+              </div>
+              <p class="swatch-reason">시프레스 플래그십 스토어 소개에서 'muted beige, cream and taupe tones'라는 문구를 통해 확인된다.</p>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-preview" style="background-color: #F4F1EA;"></div>
+            <div class="swatch-info">
+              <div class="swatch-header">
+                <span class="swatch-name">Cream</span>
+                <span class="swatch-hex">#F4F1EA</span>
+              </div>
+              <div class="swatch-meta">
+                <span class="swatch-role">보조색</span>
+                <span class="badge source">자료 근거</span>
+              </div>
+              <p class="swatch-reason">본문에서 'cream and taupe tones'라고 언급된 크림 계열의 색상이다.</p>
+            </div>
+          </div>
+          <div class="swatch-card">
+            <div class="swatch-preview" style="background-color: #A2B4A3;"></div>
+            <div class="swatch-info">
+              <div class="swatch-header">
+                <span class="swatch-name">Mint</span>
+                <span class="swatch-hex">#A2B4A3</span>
+              </div>
+              <div class="swatch-meta">
+                <span class="swatch-role">포인트</span>
+                <span class="badge source">자료 근거</span>
+              </div>
+              <p class="swatch-reason">밀루 모던 바스 레인지 소개에서 'White with Mint' 색상 조합이 직접 언급된다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cmf">
+        <div class="section-title">03. CMF Direction</div>
+        <div class="cmf-grid">
+          <div class="cmf-card">
+            <div class="cmf-material">Innovative Mesh Fabric</div>
+            <div class="cmf-finish">Breathable matte texture</div>
+            <p class="cmf-note">통기성과 탄력을 극대화한 기능성 패브릭 소재로 부드럽고 포근한 촉감을 제공합니다.</p>
+          </div>
+          <div class="cmf-card">
+            <div class="cmf-material">Standard Plywood</div>
+            <div class="cmf-finish">Smooth sanded natural finish</div>
+            <p class="cmf-note">간결하고 정제된 미니멀 디자인을 구현하기 위해 깔끔하게 마감된 목재 소재입니다.</p>
+          </div>
+          <div class="cmf-card">
+            <div class="cmf-material">Silicone</div>
+            <div class="cmf-finish">Soft-touch tactile finish</div>
+            <p class="cmf-note">안전성과 편안함을 높이기 위해 아기 피부에 닿는 부위에 부드러운 실루엣으로 적용된 소재입니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="form">
+        <div class="section-title">04. Form &amp; Silhouette</div>
+        <div class="form-grid">
+          <div class="form-item">
+            <div class="form-index">1</div>
+            <div class="form-text">공간을 부드럽게 감싸는 유기적인 곡선 실루엣과 둥근 모서리</div>
+          </div>
+          <div class="form-item">
+            <div class="form-index">2</div>
+            <div class="form-text">시각적 과장 없이 안정감을 주는 미니멀한 비례 구조</div>
+          </div>
+          <div class="form-item">
+            <div class="form-index">3</div>
+            <div class="form-text">부모와 아이 모두에게 심리적 매력을 전달하는 세련된 디테일</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="refs">
+        <div class="section-title">05. Visual References</div>
+        <div class="refs-grid">
+          <div class="ref-card">
+            <div class="ref-image-wrapper">
+              <img src="https://s3files.core77.com/blog/images/Babylist-Millou-Bath-Toy-Bin_1844474.jpg" alt="Milou Modern Bath Range by Enki Product Development">
+            </div>
+            <div class="ref-body">
+              <a href="https://www.core77.com/profiles/Enki-Product-Development/Milou-Modern-Bath-Range" target="_blank" rel="noopener noreferrer" class="ref-title">Milou Modern Bath Range by Enki Product Development</a>
+              <p class="ref-why">일상적인 육아 용품을 인테리어 소품처럼 세련되게 재해석한 CMF 디자인 사례입니다.</p>
+              <div class="ref-caption">
+                출처: <a href="https://www.core77.com/profiles/Enki-Product-Development/Milou-Modern-Bath-Range" target="_blank" rel="noopener noreferrer">core77.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="typography">
+        <div class="section-title">06. Typography</div>
+        <div class="typography-card">
+          <div class="type-direction">제품의 고급스럽고 미니멀한 감성을 전달하는 현대적이고 깔끔한 산세리프 계열</div>
+          <div class="type-tags">
+            <span class="type-tag">Geometric Sans-serif</span>
+            <span class="type-tag">Neo-Grotesque</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Innovative Mesh Fabric · Breathable matte texture</div><div class="st-h">Standard Plywood · Smooth sanded natural finish</div><div class="st-h">Silicone · Soft-touch tactile finish</div><div class="st-r"><span class="st-sw" style="background:#EAE5DF"></span><b>Muted Taupe</b><br><small>#EAE5DF · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ede9e4"/><stop offset="1" stop-color="#b0aca7"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#EAE5DF"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ede9e4"/><stop offset="1" stop-color="#b0aca7"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f1eeea"/><stop offset="1" stop-color="#b0aca7"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#F4F1EA"></span><b>Cream</b><br><small>#F4F1EA · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f3ed"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F4F1EA"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f3ed"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f8f6f1"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#A2B4A3"></span><b>Mint</b><br><small>#A2B4A3 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#b0bfb1"/><stop offset="1" stop-color="#7a877a"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#A2B4A3"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#b0bfb1"/><stop offset="1" stop-color="#7a877a"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#c3cec3"/><stop offset="1" stop-color="#7a877a"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4F1EA"/><circle cx="120" cy="52" r="26" fill="none" stroke="#A2B4A3" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#A2B4A3" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#A2B4A3" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#A2B4A3" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">BABY PRODUC…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#A2B4A3"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4F1EA" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#A2B4A3" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4F1EA" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F4F1EA" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">BABY PRODUC…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#A2B4A3"/><circle cx="120" cy="52" r="26" fill="none" stroke="#f5f5f5" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#f5f5f5" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#f5f5f5" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">BABY PRODUC…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a clean and sophisticated aesthetic with a minimal curved silhouette. The subject is crafted from smooth natural wood and tactile soft mesh fabric in muted taupe and cream tones, creating a warm and inviting feel. Gentle ambient lighting highlights its organic form and refined matte finish, exuding a cute yet luxurious atmosphere that naturally appeals to both adults and children alike. The composition is uncluttered, emphasizing the graceful proportions and high-end craftsmanship.</pre>
+</section>
+<section id="sources">
+        <div class="section-title">07. Sources</div>
+        <div class="sources-list">
+          <div class="source-item">
+            Milou Modern Bath Range: <a href="https://www.core77.com/profiles/Enki-Product-Development/Milou-Modern-Bath-Range" target="_blank" rel="noopener noreferrer">https://www.core77.com/profiles/Enki-Product-Development/Milou-Modern-Bath-Range</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
