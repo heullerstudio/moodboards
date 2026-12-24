@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Event - Industrial Design Moodboard</title>
+    <meta property="og:title" content="Christmas Event">
+    <meta property="og:description" content="본 리서치는 미니멀하면서도 화려한 크리스마스 시즌의 축제적 분위기를 극대화하는 디자인 제품 방향성을 제안합니다. 강렬한 레드와 윈터 화이트, 메탈릭 골드의 조화 속에서 조형적인 실루엣과 고급스러운 CMF를 적용하여 특별한 홀리데이 경험을 선사합니다.">
+    <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2026/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/Benks-01.jpg">
+    <style>
+        :root {
+            --bg-color: #FAFAFA;
+            --surface-color: #FFFFFF;
+            --text-main: #1A1A1A;
+            --text-muted: #666666;
+            --border-color: #E5E5E5;
+            --primary-red: #C41E3A;
+            --winter-white: #FFFFFF;
+            --metallic-gold: #D4AF37;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            gap: 48px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 32px;
+            display: grid;
+            gap: 16px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--primary-red);
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: -0.5px;
+        }
+
+        .summary {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            max-width: 800px;
+        }
+
+        section {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 32px;
+            display: grid;
+            gap: 24px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.2px;
+            color: var(--text-main);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 12px;
+        }
+
+        /* Keywords */
+        #keywords .keyword-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .keyword-badge {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+
+        /* Palette */
+        #palette .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .palette-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            display: grid;
+            grid-template-rows: 120px auto;
+        }
+
+        .swatch {
+            width: 100%;
+            height: 100%;
+        }
+
+        .palette-info {
+            padding: 16px;
+            display: grid;
+            gap: 8px;
+        }
+
+        .palette-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .palette-name {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .palette-hex {
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .role-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            background: var(--bg-color);
+            padding: 2px 8px;
+            border-radius: 4px;
+            width: fit-content;
+        }
+
+        .basis-badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            width: fit-content;
+            background-color: #e6f4ea;
+            color: #137333;
+        }
+
+        .reason {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* CMF */
+        #cmf .cmf-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .cmf-card {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            display: grid;
+            gap: 8px;
+        }
+
+        .cmf-material {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .cmf-finish {
+            font-size: 0.85rem;
+            color: var(--primary-red);
+            font-weight: 500;
+        }
+
+        .cmf-note {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Form */
+        #form ul {
+            padding-left: 20px;
+            display: grid;
+            gap: 12px;
+        }
+
+        #form li {
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        /* References / Images */
+        #refs .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .ref-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: var(--bg-color);
+            display: grid;
+            grid-template-rows: 200px auto;
+        }
+
+        .ref-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .ref-content {
+            padding: 16px;
+            display: grid;
+            gap: 8px;
+        }
+
+        .ref-title {
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .ref-why {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .ref-source {
+            font-size: 0.75rem;
+            color: var(--primary-red);
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .ref-source:hover {
+            text-decoration: underline;
+        }
+
+        /* Typography */
+        #typography .typo-grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .typo-direction {
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        .typo-examples {
+            display: flex;
+            gap: 12px;
+        }
+
+        .typo-badge {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        /* Sources List */
+        #sources ul {
+            padding-left: 20px;
+            display: grid;
+            gap: 8px;
+        }
+
+        #sources a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        #sources a:hover {
+            color: var(--primary-red);
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                max-width: 100%;
+                gap: 24px;
+            }
+            section {
+                border: 1px solid #ccc;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .ref-card, .palette-card, .cmf-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="tag">Industrial Design Moodboard</span>
+            <h1>Christmas Event</h1>
+            <p class="summary">본 리서치는 미니멀하면서도 화려한 크리스마스 시즌의 축제적 분위기를 극대화하는 디자인 제품 방향성을 제안합니다. 강렬한 레드와 윈터 화이트, 메탈릭 골드의 조화 속에서 조형적인 실루엣과 고급스러운 CMF를 적용하여 특별한 홀리데이 경험을 선사합니다.</p>
+        </header>
+
+        <section id="keywords">
+            <h2>Keywords</h2>
+            <div class="keyword-grid">
+                <span class="keyword-badge">festive(축제 분위기의)</span>
+                <span class="keyword-badge">minimal(미니멀한)</span>
+                <span class="keyword-badge">special(특별한)</span>
+                <span class="keyword-badge">sculptural(조형적인)</span>
+                <span class="keyword-badge">vibrant(화려한)</span>
+            </div>
+        </section>
+
+        <section id="palette">
+            <h2>Color Palette</h2>
+            <div class="palette-grid">
+                <div class="palette-card">
+                    <div class="swatch" style="background-color: #C41E3A;"></div>
+                    <div class="palette-info">
+                        <div class="palette-header">
+                            <span class="palette-name">Festive Red</span>
+                            <span class="palette-hex">#C41E3A</span>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <span class="role-badge">주조색</span>
+                            <span class="basis-badge">자료 근거</span>
+                        </div>
+                        <p class="reason">자료에서 'red and white curtains' 및 'glossy red and white robe' 등의 강렬한 레드 요소를 언급함.</p>
+                    </div>
+                </div>
+                <div class="palette-card">
+                    <div class="swatch" style="background-color: #FFFFFF; border-bottom: 1px solid var(--border-color);"></div>
+                    <div class="palette-info">
+                        <div class="palette-header">
+                            <span class="palette-name">Winter White</span>
+                            <span class="palette-hex">#FFFFFF</span>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <span class="role-badge">보조색</span>
+                            <span class="basis-badge">자료 근거</span>
+                        </div>
+                        <p class="reason">자료에서 'winter whites' 및 'red and white' 배색을 명시함.</p>
+                    </div>
+                </div>
+                <div class="palette-card">
+                    <div class="swatch" style="background-color: #D4AF37;"></div>
+                    <div class="palette-info">
+                        <div class="palette-header">
+                            <span class="palette-name">Metallic Gold</span>
+                            <span class="palette-hex">#D4AF37</span>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <span class="role-badge">포인트</span>
+                            <span class="basis-badge">자료 근거</span>
+                        </div>
+                        <p class="reason">자료에서 'bling of gold' 및 'glittering gold'를 직접 언급함.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cmf">
+            <h2>CMF (Color, Materials, Finish)</h2>
+            <div class="cmf-grid">
+                <div class="cmf-card">
+                    <span class="cmf-material">Matte Glazed Porcelain</span>
+                    <span class="cmf-finish">Smooth tactile finish</span>
+                    <p class="cmf-note">크리스마스 트리 형태의 도자기 세트 등에서 영감받은 매끄럽고 고급스러운 질감</p>
+                </div>
+                <div class="cmf-card">
+                    <span class="cmf-material">Anodized Aluminium</span>
+                    <span class="cmf-finish">Polished metallic gloss</span>
+                    <p class="cmf-note">실루엣 캔들 홀더 등에서 느껴지는 세련된 금속 광택</p>
+                </div>
+                <div class="cmf-card">
+                    <span class="cmf-material">Textured Velvet</span>
+                    <span class="cmf-finish">Soft touch</span>
+                    <p class="cmf-note">화려한 시즌 무드를 더하는 깊이감 있는 벨벳 소재</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="form">
+            <h2>Form & Silhouette</h2>
+            <ul>
+                <li>크리스마스 트리나 캔들라브라를 연상시키는 기하학적이면서도 조형적인 실루엣</li>
+                <li>공간감을 극대화하는 다중 높이(dual-height) 구조와 모듈식 디자인</li>
+                <li>미니멀한 형태 속에 화려한 크리스마스 축제 분위기를 담아낸 정제된 디테일</li>
+            </ul>
+        </section>
+
+        <section id="refs">
+            <h2>Visual References</h2>
+            <div class="ref-grid">
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.yankodesign.com/images/design_news/2026/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself/Benks-01.jpg" alt="5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself - Yanko Design" loading="lazy">
+                    <div class="ref-content">
+                        <span class="ref-title">5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself</span>
+                        <p class="ref-why">도심 속 임시 설치 미술의 강렬한 레드 앤 백 컬러 조합과 축제적 분위기를 참고하기 위함.</p>
+                        <a class="ref-source" href="https://www.yankodesign.com/2026/12/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself" target="_blank" rel="noopener">yankodesign.com</a>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://static-2026.dezeen.com/uploads/2026/12/essential-steel-collection-hay-hero2.jpg" alt="Dezeen's Christmas gift guide for design lovers" loading="lazy">
+                    <div class="ref-content">
+                        <span class="ref-title">Dezeen's Christmas gift guide for design lovers</span>
+                        <p class="ref-why">철제 구조와 패브릭이 어우러진 오픈에어 공간 구성을 디자인에 반영하기 위함.</p>
+                        <a class="ref-source" href="https://www.dezeen.com/2026/12/02/dezeens-christmas-gift-guide-2026" target="_blank" rel="noopener">dezeen.com</a>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.yankodesign.com/images/design_news/2025/12/5-best-christmas-tech-gifts-that-double-as-home-art/Christmas-Tech-Gifts_Gadgets_5.jpg" alt="5 Best Christmas Tech Gifts That Double as Home Art - Yanko Design" loading="lazy">
+                    <div class="ref-content">
+                        <span class="ref-title">5 Best Christmas Tech Gifts That Double as Home Art</span>
+                        <p class="ref-why">거대한 얼음 속 크리스마스 트리처럼 시각적 충격을 주는 조형적 연출 방식을 차용하기 위함.</p>
+                        <a class="ref-source" href="https://www.yankodesign.com/2025/12/07/5-best-christmas-tech-gifts-that-double-as-home-art" target="_blank" rel="noopener">yankodesign.com</a>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2020/12/multifunctional-festive-ceramic-minji-jung-christmas-tree-designboom-1200.jpg" alt="multifunctional ceramic set by minji jung looks like a christmas tree" loading="lazy">
+                    <div class="ref-content">
+                        <span class="ref-title">multifunctional ceramic set by minji jung looks like a christmas tree</span>
+                        <p class="ref-why">전 세계의 다양한 크리스마스 전통에서 영감을 얻은 마법 같은 홀리데이 무드를 분석하기 위함.</p>
+                        <a class="ref-source" href="https://www.designboom.com/design/multifunctional-festive-ceramic-minji-jung-christmas-tree-12-25-2020" target="_blank" rel="noopener">designboom.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="typography">
+            <h2>Typography</h2>
+            <div class="typo-grid">
+                <p class="typo-direction">크리스마스의 화려함과 미니멀한 감성을 동시에 전달하기 위해 우아한 세리프체와 정돈된 산세리프체를 조화롭게 활용합니다.</p>
+                <div class="typo-examples">
+                    <span class="typo-badge">Modern Serif</span>
+                    <span class="typo-badge">Geometric Sans-Serif</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Matte Glazed Porcelain · Smooth tactile finish</div><div class="st-h">Anodized Aluminium · Polished metallic gloss</div><div class="st-h">Textured Velvet · Soft touch</div><div class="st-r"><span class="st-sw" style="background:#C41E3A"></span><b>Festive Red</b><br><small>#C41E3A · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#cd4058"/><stop offset="1" stop-color="#93172c"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#C41E3A"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#d96d7f"/><stop offset="1" stop-color="#93172c"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#cd4058"/><stop offset="1" stop-color="#93172c"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#FFFFFF"></span><b>Winter White</b><br><small>#FFFFFF · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#FFFFFF"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfbfbf"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#D4AF37"></span><b>Metallic Gold</b><br><small>#D4AF37 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#dabb55"/><stop offset="1" stop-color="#9f8329"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#D4AF37"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e3cb7d"/><stop offset="1" stop-color="#9f8329"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#dabb55"/><stop offset="1" stop-color="#9f8329"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFFFFF"/><circle cx="120" cy="52" r="26" fill="none" stroke="#C41E3A" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#C41E3A" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#C41E3A" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHRISTMAS E…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#C41E3A"/><circle cx="120" cy="52" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#FFFFFF" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHRISTMAS E…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#D4AF37"/><circle cx="120" cy="52" r="26" fill="none" stroke="#f5f5f5" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#f5f5f5" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#f5f5f5" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHRISTMAS E…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a sculptural silhouette and clean geometric proportions designed for the holiday season. The subject is crafted with a smooth matte glazed porcelain finish and striking accents of festive red and winter white, complemented by subtle touches of metallic gold gloss. Soft, ambient studio lighting casts gentle highlights and deep shadows across its textured surfaces, enhancing the luxurious and atmospheric mood. The overall aesthetic balances minimal sophistication with a vibrant, celebratory holiday vibe, creating a special visual presence against a neutral backdrop.</pre>
+</section>
+<section id="sources">
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://www.yankodesign.com/2026/12/12/5-thoughtful-christmas-gifts-and-design-finds-youll-want-to-keep-for-yourself" target="_blank" rel="noopener">5 Thoughtful Christmas Gifts and Design Finds you’ll want to keep for yourself - Yanko Design</a></li>
+                <li><a href="https://www.dezeen.com/2026/12/02/dezeens-christmas-gift-guide-2026" target="_blank" rel="noopener">Dezeen's Christmas gift guide for design lovers</a></li>
+                <li><a href="https://www.yankodesign.com/2025/12/07/5-best-christmas-tech-gifts-that-double-as-home-art" target="_blank" rel="noopener">5 Best Christmas Tech Gifts That Double as Home Art - Yanko Design</a></li>
+                <li><a href="https://www.designboom.com/design/multifunctional-festive-ceramic-minji-jung-christmas-tree-12-25-2020" target="_blank" rel="noopener">multifunctional ceramic set by minji jung looks like a christmas tree</a></li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
