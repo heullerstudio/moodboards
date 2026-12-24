@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Children Medical Product - Industrial Design Moodboard</title>
+<meta name="description" content="어린이용 의료기기는 아이들이 치료에 대한 두려움을 극복할 수 있도록 친근한 형태와 놀이 요소를 결합하는 것이 중요하다. 부드러운 곡선과 신뢰감 주는 소재를 통해 안전하고 편안한 사용자 경험을 제공한다.">
+<meta property="og:title" content="Children Medical Product">
+<meta property="og:description" content="어린이용 의료기기는 아이들이 치료에 대한 두려움을 극복할 수 있도록 친근한 형태와 놀이 요소를 결합하는 것이 중요하다. 부드러운 곡선과 신뢰감 주는 소재를 통해 안전하고 편안한 사용자 경험을 제공한다.">
+<meta property="og:image" content="https://s3files.core77.com/blog/images/lead_n_spotlight/978821_lead_400_92781__sharing.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-color: #F5F6F8;
+    --card-bg: #FFFFFF;
+    --text-main: #2D3748;
+    --text-muted: #718096;
+    --primary: #A8D8EA;
+    --accent: #FFB7B2;
+    --border: #E2E8F0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Pretendard', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 40px 20px;
+  }
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    gap: 32px;
+  }
+  header {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    border: 1px solid var(--border);
+  }
+  header h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; text-transform: capitalize; color: #1A202C; }
+  header p { font-size: 1.1rem; color: var(--text-muted); }
+
+  section {
+    background: var(--card-bg);
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    border: 1px solid var(--border);
+  }
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--bg-color);
+    color: #2D3748;
+  }
+
+  /* Keywords */
+  #keywords .keyword-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .keyword-tag {
+    background: var(--bg-color);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #4A5568;
+    border: 1px solid var(--border);
+  }
+
+  /* Palette */
+  #palette .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .color-card {
+    background: var(--bg-color);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .color-swatch { height: 120px; width: 100%; border-bottom: 1px solid var(--border); }
+  .color-info { padding: 16px; position: relative; }
+  .color-info h3 { font-size: 1.1rem; margin-bottom: 4px; }
+  .color-info p { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px; }
+  .color-reason { font-size: 0.8rem; color: #4A5568; }
+  .badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+  .badge.inferred { background: #EDF2F7; color: #4A5568; border: 1px solid #CBD5E0; }
+  .badge.source { background: #EBF8FF; color: #3182CE; border: 1px solid #BEE3F8; }
+
+  /* CMF */
+  #cmf .cmf-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  .cmf-item {
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  .cmf-item h3 { font-size: 1.05rem; margin-bottom: 4px; }
+  .cmf-item .finish { font-size: 0.85rem; font-weight: 600; color: #3182CE; margin-bottom: 8px; display: block; }
+  .cmf-item p { font-size: 0.9rem; color: var(--text-muted); }
+
+  /* Form */
+  #form ul {
+    list-style-type: none;
+    display: grid;
+    gap: 12px;
+  }
+  #form li {
+    background: var(--bg-color);
+    padding: 16px 20px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    border: 1px solid var(--border);
+    position: relative;
+    padding-left: 36px;
+  }
+  #form li::before {
+    content: "•";
+    position: absolute;
+    left: 16px;
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  /* References */
+  #refs .ref-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .ref-card {
+    background: var(--bg-color);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+  }
+  .ref-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
+  }
+  .ref-content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+  }
+  .ref-content h3 { font-size: 0.95rem; margin-bottom: 8px; line-height: 1.4; }
+  .ref-content p { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 12px; }
+  .ref-link { font-size: 0.75rem; color: #3182CE; text-decoration: none; word-break: break-all; font-weight: 500; }
+  .ref-link:hover { text-decoration: underline; }
+
+  /* Typography */
+  #typography .typography-content {
+    background: var(--bg-color);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+  }
+  #typography p { margin-bottom: 16px; font-size: 0.95rem; }
+  #typography ul { display: flex; gap: 10px; list-style: none; flex-wrap: wrap; }
+  #typography li { background: #fff; padding: 6px 12px; border-radius: 6px; font-size: 0.9rem; border: 1px solid var(--border); font-weight: 500; }
+
+  /* Sources */
+  #sources ol {
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+  }
+  #sources li { font-size: 0.9rem; color: var(--text-muted); }
+  #sources a { color: #3182CE; text-decoration: none; }
+  #sources a:hover { text-decoration: underline; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .container { max-width: 100%; display: block; }
+    header, section { break-inside: avoid; border: 1px solid #ccc; margin-bottom: 20px; box-shadow: none; }
+    .color-swatch { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>children medical product</h1>
+    <p>어린이용 의료기기는 아이들이 치료에 대한 두려움을 극복할 수 있도록 친근한 형태와 놀이 요소를 결합하는 것이 중요하다. 부드러운 곡선과 신뢰감 주는 소재를 통해 안전하고 편안한 사용자 경험을 제공한다.</p>
+  </header>
+
+  <section id="keywords">
+    <h2>Keywords</h2>
+    <div class="keyword-grid">
+      <span class="keyword-tag">Friendly(친근한)</span>
+      <span class="keyword-tag">Trustworthy(신뢰할 수 있는)</span>
+      <span class="keyword-tag">Clean(깨끗한)</span>
+      <span class="keyword-tag">Playful(놀이 같은)</span>
+      <span class="keyword-tag">Pediatric(소아과의)</span>
+      <span class="keyword-tag">Comforting(편안한)</span>
+      <span class="keyword-tag">Seamless(매끄러운)</span>
+    </div>
+  </section>
+
+  <section id="palette">
+    <h2>Color Palette</h2>
+    <div class="palette-grid">
+      <div class="color-card">
+        <div class="color-swatch" style="background-color: #F5F6F8;"></div>
+        <div class="color-info">
+          <span class="badge inferred">추정</span>
+          <h3>Pure White</h3>
+          <p>주조색 &bull; #F5F6F8</p>
+          <span class="color-reason">추정: clean하고 신뢰감을 주는 의료기기의 특성을 반영하기 위해 밝고 깨끗한 화이트 계열을 설정함</span>
+        </div>
+      </div>
+      <div class="color-card">
+        <div class="color-swatch" style="background-color: #A8D8EA;"></div>
+        <div class="color-info">
+          <span class="badge inferred">추정</span>
+          <h3>Soft Pastel Blue</h3>
+          <p>보조색 &bull; #A8D8EA</p>
+          <span class="color-reason">추정: 어린이 환자에게 친근함과 안정감을 주기 위해 부드러운 파스텔 블루 톤을 적용함</span>
+        </div>
+      </div>
+      <div class="color-card">
+        <div class="color-swatch" style="background-color: #FFB7B2;"></div>
+        <div class="color-info">
+          <span class="badge inferred">추정</span>
+          <h3>Gentle Coral</h3>
+          <p>포인트 &bull; #FFB7B2</p>
+          <span class="color-reason">추정: 딱딱한 의료기기의 이미지를 상쇄하고 따뜻하고 친근한 톤을 부여하기 위해 코랄 색상을 사용함</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cmf">
+    <h2>CMF (Color, Materials, Finish)</h2>
+    <div class="cmf-grid">
+      <div class="cmf-item">
+        <h3>Medical-grade Silicone</h3>
+        <span class="finish">Soft-touch Matte</span>
+        <p>어린이가 직접 만지는 부위에 사용하여 촉감이 부드럽고 안전하며 신뢰감을 줌</p>
+      </div>
+      <div class="cmf-item">
+        <h3>ABS Plastic</h3>
+        <span class="finish">Smooth Gloss</span>
+        <p>본체 하우징에 적용하여 세척이 용이하고 clean한 이미지를 강조함</p>
+      </div>
+      <div class="cmf-item">
+        <h3>Polycarbonate</h3>
+        <span class="finish">Translucent Tint</span>
+        <p>내구성이 높고 내부 작동 상태를 은은하게 보여주어 투명성과 신뢰성을 부여함</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="form">
+    <h2>Form Study</h2>
+    <ul>
+      <li>동물이나 악기 등 친숙한 사물의 형태를 차용하여 의료기기의 공포감을 줄이는 부드러운 유선형 실루엣</li>
+      <li>아이가 손으로 쥐기 편안하고 안정적인 인체공학적 비례</li>
+      <li>날카로운 모서리를 없애고 매끄럽게 마감한 안전한 디테일</li>
+    </ul>
+  </section>
+
+  <section id="refs">
+    <h2>References & Inspiration</h2>
+    <div class="ref-grid">
+      <div class="ref-card">
+        <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/978821_lead_400_92781__sharing.jpg" alt="Koda and Pablo - by Aileen Winarto / Core77 Design Awards">
+        <div class="ref-content">
+          <div>
+            <h3>Koda and Pablo - by Aileen Winarto / Core77 Design Awards</h3>
+            <p>아이들이 치료에 거부감을 느끼지 않도록 친근한 마스크 형태를 적용한 스마트 네뷸라이저 디자인 사례임</p>
+          </div>
+          <a class="ref-link" href="https://designawards.core77.com/health-wellness/92781/Koda-and-Pablo" target="_blank">designawards.core77.com</a>
+        </div>
+      </div>
+      <div class="ref-card">
+        <img src="https://www.designboom.com/twitterimages/uploads/2026/07/care-play-design-pediatric-healthcare-designboom-1200.jpg" alt="how play is reshaping pediatric healthcare">
+        <div class="ref-content">
+          <div>
+            <h3>how play is reshaping pediatric healthcare</h3>
+            <p>놀이 요소를 결합하여 소아 환자에게 친숙하게 다가가는 헬스케어 디자인 트렌드를 보여줌</p>
+          </div>
+          <a class="ref-link" href="https://www.designboom.com/design/care-play-design-pediatric-healthcare" target="_blank">www.designboom.com</a>
+        </div>
+      </div>
+      <div class="ref-card">
+        <img src="https://www.designboom.com/twitterimages/uploads/2021/06/if-design-award-learning-teaching-parenting-designboom-facebook-2.jpg" alt="10 iF design award 2021 winners stimulate learning, teaching & parenting">
+        <div class="ref-content">
+          <div>
+            <h3>10 iF design award 2021 winners stimulate learning, teaching & parenting</h3>
+            <p>동물의 형상을 활용하여 호흡기 치료 기기를 아이들에게 친근하게 전달하는 디자인 방식을 제시함</p>
+          </div>
+          <a class="ref-link" href="https://www.designboom.com/design/10-if-design-award-2021-winners-stimulate-learning-teaching-parenting-06-25-2021" target="_blank">www.designboom.com</a>
+        </div>
+      </div>
+      <div class="ref-card">
+        <img src="https://www.designboom.com/twitterimages/uploads/2017/09/IMG_0502-818x471.png" alt="3XN wins competition for children’s hospital in copenhagen">
+        <div class="ref-content">
+          <div>
+            <h3>3XN wins competition for children’s hospital in copenhagen</h3>
+            <p>놀이가 치료의 중심이 되는 소아 병원 건축 및 공간 디자인 제안을 보여줌</p>
+          </div>
+          <a class="ref-link" href="https://www.designboom.com/architecture/3xn-reveals-proposal-award-winning-childrens-hospital-copenhagen-09-01-2017" target="_blank">www.designboom.com</a>
+        </div>
+      </div>
+      <div class="ref-card">
+        <img src="https://www.red-dot.org/fileadmin/user_upload/press/14-04115-2015-6.jpg" alt="Babies & children: Design for comfort and safety">
+        <div class="ref-content">
+          <div>
+            <h3>Babies & children: Design for comfort and safety</h3>
+            <p>아이들의 편안함과 안전을 최우선으로 고려한 유아용품 디자인 철학을 담고 있음</p>
+          </div>
+          <a class="ref-link" href="https://www.red-dot.org/magazine/babies-children-design-for-comfort-and-safety" target="_blank">www.red-dot.org</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="typography">
+    <h2>Typography</h2>
+    <div class="typography-content">
+      <p>친근하고 신뢰할 수 있는 둥근 산세리프 계열을 사용하여 아이와 보호자 모두에게 가독성과 편안함을 전달</p>
+      <ul>
+        <li>Rounded Sans-Serif</li>
+        <li>Clean Geometric Sans</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Medical-grade Silicone · Soft-touch Matte</div><div class="st-h">ABS Plastic · Smooth Gloss</div><div class="st-h">Polycarbonate · Translucent Tint</div><div class="st-r"><span class="st-sw" style="background:#F5F6F8"></span><b>Pure White</b><br><small>#F5F6F8 · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f7f7f9"/><stop offset="1" stop-color="#b8b9ba"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F5F6F8"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f9f9fa"/><stop offset="1" stop-color="#b8b9ba"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f7f7f9"/><stop offset="1" stop-color="#b8b9ba"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#A8D8EA"></span><b>Soft Pastel Blue</b><br><small>#A8D8EA · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#b5deed"/><stop offset="1" stop-color="#7ea2b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#A8D8EA"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#c6e6f1"/><stop offset="1" stop-color="#7ea2b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#b5deed"/><stop offset="1" stop-color="#7ea2b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#FFB7B2"></span><b>Gentle Coral</b><br><small>#FFB7B2 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffc2be"/><stop offset="1" stop-color="#bf8986"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#FFB7B2"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffd0cd"/><stop offset="1" stop-color="#bf8986"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#ffc2be"/><stop offset="1" stop-color="#bf8986"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F5F6F8"/><circle cx="120" cy="52" r="26" fill="none" stroke="#FFB7B2" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#FFB7B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#FFB7B2" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#FFB7B2" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFB7B2"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F5F6F8" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#FFB7B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F5F6F8" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F5F6F8" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#FFB7B2"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a friendly, rounded silhouette with smooth curves and a clean aesthetic. The subject is crafted from soft-touch matte medical-grade silicone and smooth gloss ABS plastic, embodying a trustworthy and approachable character. The color palette consists of pure white, soft pastel blue, and gentle coral accents, creating a warm and comforting atmosphere. Soft, diffused studio lighting highlights the seamless transitions and gentle contours, making the design feel safe, highly professional yet inviting for young users, captured against a neutral light background with crisp details.</pre>
+</section>
+<section id="sources">
+    <h2>Sources</h2>
+    <ol>
+      <li><a href="https://designawards.core77.com/health-wellness/92781/Koda-and-Pablo" target="_blank">Koda and Pablo - by Aileen Winarto / Core77 Design Awards</a></li>
+      <li><a href="https://www.designboom.com/design/care-play-design-pediatric-healthcare" target="_blank">how play is reshaping pediatric healthcare</a></li>
+      <li><a href="https://www.designboom.com/design/10-if-design-award-2021-winners-stimulate-learning-teaching-parenting-06-25-2021" target="_blank">10 iF design award 2021 winners stimulate learning, teaching & parenting</a></li>
+      <li><a href="https://www.designboom.com/architecture/3xn-reveals-proposal-award-winning-childrens-hospital-copenhagen-09-01-2017" target="_blank">3XN wins competition for children’s hospital in copenhagen</a></li>
+      <li><a href="https://www.red-dot.org/magazine/babies-children-design-for-comfort-and-safety" target="_blank">Babies & children: Design for comfort and safety</a></li>
+    </ol>
+  </section>
+</div>
+
+</body>
+</html>
