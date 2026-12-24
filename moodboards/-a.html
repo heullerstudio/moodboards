@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Design Moodboard</title>
+    <meta property="og:title" content="Industrial Design Moodboard">
+    <meta property="og:description" content="본 무드보드는 자연물의 유기적인 형태와 고도화된 모듈러 시스템을 결합하여 현대적인 인체공학적 가치와 촉각적 완성도를 구현합니다. 따뜻한 목재와 매트한 뉴트럴 톤의 조화를 통해 미니멀하면서도 편안한 공간 경험을 제안합니다.">
+    <meta property="og:image" content="https://www.designboom.com/twitterimages/uploads/2024/09/space-inspired-form-essentials-interface-futuristic-alien-smartwatch-designboom-1200.jpg">
+    <style>
+        :root {
+            --bg-color: #F4F4F4;
+            --surface-color: #FFFFFF;
+            --text-main: #3A3A3A;
+            --text-muted: #8C8C8C;
+            --accent: #4A6B5B;
+            --border-color: #E0E0E0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            gap: 40px;
+        }
+
+        header {
+            background-color: var(--surface-color);
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 800px;
+        }
+
+        section {
+            background-color: var(--surface-color);
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--bg-color);
+        }
+
+        /* Keywords */
+        #keywords .keyword-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .keyword-tag {
+            background-color: var(--bg-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* Palette */
+        #palette .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .color-card {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .color-swatch {
+            height: 100px;
+            width: 100%;
+        }
+
+        .color-info {
+            padding: 15px;
+        }
+
+        .color-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .color-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .color-hex {
+            font-family: monospace;
+            color: var(--text-muted);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            font-size: 0.75rem;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+
+        .badge.source {
+            background-color: #e2f0d9;
+            color: #385723;
+        }
+
+        .badge.inferred {
+            background-color: #fff2cc;
+            color: #7f6000;
+        }
+
+        .color-role {
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .color-reason {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* CMF */
+        #cmf .cmf-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .cmf-card {
+            background-color: var(--bg-color);
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .cmf-material {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .cmf-finish {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .cmf-note {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* Form */
+        #form ul {
+            list-style-position: inside;
+            display: grid;
+            gap: 10px;
+        }
+
+        #form li {
+            font-size: 1.05rem;
+        }
+
+        /* References */
+        #refs .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .ref-card {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .ref-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .ref-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+            justify-content: space-between;
+        }
+
+        .ref-title {
+            font-weight: bold;
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+            text-decoration: none;
+            color: var(--text-main);
+        }
+
+        .ref-title:hover {
+            color: var(--accent);
+        }
+
+        .ref-why {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+        }
+
+        .ref-site {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Typography */
+        #typography .typography-content {
+            display: grid;
+            gap: 15px;
+        }
+
+        .typography-direction {
+            font-size: 1.05rem;
+        }
+
+        .typography-examples {
+            display: flex;
+            gap: 15px;
+        }
+
+        .font-badge {
+            background-color: var(--bg-color);
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Sources */
+        #sources ul {
+            list-style-type: none;
+            display: grid;
+            gap: 10px;
+        }
+
+        #sources li a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 0.95rem;
+            word-break: break-all;
+        }
+
+        #sources li a:hover {
+            text-decoration: underline;
+            color: var(--accent);
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                gap: 20px;
+            }
+            section, header {
+                border: none;
+                padding: 10px 0;
+                break-inside: avoid;
+            }
+            .ref-card, .color-card, .cmf-card {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Industrial Design Moodboard</h1>
+            <p>본 무드보드는 자연물의 유기적인 형태와 고도화된 모듈러 시스템을 결합하여 현대적인 인체공학적 가치와 촉각적 완성도를 구현합니다. 따뜻한 목재와 매트한 뉴트럴 톤의 조화를 통해 미니멀하면서도 편안한 공간 경험을 제안합니다.</p>
+        </header>
+
+        <section id="keywords">
+            <h2>Keywords</h2>
+            <div class="keyword-grid">
+                <span class="keyword-tag">Modular(모듈러)</span>
+                <span class="keyword-tag">Organic Form(유기적 형태)</span>
+                <span class="keyword-tag">Ergonomics(인체공학)</span>
+                <span class="keyword-tag">Tactile Surface(촉각적 표면)</span>
+                <span class="keyword-tag">Minimalist(미니멀리스트)</span>
+                <span class="keyword-tag">Flexibility(유연성)</span>
+            </div>
+        </section>
+
+        <section id="palette">
+            <h2>Color Palette</h2>
+            <div class="palette-grid">
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #F4F4F4;"></div>
+                    <div class="color-info">
+                        <span class="badge source">자료 근거</span>
+                        <div class="color-header">
+                            <span class="color-name">White</span>
+                            <span class="color-hex">#F4F4F4</span>
+                        </div>
+                        <div class="color-role">주조색</div>
+                        <div class="color-reason">자료에서 'white bottle' 등의 표현을 통해 밝고 깨끗한 톤을 유추할 수 있다.</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #8C8C8C;"></div>
+                    <div class="color-info">
+                        <span class="badge source">자료 근거</span>
+                        <div class="color-header">
+                            <span class="color-name">Gray</span>
+                            <span class="color-hex">#8C8C8C</span>
+                        </div>
+                        <div class="color-role">보조색</div>
+                        <div class="color-reason">자료에 'gray couch' 및 무채색 계열의 중립적인 톤이 언급된다.</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #3A3A3A;"></div>
+                    <div class="color-info">
+                        <span class="badge inferred">추정</span>
+                        <div class="color-header">
+                            <span class="color-name">Matte Black</span>
+                            <span class="color-hex">#3A3A3A</span>
+                        </div>
+                        <div class="color-role">포인트</div>
+                        <div class="color-reason">추정(자동 보정): 자료에서 'matte finishes in neutral tones'와 'contrast power cord' 등 어두운 무광 포인트를 확인할 수 있다.</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #C29B7F;"></div>
+                    <div class="color-info">
+                        <span class="badge inferred">추정</span>
+                        <div class="color-header">
+                            <span class="color-name">Light Timber</span>
+                            <span class="color-hex">#C29B7F</span>
+                        </div>
+                        <div class="color-role">포인트</div>
+                        <div class="color-reason">추정(자동 보정): 자료에 'light timber' 및 'solid oak' 소재의 따뜻한 목재 색상이 언급된다.</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #4A6B5B;"></div>
+                    <div class="color-info">
+                        <span class="badge source">자료 근거</span>
+                        <div class="color-header">
+                            <span class="color-name">Green</span>
+                            <span class="color-hex">#4A6B5B</span>
+                        </div>
+                        <div class="color-role">포인트</div>
+                        <div class="color-reason">자료에 자연에서 영감을 받은 요소와 함께 'green plants' 등의 친환경적 색조가 나타난다.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cmf">
+            <h2>CMF (Color, Material, Finish)</h2>
+            <div class="cmf-grid">
+                <div class="cmf-card">
+                    <div class="cmf-material">Solid Oak</div>
+                    <div class="cmf-finish">Natural Matte</div>
+                    <div class="cmf-note">내추럴하면서도 따뜻한 분위기를 연출하는 유기적 가구 구조에 적용</div>
+                </div>
+                <div class="cmf-card">
+                    <div class="cmf-material">Porcelain Stoneware</div>
+                    <div class="cmf-finish">Tactile Texture</div>
+                    <div class="cmf-note">베니스 석재와 자연의 깊이감을 주는 촉각적인 마감</div>
+                </div>
+                <div class="cmf-card">
+                    <div class="cmf-material">Anodized Metal</div>
+                    <div class="cmf-finish">Matte Coating</div>
+                    <div class="cmf-note">모듈러 가구 및 소형 가전의 정밀한 결합부에 사용</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="form">
+            <h2>Form & Structure</h2>
+            <ul>
+                <li>자연물에서 영감을 받은 유기적이고 부드러운 곡선 실루엣</li>
+                <li>공간 활용도를 높이는 컴팩트하고 유연한 모듈러 구조</li>
+                <li>독립적으로 움직이는 다축 메커니즘을 적용한 인체공학적 디테일</li>
+            </ul>
+        </section>
+
+        <section id="refs">
+            <h2>Visual References</h2>
+            <div class="ref-grid">
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2024/09/space-inspired-form-essentials-interface-futuristic-alien-smartwatch-designboom-1200.jpg" alt="with sci-fi elements and organic form, ALIEN smartwatch channels space aesthetics" loading="lazy">
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.designboom.com/design/sci-fi-elements-organic-form-alien-smartwatch-space-aesthetics-09-10-2024" target="_blank" class="ref-title">with sci-fi elements and organic form, ALIEN smartwatch channels space aesthetics</a>
+                            <div class="ref-why">유기적 형태와 SF적 요소를 결합한 디자인 레퍼런스 제공</div>
+                        </div>
+                        <span class="ref-site">designboom.com</span>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2022/09/stellar-works-stay-michele-de-lucchi-designboom-fb.jpg" alt="michele de lucchi 'stay' chair and table for stellar works" loading="lazy">
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.designboom.com/design/stellar-works-stay-dining-table-and-chair-by-michele-de-lucchi-09-30-2022" target="_blank" class="ref-title">michele de lucchi 'stay' chair and table for stellar works</a>
+                            <div class="ref-why">공간에 자연스럽게 녹아드는 가구 디자인의 형태적 참고 자료</div>
+                        </div>
+                        <span class="ref-site">designboom.com</span>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.yankodesign.com/images/design_news/2025/07/minimalist-metal-seating-bends-design-norms-with-seamless-elegance-and-flatpack-ease/Beig_chair_furniture_01.jpg" alt="Minimalist Metal Seating Bends Design Norms with Seamless Elegance and Flatpack Ease - Yanko Design" loading="lazy">
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.yankodesign.com/2025/07/11/minimalist-metal-seating-bends-design-norms-with-seamless-elegance-and-flatpack-ease" target="_blank" class="ref-title">Minimalist Metal Seating Bends Design Norms with Seamless Elegance and Flatpack Ease - Yanko Design</a>
+                            <div class="ref-why">심플한 메탈 소재와 유연한 형태 조화를 보여주는 사례</div>
+                        </div>
+                        <span class="ref-site">yankodesign.com</span>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2026/10/florim_sensivenezia_designboom_facebook.jpg" alt="florim channels venice’s textures into tactile terrazzo surfaces" loading="lazy">
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.designboom.com/design/florim-sensivenezia-tactile-terrazzo-surface" target="_blank" class="ref-title">florim channels venice’s textures into tactile terrazzo surfaces</a>
+                            <div class="ref-why">소재의 깊이감과 촉각적 텍스처를 강조한 표면 마감 사례</div>
+                        </div>
+                        <span class="ref-site">designboom.com</span>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    <img class="ref-image" src="https://www.designboom.com/twitterimages/uploads/2025/05/fiandre-tribute-100-collection-designboom-facebook.jpg" alt="fiandre lifts curtain on tribute100 ceramic collection" loading="lazy">
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.designboom.com/design/fiandre-tribute100-ceramic-collection-composed-recycled-fragments-06-10-2025" target="_blank" class="ref-title">fiandre lifts curtain on tribute100 ceramic collection</a>
+                            <div class="ref-why">재활용 소재와 정교한 표면 질감이 돋보이는 디자인</div>
+                        </div>
+                        <span class="ref-site">designboom.com</span>
+                    </div>
+                </div>
+                <div class="ref-card">
+                    
+                    <div class="ref-content">
+                        <div>
+                            <a href="https://www.dezeen.com/2025/12/19/ceramiche-refin-ink-collection" target="_blank" class="ref-title">Ceramiche Refin's textured Ink collection features hand-drawn graphics</a>
+                            <div class="ref-why">정교한 그래픽 패턴과 텍스처가 조화된 표면 디자인 참고</div>
+                        </div>
+                        <span class="ref-site">dezeen.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="typography">
+            <h2>Typography</h2>
+            <div class="typography-content">
+                <p class="typography-direction">제품의 미니멀하고 정제된 이미지를 뒷받침할 수 있도록 가독성이 높고 모던한 산세리프 및 네오그로테스크 계열의 타이포그래피를 적용합니다.</p>
+                <div class="typography-examples">
+                    <span class="font-badge">Neo-Grotesque Sans</span>
+                    <span class="font-badge">Geometric Sans-serif</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Solid Oak · Natural Matte</div><div class="st-h">Porcelain Stoneware · Tactile Texture</div><div class="st-h">Anodized Metal · Matte Coating</div><div class="st-r"><span class="st-sw" style="background:#F4F4F4"></span><b>White</b><br><small>#F4F4F4 · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f6f6"/><stop offset="1" stop-color="#b7b7b7"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F4F4F4"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f6f6"/><stop offset="1" stop-color="#b7b7b7"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#868686"/><stop offset="0.25" stop-color="#f9f9f9"/><stop offset="0.5" stop-color="#F4F4F4"/><stop offset="0.75" stop-color="#f9f9f9"/><stop offset="1" stop-color="#868686"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#8C8C8C"></span><b>Gray</b><br><small>#8C8C8C · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#9d9d9d"/><stop offset="1" stop-color="#696969"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#8C8C8C"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#9d9d9d"/><stop offset="1" stop-color="#696969"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4d4d4d"/><stop offset="0.25" stop-color="#c0c0c0"/><stop offset="0.5" stop-color="#8C8C8C"/><stop offset="0.75" stop-color="#c0c0c0"/><stop offset="1" stop-color="#4d4d4d"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#3A3A3A"></span><b>Matte Black</b><br><small>#3A3A3A · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#585858"/><stop offset="1" stop-color="#2c2c2c"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#3A3A3A"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#585858"/><stop offset="1" stop-color="#2c2c2c"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#202020"/><stop offset="0.25" stop-color="#939393"/><stop offset="0.5" stop-color="#3A3A3A"/><stop offset="0.75" stop-color="#939393"/><stop offset="1" stop-color="#202020"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4F4F4"/><circle cx="120" cy="52" r="26" fill="none" stroke="#3A3A3A" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#3A3A3A" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#3A3A3A" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="1.2" fill="#3A3A3A" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif"></text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#3A3A3A"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4F4F4" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#3A3A3A" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4F4F4" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="1.2" fill="#F4F4F4" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif"></text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#3A3A3A"/><circle cx="120" cy="52" r="26" fill="none" stroke="#f5f5f5" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#f5f5f5" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="1.2" fill="#f5f5f5" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif"></text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a clean minimalist aesthetic with organic curved contours and seamless modular joints. The subject showcases a sophisticated tactile surface texture finished in matte light grey and soft white, complemented by subtle warm timber accents. The lighting is soft and diffused, casting gentle shadows that emphasize the ergonomic form and refined spatial volume. The overall mood is calm, natural, and futuristic, highlighting exceptional craftsmanship and functional versatility in a serene environment.</pre>
+</section>
+<section id="sources">
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://www.designboom.com/design/sci-fi-elements-organic-form-alien-smartwatch-space-aesthetics-09-10-2024" target="_blank">with sci-fi elements and organic form, ALIEN smartwatch channels space aesthetics</a></li>
+                <li><a href="https://www.designboom.com/design/stellar-works-stay-dining-table-and-chair-by-michele-de-lucchi-09-30-2022" target="_blank">michele de lucchi 'stay' chair and table for stellar works</a></li>
+                <li><a href="https://www.yankodesign.com/2025/07/11/minimalist-metal-seating-bends-design-norms-with-seamless-elegance-and-flatpack-ease" target="_blank">Minimalist Metal Seating Bends Design Norms with Seamless Elegance and Flatpack Ease - Yanko Design</a></li>
+                <li><a href="https://www.designboom.com/design/florim-sensivenezia-tactile-terrazzo-surface" target="_blank">florim channels venice’s textures into tactile terrazzo surfaces</a></li>
+                <li><a href="https://www.designboom.com/design/fiandre-tribute100-ceramic-collection-composed-recycled-fragments-06-10-2025" target="_blank">fiandre lifts curtain on tribute100 ceramic collection</a></li>
+                <li><a href="https://www.dezeen.com/2025/12/19/ceramiche-refin-ink-collection" target="_blank">Ceramiche Refin's textured Ink collection features hand-drawn graphics</a></li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
