@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moodboard: children medical product</title>
+    
+    <meta property="og:title" content="children medical product">
+    <meta property="og:description" content="본 무드보드는 과도한 어린이용 장난감 느낌을 배제하고 일반 병동 제품들과 조화롭게 어우러지면서도 미묘하게 친근한 느낌을 주는 방향성을 제시합니다.">
+    <meta property="og:image" content="https://s3files.core77.com/blog/images/lead_n_spotlight/246137_lead_400_34696__sharing.jpg">
+
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #F4F7F6;
+            --card-bg: #FFFFFF;
+            --text-main: #2C3E50;
+            --text-sub: #7F8C8D;
+            --primary: #8FA3BC;
+            --accent: #6C7A89;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+
+        header {
+            grid-column: span 12;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-transform: capitalize;
+            color: var(--text-main);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-sub);
+            max-width: 900px;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid var(--border-color);
+            grid-column: span 6;
+        }
+
+        section.full-width {
+            grid-column: span 12;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--bg-color);
+            color: var(--text-main);
+        }
+
+        /* Keywords */
+        #keywords .keyword-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .keyword-tag {
+            background: var(--bg-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        /* Palette */
+        #palette .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+        .palette-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .color-box {
+            height: 100px;
+            width: 100%;
+        }
+        .color-info {
+            padding: 12px;
+            font-size: 0.9rem;
+        }
+        .color-info .name {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .color-info .hex {
+            color: var(--text-sub);
+            font-family: monospace;
+            margin-bottom: 6px;
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .badge.source { background: #E1F5FE; color: #0288D1; }
+        .badge.inferred { background: #FFF3E0; color: #F57C00; }
+
+        /* CMF */
+        #cmf ul {
+            list-style: none;
+        }
+        #cmf li {
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--bg-color);
+        }
+        #cmf li:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .cmf-mat {
+            font-weight: 600;
+            font-size: 1.05rem;
+            color: var(--text-main);
+        }
+        .cmf-finish {
+            font-size: 0.9rem;
+            color: var(--primary);
+            font-weight: 500;
+            margin-left: 8px;
+        }
+        .cmf-note {
+            font-size: 0.9rem;
+            color: var(--text-sub);
+            margin-top: 4px;
+        }
+
+        /* Form */
+        #form ul {
+            list-style-position: inside;
+            color: var(--text-main);
+        }
+        #form li {
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        /* Typography */
+        #typography .typo-dir {
+            margin-bottom: 16px;
+            color: var(--text-sub);
+        }
+        #typography .typo-list {
+            display: flex;
+            gap: 12px;
+        }
+        #typography .typo-item {
+            background: var(--bg-color);
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* References */
+        #refs .ref-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .ref-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .ref-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .ref-content {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-grow: 1;
+        }
+        .ref-content h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .ref-content p {
+            font-size: 0.85rem;
+            color: var(--text-sub);
+            margin-bottom: 12px;
+        }
+        .ref-content a {
+            font-size: 0.85rem;
+            color: #2980b9;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .ref-content a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sources */
+        #sources ul {
+            list-style-position: inside;
+        }
+        #sources li {
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        #sources a {
+            color: #2980b9;
+            text-decoration: none;
+        }
+        #sources a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            section {
+                grid-column: span 12;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: #FFFFFF;
+                padding: 0;
+            }
+            .container {
+                display: block;
+            }
+            section, header {
+                break-inside: avoid;
+                box-shadow: none;
+                border: 1px solid #ccc;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Children Medical Product</h1>
+            <p>본 무드보드는 과도한 어린이용 장난감 느낌을 배제하고 일반 병동 제품들과 조화롭게 어우러지면서도 미묘하게 친근한 느낌을 주는 방향성을 제시합니다. 정돈된 클린 서피스와 부드러운 그립 형태, 그리고 신뢰감을 주는 파스텔톤 컬러를 통해 환자와 보호자 모두에게 친숙하고 신뢰할 수 있는 의료 경험을 선사합니다.</p>
+        </header>
+
+        <section id="keywords">
+            <h2>Keywords</h2>
+            <div class="keyword-grid">
+                <span class="keyword-tag">Subtle Pediatrics(미묘한 아동 친화성)</span>
+                <span class="keyword-tag">Clean Medical(정돈된 메디컬)</span>
+                <span class="keyword-tag">Friendly Ergonomics(친근한 인체공학)</span>
+                <span class="keyword-tag">Trustworthy Form(신뢰할 수 있는 형태)</span>
+                <span class="keyword-tag">Calming Aesthetic(차분한 미감)</span>
+                <span class="keyword-tag">Approachable Care(다가가기 쉬운 케어)</span>
+            </div>
+        </section>
+
+        <section id="palette">
+            <h2>Color Palette</h2>
+            <div class="palette-grid">
+                
+                <div class="palette-card">
+                    <div class="color-box" style="background-color: #F4F7F6;"></div>
+                    <div class="color-info">
+                        <div class="name">Clean White</div>
+                        <div class="hex">#F4F7F6</div>
+                        <span class="badge source">자료 근거</span>
+                    </div>
+                </div>
+
+                <div class="palette-card">
+                    <div class="color-box" style="background-color: #E0ECF8;"></div>
+                    <div class="color-info">
+                        <div class="name">Soft Light Blue</div>
+                        <div class="hex">#E0ECF8</div>
+                        <span class="badge source">자료 근거</span>
+                    </div>
+                </div>
+
+                <div class="palette-card">
+                    <div class="color-box" style="background-color: #8FA3BC;"></div>
+                    <div class="color-info">
+                        <div class="name">Calm Grey Blue</div>
+                        <div class="hex">#8FA3BC</div>
+                        <span class="badge inferred">추정</span>
+                    </div>
+                </div>
+
+                <div class="palette-card">
+                    <div class="color-box" style="background-color: #6C7A89;"></div>
+                    <div class="color-info">
+                        <div class="name">Precision Slate</div>
+                        <div class="hex">#6C7A89</div>
+                        <span class="badge inferred">추정</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="cmf">
+            <h2>CMF (Color, Material, Finish)</h2>
+            <ul>
+                <li>
+                    <span class="cmf-mat">Polycarbonate Silicone</span>
+                    <span class="cmf-finish">Matte Soft-Touch</span>
+                    <div class="cmf-note">자료에 언급된 안전하고 피부 친화적인 소재로, 아이들이 만졌을 때 차갑지 않고 부드러운 촉감을 제공함.</div>
+                </li>
+                <li>
+                    <span class="cmf-mat">Medical-grade Polymer</span>
+                    <span class="cmf-finish">Clean Satin</span>
+                    <div class="cmf-note">일반 병동 환경에 어울리는 정돈된 느낌을 주면서도 위생적인 관리와 내구성을 확보함.</div>
+                </li>
+                <li>
+                    <span class="cmf-mat">Anodized Aluminum</span>
+                    <span class="cmf-finish">Subtle Metallic</span>
+                    <div class="cmf-note">자료에서 언급한 정밀함을 전달하는 미세한 메탈릭 요소로 신뢰감을 부여함.</div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="form">
+            <h2>Form & Silhouette</h2>
+            <ul>
+                <li>과도한 아동용 장난감 형태를 배제하고 일반 병동 환경에 어우러지는 정돈된 실루엣</li>
+                <li>아이들이 쉽게 잡을 수 있도록 유도하는 부드러운 곡선형 그립 디테일</li>
+                <li>시각적 위압감을 낮추고 신뢰감을 주는 간결하고 직관적인 비례</li>
+            </ul>
+        </section>
+
+        <section id="typography">
+            <h2>Typography</h2>
+            <div class="typo-dir">환자와 보호자에게 신뢰감을 주면서도 지나치게 차갑지 않은 깔끔한 고딕 및 산세리프 계열</div>
+            <div class="typo-list">
+                <div class="typo-item">Modern Sans-Serif</div>
+                <div class="typo-item">Humanist Grotesk</div>
+            </div>
+        </section>
+
+        <section id="refs" class="full-width">
+            <h2>References</h2>
+            <div class="ref-grid">
+                
+                <div class="ref-card">
+                    <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/246137_lead_400_34696__sharing.jpg" alt="Bolle - by Delphine Carlson, Matthias Karg, Joe Richardson / Core77 Design Awards">
+                    <div class="ref-content">
+                        <div>
+                            <h3>Bolle - by Delphine Carlson, Matthias Karg, Joe Richardson / Core77 Design Awards</h3>
+                            <p>일반 의료 환경에 자연스럽게 녹아들면서도 부드러운 폼과 클린 서피스로 안정감을 주는 디자인 방향성을 보여준다.</p>
+                        </div>
+                        <a href="https://designawards.core77.com/Commercial-Equipment/34696/Bolle" target="_blank">designawards.core77.com</a>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <img src="https://s3files.core77.com/blog/images/1819404_215570_142966_ToOL9uwsc.jpg" alt="Nudge Wearable Device Prototype - by Card79 / Core77 Design Awards">
+                    <div class="ref-content">
+                        <div>
+                            <h3>Nudge Wearable Device Prototype - by Card79 / Core77 Design Awards</h3>
+                            <p>의료기기 특유의 위압감을 줄이고 친근하면서도 정밀한 무드를 형성하는 CMF 적용 방식을 참고할 수 있다.</p>
+                        </div>
+                        <a href="https://designawards.core77.com/speculative-design/142966/Nudge-Wearable-Device-Prototype" target="_blank">designawards.core77.com</a>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/1151202_title__106535_aqrKp_6fl_sharing.jpg" alt="OPlay - A Medical Product for Children with Asthma - by Jieying Mo / Core77 Design Awards">
+                    <div class="ref-content">
+                        <div>
+                            <h3>OPlay - A Medical Product for Children with Asthma - by Jieying Mo / Core77 Design Awards</h3>
+                            <p>과도한 아동용 느낌을 피하면서도 부드러운 곡선과 친근한 조형 언어를 통해 심리적 장벽을 낮춘 좋은 선례이다.</p>
+                        </div>
+                        <a href="https://designawards.core77.com/health-wellness/106535/OPlay-A-Medical-Product-for-Children-with-Asthma" target="_blank">designawards.core77.com</a>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/1267226_title__114437_wWbkI_Mkd_sharing.jpg" alt="Philips Pediatric Coaching solution for MRI - by Philips Experience Design / Core77 Design Awards">
+                    <div class="ref-content">
+                        <div>
+                            <h3>Philips Pediatric Coaching solution for MRI - by Philips Experience Design / Core77 Design Awards</h3>
+                            <p>일반 병동 제품들과 조화를 이루면서 미묘하고 부드러운 친근함을 더하는 디자인 전략을 보여준다.</p>
+                        </div>
+                        <a href="https://designawards.core77.com/Commercial-Equipment/114437/Philips-Pediatric-Coaching-solution-for-MRI" target="_blank">designawards.core77.com</a>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <img src="https://www.designboom.com/twitterimages/uploads/2026/07/care-play-design-pediatric-healthcare-designboom-1200.jpg" alt="how play is reshaping pediatric healthcare">
+                    <div class="ref-content">
+                        <div>
+                            <h3>how play is reshaping pediatric healthcare</h3>
+                            <p>의료 공간과 제품에서 유연하고 친근한 경험을 제공하는 전반적인 트렌드를 파악할 수 있다.</p>
+                        </div>
+                        <a href="https://www.designboom.com/design/care-play-design-pediatric-healthcare" target="_blank">designboom.com</a>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <img src="https://www.yankodesign.com/images/design_news/2025/12/this-new-bone-healing-patch-turns-broken-bones-into-superpowers/bonebuddy-01.jpg" alt="This New Bone-Healing Patch Turns Broken Bones Into Superpowers - Yanko Design">
+                    <div class="ref-content">
+                        <div>
+                            <h3>This New Bone-Healing Patch Turns Broken Bones Into Superpowers - Yanko Design</h3>
+                            <p>전문적인 의료 기능성을 해치지 않으면서도 수용성을 높이는 미묘한 위트와 디테일을 참고할 수 있다.</p>
+                        </div>
+                        <a href="https://www.yankodesign.com/2025/12/03/this-new-bone-healing-patch-turns-broken-bones-into-superpowers" target="_blank">yankodesign.com</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Polycarbonate Silicone · Matte Soft-Touch</div><div class="st-h">Medical-grade Polymer · Clean Satin</div><div class="st-h">Anodized Aluminum · Subtle Metallic</div><div class="st-r"><span class="st-sw" style="background:#F4F7F6"></span><b>Clean White</b><br><small>#F4F7F6 · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f8f7"/><stop offset="1" stop-color="#b7b9b9"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F4F7F6"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f8f7"/><stop offset="1" stop-color="#b7b9b9"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#868887"/><stop offset="0.25" stop-color="#f9fbfa"/><stop offset="0.5" stop-color="#F4F7F6"/><stop offset="0.75" stop-color="#f9fbfa"/><stop offset="1" stop-color="#868887"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#E0ECF8"></span><b>Soft Light Blue</b><br><small>#E0ECF8 · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e5eff9"/><stop offset="1" stop-color="#a8b1ba"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#E0ECF8"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e5eff9"/><stop offset="1" stop-color="#a8b1ba"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7b8288"/><stop offset="0.25" stop-color="#eef5fb"/><stop offset="0.5" stop-color="#E0ECF8"/><stop offset="0.75" stop-color="#eef5fb"/><stop offset="1" stop-color="#7b8288"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#8FA3BC"></span><b>Calm Grey Blue</b><br><small>#8FA3BC · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#a0b1c6"/><stop offset="1" stop-color="#6b7a8d"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#8FA3BC"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#a0b1c6"/><stop offset="1" stop-color="#6b7a8d"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f5a67"/><stop offset="0.25" stop-color="#c1ccda"/><stop offset="0.5" stop-color="#8FA3BC"/><stop offset="0.75" stop-color="#c1ccda"/><stop offset="1" stop-color="#4f5a67"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4F7F6"/><circle cx="120" cy="52" r="26" fill="none" stroke="#6C7A89" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#8FA3BC" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#6C7A89" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#6C7A89" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#6C7A89"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4F7F6" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#8FA3BC" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4F7F6" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F4F7F6" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#8FA3BC"/><circle cx="120" cy="52" r="26" fill="none" stroke="#f5f5f5" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#f5f5f5" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#f5f5f5" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">CHILDREN ME…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a clean and trustworthy aesthetic tailored for a medical context. The subject displays a smooth, matte soft-touch finish with gently rounded ergonomic contours that evoke a calm and approachable presence. The color palette consists of soft light blue and clean white surfaces, complemented by subtle metallic accents that communicate precision. Diffused studio lighting highlights the seamless geometry and refined tactile qualities, creating a professional yet warmly reassuring atmosphere suitable for general healthcare environments without looking overly playful.</pre>
+</section>
+<section id="sources" class="full-width">
+            <h2>Sources & References Links</h2>
+            <ul>
+                <li><a href="https://designawards.core77.com/Commercial-Equipment/34696/Bolle" target="_blank">Bolle - by Delphine Carlson, Matthias Karg, Joe Richardson / Core77 Design Awards</a></li>
+                <li><a href="https://designawards.core77.com/speculative-design/142966/Nudge-Wearable-Device-Prototype" target="_blank">Nudge Wearable Device Prototype - by Card79 / Core77 Design Awards</a></li>
+                <li><a href="https://designawards.core77.com/health-wellness/106535/OPlay-A-Medical-Product-for-Children-with-Asthma" target="_blank">OPlay - A Medical Product for Children with Asthma - by Jieying Mo / Core77 Design Awards</a></li>
+                <li><a href="https://designawards.core77.com/Commercial-Equipment/114437/Philips-Pediatric-Coaching-solution-for-MRI" target="_blank">Philips Pediatric Coaching solution for MRI - by Philips Experience Design / Core77 Design Awards</a></li>
+                <li><a href="https://www.designboom.com/design/care-play-design-pediatric-healthcare" target="_blank">how play is reshaping pediatric healthcare</a></li>
+                <li><a href="https://www.yankodesign.com/2025/12/03/this-new-bone-healing-patch-turns-broken-bones-into-superpowers" target="_blank">This New Bone-Healing Patch Turns Broken Bones Into Superpowers - Yanko Design</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
