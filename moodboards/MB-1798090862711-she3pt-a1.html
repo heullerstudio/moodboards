@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modular Desk Interior — Industrial Design Moodboard</title>
+  <meta property="og:title" content="modular desk interior">
+  <meta property="og:description" content="수집된 자료를 바탕으로 미니멀하고 구조적인 데스크 인테리어를 위한 모듈러 제품 리서치를 진행했습니다. 알루미늄 소재와 뉴트럴 톤을 활용하여 작업 공간을 유연하게 확장하고 정돈할 수 있는 디자인 방향성을 도출했습니다.">
+  <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2020/07/the-zero-headphone-stand-has-the-appeal-of-a-minimalist-desk-sculpture/Zero_aluminum_headphone_stand_hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F7F5;
+      --surface: #FFFFFF;
+      --surface-subtle: #F0F0EE;
+      --border: #E2E2DF;
+      --text-main: #181818;
+      --text-muted: #6E6E6A;
+      --text-dim: #9A9A96;
+      --color-black: #1E1E1E;
+      --color-silver: #DCDCDC;
+      --color-beige: #F5F5F0;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 60px 32px 100px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 40px;
+      margin-bottom: 56px;
+    }
+
+    .header-meta {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-dim);
+      font-weight: 600;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-meta span::after {
+      content: "/";
+      margin-left: 12px;
+      color: var(--border);
+    }
+
+    .header-meta span:last-child::after {
+      content: "";
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .header-summary {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 780px;
+      line-height: 1.65;
+      font-weight: 400;
+    }
+
+    section {
+      margin-bottom: 64px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .section-index {
+      font-size: 11px;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-dim);
+      font-family: monospace;
+    }
+
+    /* Keywords */
+    #keywords .keyword-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .keyword-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      border-radius: 4px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 78px;
+    }
+
+    .keyword-card .ko {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .keyword-card .en {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* Palette */
+    #palette .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .swatch-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .swatch-color {
+      height: 140px;
+      width: 100%;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .swatch-info {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .swatch-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .swatch-name {
+      font-size: 15px;
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+
+    .badge {
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 2px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      display: inline-block;
+    }
+
+    .badge-source {
+      background: #E5E9E7;
+      color: #244837;
+    }
+
+    .badge-inferred {
+      background: #EBEBEB;
+      color: #616161;
+    }
+
+    .swatch-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-family: monospace;
+      color: var(--text-muted);
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 8px;
+    }
+
+    .swatch-reason {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* CMF */
+    #cmf .cmf-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .cmf-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .cmf-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+
+    .cmf-material {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .cmf-finish-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      margin-bottom: 2px;
+    }
+
+    .cmf-finish {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .cmf-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Form */
+    #form .form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-number {
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .form-desc {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    /* References */
+    #refs .refs-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 20px;
+    }
+
+    .ref-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ref-item:nth-child(1) { grid-column: span 7; }
+    .ref-item:nth-child(2) { grid-column: span 5; }
+    .ref-item:nth-child(3) { grid-column: span 4; }
+    .ref-item:nth-child(4) { grid-column: span 4; }
+    .ref-item:nth-child(5) { grid-column: span 4; }
+
+    .ref-image-wrapper {
+      position: relative;
+      width: 100%;
+      height: 280px;
+      background-color: var(--surface-subtle);
+      overflow: hidden;
+    }
+
+    .ref-item:nth-child(1) .ref-image-wrapper {
+      height: 360px;
+    }
+
+    .ref-image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .ref-item:hover .ref-image-wrapper img {
+      transform: scale(1.02);
+    }
+
+    .ref-content {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .ref-title {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--text-main);
+    }
+
+    .ref-why {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .ref-caption {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .ref-caption a {
+      color: var(--text-muted);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .ref-caption a:hover {
+      text-decoration: underline;
+      color: var(--text-main);
+    }
+
+    /* Typography */
+    #typography .typo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 28px 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .typo-direction-box h4 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+      margin-bottom: 8px;
+    }
+
+    .typo-direction-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .typo-examples {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-left: 1px solid var(--border);
+      padding-left: 32px;
+    }
+
+    .typo-example-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .typo-sample {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+    }
+
+    .typo-sample.mono {
+      font-family: monospace;
+      font-size: 17px;
+      letter-spacing: 0;
+      font-weight: 500;
+    }
+
+    .typo-tag {
+      font-size: 11px;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+
+    /* Sources */
+    #sources .source-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      list-style: none;
+      padding: 8px 24px;
+    }
+
+    .source-item {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 13px;
+    }
+
+    .source-item:last-child {
+      border-bottom: none;
+    }
+
+    .source-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .source-num {
+      font-family: monospace;
+      font-size: 11px;
+      color: var(--text-dim);
+      width: 20px;
+      flex-shrink: 0;
+    }
+
+    .source-title {
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      color: var(--text-main);
+    }
+
+    .source-link {
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .source-link:hover {
+      color: var(--text-main);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .container {
+        padding: 40px 20px 80px;
+      }
+      #palette .palette-grid,
+      #cmf .cmf-grid,
+      #form .form-grid {
+        grid-template-columns: 1fr;
+      }
+      #refs .refs-grid {
+        grid-template-columns: 1fr;
+      }
+      .ref-item:nth-child(n) {
+        grid-column: span 1;
+      }
+      .ref-image-wrapper,
+      .ref-item:nth-child(1) .ref-image-wrapper {
+        height: 240px;
+      }
+      #typography .typo-card {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .typo-examples {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid var(--border);
+        padding-top: 20px;
+      }
+      .source-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .ref-item, .cmf-card, .form-card, .swatch-card, .keyword-card, .typo-card, .source-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .ref-image-wrapper img {
+        display: block;
+        max-width: 100% !important;
+      }
+      header {
+        margin-bottom: 32px;
+        padding-bottom: 24px;
+      }
+      section {
+        margin-bottom: 40px;
+      }
+      a {
+        text-decoration: none !important;
+        color: inherit !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-meta">
+        <span>Industrial Design Research</span>
+        <span>Concept Moodboard</span>
+        <span>Neutral Grid</span>
+      </div>
+      <h1>modular desk interior</h1>
+      <p class="header-summary">수집된 자료를 바탕으로 미니멀하고 구조적인 데스크 인테리어를 위한 모듈러 제품 리서치를 진행했습니다. 알루미늄 소재와 뉴트럴 톤을 활용하여 작업 공간을 유연하게 확장하고 정돈할 수 있는 디자인 방향성을 도출했습니다.</p>
+    </header>
+
+    <!-- 1. Keywords -->
+    <section id="keywords">
+      <div class="section-header">
+        <h2 class="section-title">Design Keywords</h2>
+        <span class="section-index">01 / KEYWORDS</span>
+      </div>
+      <div class="keyword-grid">
+        <div class="keyword-card">
+          <span class="ko">모듈러</span>
+          <span class="en">Modularity</span>
+        </div>
+        <div class="keyword-card">
+          <span class="ko">미니멀</span>
+          <span class="en">Minimal</span>
+        </div>
+        <div class="keyword-card">
+          <span class="ko">구조적</span>
+          <span class="en">Structural</span>
+        </div>
+        <div class="keyword-card">
+          <span class="ko">뉴트럴</span>
+          <span class="en">Neutral</span>
+        </div>
+        <div class="keyword-card">
+          <span class="ko">데스크 오가니이제이션</span>
+          <span class="en">Desktop Organization</span>
+        </div>
+        <div class="keyword-card">
+          <span class="ko">정밀함</span>
+          <span class="en">Precision</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Palette -->
+    <section id="palette">
+      <div class="section-header">
+        <h2 class="section-title">Color Palette</h2>
+        <span class="section-index">02 / PALETTE</span>
+      </div>
+      <div class="palette-grid">
+        <!-- Color 1 -->
+        <div class="swatch-card">
+          <div class="swatch-color" style="background-color: #1E1E1E;"></div>
+          <div class="swatch-info">
+            <div class="swatch-top">
+              <span class="swatch-name">matte black</span>
+              <span class="badge badge-source">자료 근거</span>
+            </div>
+            <div class="swatch-meta">
+              <span>HEX: #1E1E1E</span>
+              <span>주조색</span>
+            </div>
+            <p class="swatch-reason">자료에서 "black" 프레임 색상 언급을 인용함</p>
+          </div>
+        </div>
+
+        <!-- Color 2 -->
+        <div class="swatch-card">
+          <div class="swatch-color" style="background-color: #DCDCDC;"></div>
+          <div class="swatch-info">
+            <div class="swatch-top">
+              <span class="swatch-name">silver anodized</span>
+              <span class="badge badge-inferred">추정</span>
+            </div>
+            <div class="swatch-meta">
+              <span>HEX: #DCDCDC</span>
+              <span>보조색</span>
+            </div>
+            <p class="swatch-reason">추정(자동 보정): 자료에서 "anodized-aluminum tech" 및 알루미늄 소재 언급을 인용함</p>
+          </div>
+        </div>
+
+        <!-- Color 3 -->
+        <div class="swatch-card">
+          <div class="swatch-color" style="background-color: #F5F5F0;"></div>
+          <div class="swatch-info">
+            <div class="swatch-top">
+              <span class="swatch-name">warm beige</span>
+              <span class="badge badge-inferred">추정</span>
+            </div>
+            <div class="swatch-meta">
+              <span>HEX: #F5F5F0</span>
+              <span>포인트</span>
+            </div>
+            <p class="swatch-reason">추정: 미니멀하고 뉴트럴한 데스크 환경을 구성하기 위한 따뜻한 베이스 톤</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CMF -->
+    <section id="cmf">
+      <div class="section-header">
+        <h2 class="section-title">Color, Material, Finish (CMF)</h2>
+        <span class="section-index">03 / CMF SPECIFICATION</span>
+      </div>
+      <div class="cmf-grid">
+        <div class="cmf-card">
+          <div class="cmf-header">
+            <div class="cmf-material">Anodized Aluminum</div>
+            <div class="cmf-finish-label">Finish</div>
+            <div class="cmf-finish">Matte Sandblasted</div>
+          </div>
+          <p class="cmf-note">금속 고유의 질감을 살리면서도 빛 반사를 줄인 세련된 표면 마감</p>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-header">
+            <div class="cmf-material">Extruded Aluminium</div>
+            <div class="cmf-finish-label">Finish</div>
+            <div class="cmf-finish">Powder Coated</div>
+          </div>
+          <p class="cmf-note">구조적 안정성과 깔끔한 단면을 제공하는 분체 도장 마감</p>
+        </div>
+
+        <div class="cmf-card">
+          <div class="cmf-header">
+            <div class="cmf-material">Bio-plastic</div>
+            <div class="cmf-finish-label">Finish</div>
+            <div class="cmf-finish">Smooth Molded</div>
+          </div>
+          <p class="cmf-note">식물 기반 소재를 사용하여 지속 가능성을 강조한 부드러운 촉감</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Form -->
+    <section id="form">
+      <div class="section-header">
+        <h2 class="section-title">Form Language</h2>
+        <span class="section-index">04 / FORM & DETAIL</span>
+      </div>
+      <div class="form-grid">
+        <div class="form-card">
+          <span class="form-number">FORM 01</span>
+          <p class="form-desc">직선과 그리드 기반의 기하학적이고 구조적인 실루엣</p>
+        </div>
+        <div class="form-card">
+          <span class="form-number">FORM 02</span>
+          <p class="form-desc">1mm 단위의 정밀한 결합과 확장성을 고려한 모듈러 비례</p>
+        </div>
+        <div class="form-card">
+          <span class="form-number">FORM 03</span>
+          <p class="form-desc">군더더기 없는 미니멀한 단면과 압출 성형된 듯한 간결한 디테일</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. References -->
+    <section id="refs">
+      <div class="section-header">
+        <h2 class="section-title">Visual References</h2>
+        <span class="section-index">05 / INSPIRATION & BENCHMARKS</span>
+      </div>
+      <div class="refs-grid">
+        <!-- Ref 1 -->
+        <article class="ref-item">
+          <div class="ref-image-wrapper">
+            <img src="https://www.yankodesign.com/images/design_news/2020/07/the-zero-headphone-stand-has-the-appeal-of-a-minimalist-desk-sculpture/Zero_aluminum_headphone_stand_hero.jpg" alt="The ZERO headphone stand has the appeal of a minimalist desk-sculpture" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div>
+              <h3 class="ref-title">The ZERO headphone stand has the appeal of a minimalist desk-sculpture</h3>
+              <p class="ref-why">조각적인 아름다움을 지닌 미니멀한 데스크 오브제 형태를 참고하기 좋음</p>
+            </div>
+            <div class="ref-caption">
+              Source: <a href="https://www.yankodesign.com/2020/07/11/the-zero-headphone-stand-has-the-appeal-of-a-minimalist-desk-sculpture" target="_blank" rel="noopener noreferrer">yankodesign.com</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ref 2 -->
+        <article class="ref-item">
+          <div class="ref-image-wrapper">
+            <img src="https://www.yankodesign.com/images/design_news/2025/02/framework-modular-desktop-and-touchscreen-laptop-add-more-sustainable-choices-to-the-market/framework-modular-desktop-touchscreen-laptop-04.jpg" alt="Framework Modular Desktop and Touchscreen Laptop add more sustainable choices to the market" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div>
+              <h3 class="ref-title">Framework Modular Desktop and Touchscreen Laptop</h3>
+              <p class="ref-why">모듈러 데스크톱 기기의 구조와 결합 방식을 시각적으로 설명함</p>
+            </div>
+            <div class="ref-caption">
+              Source: <a href="https://www.yankodesign.com/2025/02/26/framework-modular-desktop-and-touchscreen-laptop-add-more-sustainable-choices-to-the-market" target="_blank" rel="noopener noreferrer">yankodesign.com</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ref 3 -->
+        <article class="ref-item">
+          <div class="ref-image-wrapper">
+            <img src="https://s3files.core77.com/blog/images/lead_n_spotlight/933118_lead_400_88763_.png" alt="Is Modularity The Future of Product Design? Apple's Modular Mac Pro Reveals An Evolution to Workflow-centric Design Process" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div>
+              <h3 class="ref-title">Apple's Modular Mac Pro & Modular Workflow</h3>
+              <p class="ref-why">워크플로우 중심의 모듈러 제품 디자인 방향성을 제시함</p>
+            </div>
+            <div class="ref-caption">
+              Source: <a href="https://www.core77.com/posts/88763/Is-Modularity-The-Future-of-Product-Design-Apples-Modular-Mac-Pro-Reveals-An-Evolution-to-Workflow-centric-Design-Process" target="_blank" rel="noopener noreferrer">core77.com</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ref 4 -->
+        <article class="ref-item">
+          <div class="ref-image-wrapper">
+            <img src="https://www.red-dot.org/fileadmin/_processed_/a/6/csm_PS25334789-1_65bd919895.jpg" alt="volumondo – Modular Office Furniture System" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div>
+              <h3 class="ref-title">volumondo – Modular Office Furniture System</h3>
+              <p class="ref-why">도구 없는 조립과 지속 가능성을 갖춘 모듈러 오피스 가구의 형태를 보여줌</p>
+            </div>
+            <div class="ref-caption">
+              Source: <a href="https://www.red-dot.org/zh/project/volumondo-modular-office-furniture-system-83320" target="_blank" rel="noopener noreferrer">red-dot.org</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ref 5 -->
+        <article class="ref-item">
+          <div class="ref-image-wrapper">
+            <img src="https://www.designboom.com/twitterimages/uploads/2024/10/mute-studio-modular-designboom-facebook.jpg" alt="mute rebrands its award-winning room-in-room system & launches mute studio" loading="lazy">
+          </div>
+          <div class="ref-content">
+            <div>
+              <h3 class="ref-title">mute rebrands room-in-room system & launches mute studio</h3>
+              <p class="ref-why">클릭인 시스템을 활용한 확장성 있는 모듈러 구조의 개념을 전달함</p>
+            </div>
+            <div class="ref-caption">
+              Source: <a href="https://www.designboom.com/design/mute-rebrands-award-winning-room-in-room-system-launches-mute-studio-10-03-2024" target="_blank" rel="noopener noreferrer">designboom.com</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Typography -->
+    <section id="typography">
+      <div class="section-header">
+        <h2 class="section-title">Typography System</h2>
+        <span class="section-index">06 / TYPE DIRECTION</span>
+      </div>
+      <div class="typo-card">
+        <div class="typo-direction-box">
+          <h4>Direction</h4>
+          <p>구조적이고 정돈된 그리드를 반영하여 가독성이 높고 모던한 고테스크 및 산세리프 계열을 사용합니다.</p>
+        </div>
+        <div class="typo-examples">
+          <div class="typo-example-item">
+            <span class="typo-sample">Neo-Grotesque Sans-serif</span>
+            <span class="typo-tag">Aa Bb Cc 0123456789 — Neutral Clarity</span>
+          </div>
+          <div class="typo-example-item">
+            <span class="typo-sample mono">Geometric Monospaced</span>
+            <span class="typo-tag">01:00 GRID [1mm] TOLERANCE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sources -->
+    <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Anodized Aluminum · Matte Sandblasted</div><div class="st-h">Extruded Aluminium · Powder Coated</div><div class="st-h">Bio-plastic · Smooth Molded</div><div class="st-r"><span class="st-sw" style="background:#1E1E1E"></span><b>matte black</b><br><small>#1E1E1E · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#111111"/><stop offset="0.25" stop-color="#838383"/><stop offset="0.5" stop-color="#1E1E1E"/><stop offset="0.75" stop-color="#838383"/><stop offset="1" stop-color="#111111"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#404040"/><stop offset="1" stop-color="#171717"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#1E1E1E"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#404040"/><stop offset="1" stop-color="#171717"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#DCDCDC"></span><b>silver anodized</b><br><small>#DCDCDC · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#797979"/><stop offset="0.25" stop-color="#ececec"/><stop offset="0.5" stop-color="#DCDCDC"/><stop offset="0.75" stop-color="#ececec"/><stop offset="1" stop-color="#797979"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e1e1e1"/><stop offset="1" stop-color="#a5a5a5"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#DCDCDC"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e1e1e1"/><stop offset="1" stop-color="#a5a5a5"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#F5F5F0"></span><b>warm beige</b><br><small>#F5F5F0 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="metal finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#878784"/><stop offset="0.25" stop-color="#fafaf7"/><stop offset="0.5" stop-color="#F5F5F0"/><stop offset="0.75" stop-color="#fafaf7"/><stop offset="1" stop-color="#878784"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f7f7f2"/><stop offset="1" stop-color="#b8b8b4"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F5F5F0"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f7f7f2"/><stop offset="1" stop-color="#b8b8b4"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F5F5F0"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1E1E1E" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#F5F5F0" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1E1E1E" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1E1E1E" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULAR DES…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#1E1E1E"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F5F5F0" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#F5F5F0" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F5F5F0" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F5F5F0" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULAR DES…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F5F5F0"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULAR DES…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a structural and minimal modular desk system composed of clean geometric forms. The subject is crafted from matte sandblasted anodized aluminum and smooth molded bio-plastics, presented in a neutral palette of matte black, silver anodized, and warm beige tones. The arrangement emphasizes precise alignment, clean extruded profiles, and functional grid-based connections. The lighting is soft and directional, casting gentle shadows that highlight the sculptural volume and precise metallic textures against a neutral background.</pre>
+</section>
+<section id="sources">
+      <div class="section-header">
+        <h2 class="section-title">Sources & References</h2>
+        <span class="section-index">07 / CITATIONS</span>
+      </div>
+      <ul class="source-list">
+        <li class="source-item">
+          <div class="source-left">
+            <span class="source-num">01</span>
+            <span class="source-title">The ZERO headphone stand has the appeal of a minimalist desk-sculpture - Yanko Design</span>
+          </div>
+          <a class="source-link" href="https://www.yankodesign.com/2020/07/11/the-zero-headphone-stand-has-the-appeal-of-a-minimalist-desk-sculpture" target="_blank" rel="noopener noreferrer">yankodesign.com ↗</a>
+        </li>
+        <li class="source-item">
+          <div class="source-left">
+            <span class="source-num">02</span>
+            <span class="source-title">Framework Modular Desktop and Touchscreen Laptop add more sustainable choices to the market - Yanko Design</span>
+          </div>
+          <a class="source-link" href="https://www.yankodesign.com/2025/02/26/framework-modular-desktop-and-touchscreen-laptop-add-more-sustainable-choices-to-the-market" target="_blank" rel="noopener noreferrer">yankodesign.com ↗</a>
+        </li>
+        <li class="source-item">
+          <div class="source-left">
+            <span class="source-num">03</span>
+            <span class="source-title">Is Modularity The Future of Product Design? Apple's Modular Mac Pro Reveals An Evolution to Workflow-centric Design Process - Core77</span>
+          </div>
+          <a class="source-link" href="https://www.core77.com/posts/88763/Is-Modularity-The-Future-of-Product-Design-Apples-Modular-Mac-Pro-Reveals-An-Evolution-to-Workflow-centric-Design-Process" target="_blank" rel="noopener noreferrer">core77.com ↗</a>
+        </li>
+        <li class="source-item">
+          <div class="source-left">
+            <span class="source-num">04</span>
+            <span class="source-title">Red Dot Design Award: volumondo – Modular Office Furniture System</span>
+          </div>
+          <a class="source-link" href="https://www.red-dot.org/zh/project/volumondo-modular-office-furniture-system-83320" target="_blank" rel="noopener noreferrer">red-dot.org ↗</a>
+        </li>
+        <li class="source-item">
+          <div class="source-left">
+            <span class="source-num">05</span>
+            <span class="source-title">mute rebrands its award-winning room-in-room system & launches mute studio - Designboom</span>
+          </div>
+          <a class="source-link" href="https://www.designboom.com/design/mute-rebrands-award-winning-room-in-room-system-launches-mute-studio-10-03-2024" target="_blank" rel="noopener noreferrer">designboom.com ↗</a>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
