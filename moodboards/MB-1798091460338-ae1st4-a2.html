@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modular Desktop Interior - Industrial Design Moodboard</title>
+    <meta name="description" content="본 리서치 보드는 미니멀하고 뉴트럴한 톤을 바탕으로 한 모듈러 데스크 스테이셔너리 시스템을 제안합니다. 우드, 코르크, 매트 폴리머 등의 소재를 조합하여 데스크 공간을 깔끔하고 유연하게 정리할 수 있는 구조적 특징을 담고 있습니다.">
+    <meta property="og:title" content="Modular Desktop Interior">
+    <meta property="og:description" content="본 리서치 보드는 미니멀하고 뉴트럴한 톤을 바탕으로 한 모듈러 데스크 스테이셔너리 시스템을 제안합니다.">
+    <meta property="og:image" content="https://www.yankodesign.com/images/design_news/2026/04/stationery-pieces-that-turn-any-desk-into-a-minimalists-dream-workspace/5_best_stationery_minimal_yanko_design_hero.webp">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #F4F1EA;
+            --surface-color: #FFFFFF;
+            --text-main: #3E3B39;
+            --text-muted: #7A7570;
+            --border-color: #E2DDD5;
+            --accent-color: #3E3B39;
+            --badge-inferred-bg: #E8E2D5;
+            --badge-source-bg: #D4CDC3;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 60px 40px;
+        }
+
+        .moodboard-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 32px;
+        }
+
+        /* Header Section */
+        header {
+            grid-column: span 12;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 32px;
+            margin-bottom: 16px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            font-weight: 300;
+        }
+
+        /* Common Section Styles */
+        section {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            padding: 32px;
+            grid-column: span 6;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        section.full-width {
+            grid-column: span 12;
+        }
+
+        h2 {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 12px;
+        }
+
+        /* 1. Keywords */
+        #keywords .keyword-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .keyword-tag {
+            background-color: var(--bg-color);
+            padding: 8px 16px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-radius: 0;
+            border: 1px solid var(--border-color);
+        }
+
+        /* 2. Palette */
+        #palette .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .color-card {
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .color-swatch {
+            height: 80px;
+            width: 100%;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .color-info {
+            padding: 12px;
+            font-size: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .color-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .color-name {
+            font-weight: 600;
+        }
+
+        .color-hex {
+            color: var(--text-muted);
+            font-family: monospace;
+        }
+
+        .color-role {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        .badge {
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+            width: fit-content;
+            margin-top: 4px;
+        }
+
+        .badge.inferred {
+            background-color: var(--badge-inferred-bg);
+            color: var(--text-main);
+        }
+
+        .badge.source {
+            background-color: var(--badge-source-bg);
+            color: var(--text-main);
+        }
+
+        .color-reason {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            border-top: 1px dashed var(--border-color);
+            padding-top: 4px;
+        }
+
+        /* 3. CMF */
+        #cmf .cmf-table {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .cmf-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            gap: 16px;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.9rem;
+        }
+
+        .cmf-row:last-child {
+            border-bottom: none;
+        }
+
+        .cmf-header {
+            font-weight: 600;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* 4. Form */
+        #form ul {
+            list-style-type: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        #form li {
+            position: relative;
+            padding-left: 20px;
+            font-size: 0.95rem;
+        }
+
+        #form li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--text-muted);
+        }
+
+        /* 5. References */
+        #refs .refs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .ref-card {
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            background: var(--surface-color);
+        }
+
+        .ref-image-wrapper {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            background: var(--bg-color);
+        }
+
+        .ref-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .ref-caption {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .ref-title {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .ref-title:hover {
+            text-decoration: underline;
+        }
+
+        .ref-why {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* 6. Typography */
+        #typography .typography-content {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .typography-examples {
+            display: flex;
+            gap: 12px;
+        }
+
+        .type-pill {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            font-size: 0.9rem;
+        }
+
+        /* 7. Sources */
+        #sources {
+            grid-column: span 12;
+            font-size: 0.85rem;
+        }
+
+        #sources ul {
+            list-style-type: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        #sources a {
+            color: var(--text-main);
+            text-decoration: underline;
+            word-break: break-all;
+        }
+
+        #sources a:hover {
+            color: var(--text-muted);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            section {
+                grid-column: span 12;
+            }
+            #palette .palette-grid {
+                grid-template-columns: 1fr;
+            }
+            #refs .refs-grid {
+                grid-template-columns: 1fr;
+            }
+            body {
+                padding: 20px;
+            }
+        }
+
+        /* Print CSS for PDF Export */
+        @media print {
+            body {
+                background-color: #FFFFFF;
+                color: #000000;
+                padding: 0;
+            }
+
+            .moodboard-container {
+                display: block;
+            }
+
+            section {
+                break-inside: avoid;
+                page-break-inside: avoid;
+                border: 1px solid #CCCCCC;
+                margin-bottom: 20px;
+                box-shadow: none;
+            }
+
+            header {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+
+            .color-swatch {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="moodboard-container">
+        
+        <header>
+            <h1>Modular Desktop Interior</h1>
+            <p>본 리서치 보드는 미니멀하고 뉴트럴한 톤을 바탕으로 한 모듈러 데스크 스테이셔너리 시스템을 제안합니다. 우드, 코르크, 매트 폴리머 등의 소재를 조합하여 데스크 공간을 깔끔하고 유연하게 정리할 수 있는 구조적 특징을 담고 있습니다.</p>
+        </header>
+
+        <!-- 1. Keywords -->
+        <section id="keywords">
+            <h2>Keywords</h2>
+            <div class="keyword-grid">
+                <span class="keyword-tag">modular(모듈러)</span>
+                <span class="keyword-tag">desktop(데스크탑)</span>
+                <span class="keyword-tag">stationery(스테이셔너리)</span>
+                <span class="keyword-tag">minimal(미니멀)</span>
+                <span class="keyword-tag">structural(구조적인)</span>
+                <span class="keyword-tag">neutral(뉴트럴)</span>
+            </div>
+        </section>
+
+        <!-- 2. Palette -->
+        <section id="palette" class="full-width">
+            <h2>Color Palette</h2>
+            <div class="palette-grid">
+                
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #F4F1EA;"></div>
+                    <div class="color-info">
+                        <div class="color-header">
+                            <span class="color-name">Light Wood</span>
+                            <span class="color-hex">#F4F1EA</span>
+                        </div>
+                        <span class="color-role">역할: 주조색</span>
+                        <span class="badge inferred">추정</span>
+                        <span class="color-reason">추정: 'Crafted from wood' 및 미니멀한 데스크 공간의 밝고 깨끗한 우드 톤에서 도출</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #3E3B39;"></div>
+                    <div class="color-info">
+                        <div class="color-header">
+                            <span class="color-name">Matte Dark Gray</span>
+                            <span class="color-hex">#3E3B39</span>
+                        </div>
+                        <span class="color-role">역할: 보조색</span>
+                        <span class="badge source">자료 근거</span>
+                        <span class="color-reason">수집 자료 본문 중 'matte-finish polymers' 및 'minimalist black modules' 언급에 기반함</span>
+                    </div>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-swatch" style="background-color: #D6C7B2;"></div>
+                    <div class="color-info">
+                        <div class="color-header">
+                            <span class="color-name">Natural Cork</span>
+                            <span class="color-hex">#D6C7B2</span>
+                        </div>
+                        <span class="color-role">역할: 포인트</span>
+                        <span class="badge inferred">추정</span>
+                        <span class="color-reason">추정(자동 보정): 수집 자료 본문 중 'cork’s natural texture' 언급에 기반함</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. CMF -->
+        <section id="cmf">
+            <h2>CMF (Color, Material, Finish)</h2>
+            <div class="cmf-table">
+                <div class="cmf-row cmf-header">
+                    <div>Material</div>
+                    <div>Finish</div>
+                    <div>Note</div>
+                </div>
+                <div class="cmf-row">
+                    <div><strong>Natural Wood</strong></div>
+                    <div>Matte Natural</div>
+                    <div>가구 등급의 무게감과 따뜻함을 주는 구조적인 베이스 소재</div>
+                </div>
+                <div class="cmf-row">
+                    <div><strong>Polymer</strong></div>
+                    <div>Matte Finish</div>
+                    <div>모듈의 무게를 줄이고 일관된 미감을 유지하기 위한 표면 처리</div>
+                </div>
+                <div class="cmf-row">
+                    <div><strong>Cork</strong></div>
+                    <div>Raw Texture</div>
+                    <div>자연스러운 마찰력으로 소품을 부드럽게 지지하는 친환경 소재</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Form -->
+        <section id="form">
+            <h2>Form & Architecture</h2>
+            <ul>
+                <li>고정된 칸막이 대신 트레이, 릿지, 홀더를 조합하는 모듈러 구조</li>
+                <li>수평 및 수직 배치가 모두 가능한 유연한 형태</li>
+                <li>군더더기 없는 미니멀한 기하학적 실루엣과 데스크 공간을 최적화하는 컴팩트한 비례</li>
+            </ul>
+        </section>
+
+        <!-- 5. References -->
+        <section id="refs" class="full-width">
+            <h2>References</h2>
+            <div class="refs-grid">
+                
+                <div class="ref-card">
+                    <div class="ref-image-wrapper">
+                        <img src="https://www.yankodesign.com/images/design_news/2026/04/stationery-pieces-that-turn-any-desk-into-a-minimalists-dream-workspace/5_best_stationery_minimal_yanko_design_hero.webp" alt="5 Best Stationery Pieces That Turn Any Desk Into a Minimalist’s Dream Workspace">
+                    </div>
+                    <div class="ref-caption">
+                        <a href="https://www.yankodesign.com/2026/04/10/5-best-stationery-pieces-that-turn-any-desk-into-a-minimalists-dream-workspace" target="_blank" class="ref-title">5 Best Stationery Pieces That Turn Any Desk Into a Minimalist’s Dream Workspace - Yanko Design</a>
+                        <span class="ref-why">미니멀하고 깔끔한 데스크 스페이스를 구성하는 스테이셔너리 셋업 레퍼런스</span>
+                    </div>
+                </div>
+
+                <div class="ref-card">
+                    <div class="ref-image-wrapper">
+                        <img src="https://www.yankodesign.com/images/design_news/2025/03/cork-desk-organizer-combines-sustainability-with-simple-yet-smart-design/korka-cork-desk-organizer-01.jpg" alt="Cork Desk Organizer Combines Sustainability with Simple Yet Smart Design">
+                    </div>
+                    <div class="ref-caption">
+                        <a href="https://www.yankodesign.com/2025/03/26/cork-desk-organizer-combines-sustainability-with-simple-yet-smart-design" target="_blank" class="ref-title">Cork Desk Organizer Combines Sustainability with Simple Yet Smart Design - Yanko Design</a>
+                        <span class="ref-why">자연 소재의 질감과 그리드 패턴의 구조적 특징을 참고할 수 있는 이미지</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Typography -->
+        <section id="typography">
+            <h2>Typography</h2>
+            <div class="typography-content">
+                <p>제품의 미니멀하고 구조적인 톤에 어울리는 정돈되고 깔끔한 타이포그래피 스타일</p>
+                <div class="typography-examples">
+                    <span class="type-pill">Grotesk Sans-Serif</span>
+                    <span class="type-pill">Geometric Sans</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Sources -->
+        <section id="study">
+<style>
+#study .st-g{display:grid;grid-template-columns:150px repeat(3,1fr);gap:10px;align-items:center}
+#study .st-h{font-size:.8rem;font-weight:700;text-align:center;color:#62666A}
+#study .st-r{font-size:.85rem;line-height:1.4}
+#study .st-sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+#study .st-c svg,#study .st-m svg{width:100%;height:auto;display:block}
+#study .st-mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px}
+#study .st-note{font-size:.8rem;color:#62666A;margin-bottom:16px}
+@media (max-width:640px){#study .st-g{grid-template-columns:90px repeat(3,1fr)}}
+@media print{#study .st-g,#study .st-mg{break-inside:avoid}}
+</style>
+<h2 class="section-title">Form &amp; Mark Study</h2>
+<p class="st-note">고정된 형상에 팔레트와 마감 방향을 입힌 시안입니다. 마감은 그라디언트로 단순 표현한 것이라 실제 재질과 다릅니다. 마크는 형식 확인용 임의 도형이며 브랜드 제안이 아닙니다.</p>
+<div class="st-g"><div></div><div class="st-h">Natural Wood · Matte Natural</div><div class="st-h">Polymer · Matte Finish</div><div class="st-h">Cork · Raw Texture</div><div class="st-r"><span class="st-sw" style="background:#F4F1EA"></span><b>Light Wood</b><br><small>#F4F1EA · 주조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g00" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f3ed"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#F4F1EA"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g00)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g01" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f6f3ed"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g01)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g02" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#f8f6f1"/><stop offset="1" stop-color="#b7b5b0"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g02)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#3E3B39"></span><b>Matte Dark Gray</b><br><small>#3E3B39 · 보조색</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g10" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#5b5857"/><stop offset="1" stop-color="#2f2c2b"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#3E3B39"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g10)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g11" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#5b5857"/><stop offset="1" stop-color="#2f2c2b"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g11)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g12" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#82807e"/><stop offset="1" stop-color="#2f2c2b"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g12)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div><div class="st-r"><span class="st-sw" style="background:#D6C7B2"></span><b>Natural Cork</b><br><small>#D6C7B2 · 포인트</small></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="matte finish study"><defs><linearGradient id="g20" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#dccfbe"/><stop offset="1" stop-color="#a19586"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="#D6C7B2"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g20)" fill-opacity="0.25"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="satin finish study"><defs><linearGradient id="g21" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#dccfbe"/><stop offset="1" stop-color="#a19586"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g21)"/><ellipse cx="62" cy="54" rx="38" ry="18" fill="#fff" fill-opacity="0.18" transform="rotate(-18 62 54)"/></svg></div><div class="st-c"><svg viewBox="0 0 160 160" role="img" aria-label="gloss finish study"><defs><linearGradient id="g22" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#e4dbcd"/><stop offset="1" stop-color="#a19586"/></linearGradient></defs><ellipse cx="80" cy="141" rx="50" ry="7" fill="#000" fill-opacity="0.12"/><rect x="30" y="24" width="100" height="108" rx="26" fill="url(#g22)"/><ellipse cx="62" cy="52" rx="34" ry="14" fill="#fff" fill-opacity="0.55" transform="rotate(-18 62 52)"/></svg></div></div>
+<div class="st-mg"><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#F4F1EA"/><circle cx="120" cy="52" r="26" fill="none" stroke="#3E3B39" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D6C7B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#3E3B39" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#3E3B39" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULER DES…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#3E3B39"/><circle cx="120" cy="52" r="26" fill="none" stroke="#F4F1EA" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#D6C7B2" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#F4F1EA" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#F4F1EA" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULER DES…</text></svg></div><div class="st-m"><svg viewBox="0 0 240 150" role="img" aria-label="mark study"><rect width="240" height="150" rx="14" fill="#D6C7B2"/><circle cx="120" cy="52" r="26" fill="none" stroke="#1f2124" stroke-width="6"/><path d="M104 52 A16 16 0 0 1 136 52" fill="none" stroke="#1f2124" stroke-width="6" stroke-linecap="round"/><path d="M110 60 A12 12 0 0 0 134 60" fill="none" stroke="#1f2124" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/><text x="120" y="122" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.2" fill="#1f2124" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">MODULER DES…</text></svg></div></div>
+</section>
+<section id="imgprompt">
+<h2 class="section-title">Image Prompt</h2>
+<p style="font-size:.8rem;color:#62666A;margin-bottom:12px">[SUBJECT] 자리에 만들어 볼 제품이나 씬을 적어서 이미지 생성 AI에 넣으세요.</p>
+<pre style="white-space:pre-wrap;word-break:break-word;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px;border:1px solid rgba(0,0,0,.15);border-radius:10px;break-inside:avoid">A studio product shot of [SUBJECT], featuring a minimalist modular desktop stationery system composed of warm light wood and matte dark gray polymer modules arranged on a clean neutral surface. The subject exhibits a clean, structural silhouette with interchangeable trays and holders, emphasizing a clutter-free and highly functional workspace aesthetic. Soft, directional lighting highlights the subtle textures of the natural materials, creating a serene, calm, and harmonious mood with precise geometric lines.</pre>
+</section>
+<section id="sources" class="full-width">
+            <h2>Sources & Links</h2>
+            <ul>
+                <li><a href="https://www.yankodesign.com/2026/04/10/5-best-stationery-pieces-that-turn-any-desk-into-a-minimalists-dream-workspace" target="_blank">https://www.yankodesign.com/2026/04/10/5-best-stationery-pieces-that-turn-any-desk-into-a-minimalists-dream-workspace</a></li>
+                <li><a href="https://www.yankodesign.com/2025/03/26/cork-desk-organizer-combines-sustainability-with-simple-yet-smart-design" target="_blank">https://www.yankodesign.com/2025/03/26/cork-desk-organizer-combines-sustainability-with-simple-yet-smart-design</a></li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
